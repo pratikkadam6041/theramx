@@ -1,0 +1,31 @@
+pair,policy,before,passed,effort,moves,new_recorders,action,after,limit_after_C
+TS1+TS2,spare slot,TS1+TS2 / TS3 / TS4 / FS2,True,0,0,0,keep layout,TS1+TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS1+TS2,no spare slot,TS1+TS2 / TS3 / TS4 / FS2,True,0,0,0,keep layout,TS1+TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS1+TS2,unequal effort,TS1+TS2 / TS3 / TS4 / FS2,True,0,0,0,keep layout,TS1+TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS1+TS3,spare slot,TS1+TS3 / TS2 / TS4 / FS2,True,0,0,0,keep layout,TS1+TS3 / TS2 / TS4 / FS2,0.12713333333332777
+TS1+TS3,no spare slot,TS1+TS3 / TS2 / TS4 / FS2,True,0,0,0,keep layout,TS1+TS3 / TS2 / TS4 / FS2,0.12713333333332777
+TS1+TS3,unequal effort,TS1+TS3 / TS2 / TS4 / FS2,True,0,0,0,keep layout,TS1+TS3 / TS2 / TS4 / FS2,0.12713333333332777
+TS1+TS4,spare slot,TS1+TS4 / TS2 / TS3 / FS2,False,1,1,0,TS4 to recorder with TS2,TS1 / TS2+TS4 / TS3 / FS2,0.12713333333332777
+TS1+TS4,no spare slot,TS1+TS4 / TS2 / TS3 / FS2,False,5,1,1,TS4 to new recorder,TS1 / TS2 / TS3 / FS2 / TS4,0.12713333333332777
+TS1+TS4,unequal effort,TS1+TS4 / TS2 / TS3 / FS2,False,1,1,0,TS4 to recorder with TS2,TS1 / TS2+TS4 / TS3 / FS2,0.12713333333332777
+TS1+FS2,spare slot,TS1+FS2 / TS2 / TS3 / TS4,False,1,1,0,TS1 to recorder with TS2,FS2 / TS1+TS2 / TS3 / TS4,0.12713333333332777
+TS1+FS2,no spare slot,TS1+FS2 / TS2 / TS3 / TS4,False,5,1,1,FS2 to new recorder,TS1 / TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS1+FS2,unequal effort,TS1+FS2 / TS2 / TS3 / TS4,False,2,1,0,TS1 to recorder with TS2,FS2 / TS1+TS2 / TS3 / TS4,0.12713333333332777
+TS2+TS3,spare slot,TS1 / TS2+TS3 / TS4 / FS2,False,1,1,0,TS2 to recorder with TS1,TS1+TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS2+TS3,no spare slot,TS1 / TS2+TS3 / TS4 / FS2,False,5,1,1,TS3 to new recorder,TS1 / TS2 / TS4 / FS2 / TS3,0.12713333333332777
+TS2+TS3,unequal effort,TS1 / TS2+TS3 / TS4 / FS2,False,3,1,0,TS3 to recorder with TS1,TS1+TS3 / TS2 / TS4 / FS2,0.12713333333332777
+TS2+TS4,spare slot,TS1 / TS2+TS4 / TS3 / FS2,True,0,0,0,keep layout,TS1 / TS2+TS4 / TS3 / FS2,0.12713333333332777
+TS2+TS4,no spare slot,TS1 / TS2+TS4 / TS3 / FS2,True,0,0,0,keep layout,TS1 / TS2+TS4 / TS3 / FS2,0.12713333333332777
+TS2+TS4,unequal effort,TS1 / TS2+TS4 / TS3 / FS2,True,0,0,0,keep layout,TS1 / TS2+TS4 / TS3 / FS2,0.12713333333332777
+TS2+FS2,spare slot,TS1 / TS2+FS2 / TS3 / TS4,False,1,1,0,TS2 to recorder with TS1,TS1+TS2 / FS2 / TS3 / TS4,0.12713333333332777
+TS2+FS2,no spare slot,TS1 / TS2+FS2 / TS3 / TS4,False,5,1,1,FS2 to new recorder,TS1 / TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS2+FS2,unequal effort,TS1 / TS2+FS2 / TS3 / TS4,False,4,1,0,TS2 to recorder with TS1,TS1+TS2 / FS2 / TS3 / TS4,0.12713333333332777
+TS3+TS4,spare slot,TS1 / TS2 / TS3+TS4 / FS2,True,0,0,0,keep layout,TS1 / TS2 / TS3+TS4 / FS2,0.1040624999999995
+TS3+TS4,no spare slot,TS1 / TS2 / TS3+TS4 / FS2,True,0,0,0,keep layout,TS1 / TS2 / TS3+TS4 / FS2,0.1040624999999995
+TS3+TS4,unequal effort,TS1 / TS2 / TS3+TS4 / FS2,True,0,0,0,keep layout,TS1 / TS2 / TS3+TS4 / FS2,0.1040624999999995
+TS3+FS2,spare slot,TS1 / TS2 / TS3+FS2 / TS4,False,1,1,0,TS3 to recorder with TS1,TS1+TS3 / TS2 / FS2 / TS4,0.12713333333332777
+TS3+FS2,no spare slot,TS1 / TS2 / TS3+FS2 / TS4,False,5,1,1,FS2 to new recorder,TS1 / TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS3+FS2,unequal effort,TS1 / TS2 / TS3+FS2 / TS4,False,3,1,0,TS3 to recorder with TS1,TS1+TS3 / TS2 / FS2 / TS4,0.12713333333332777
+TS4+FS2,spare slot,TS1 / TS2 / TS3 / TS4+FS2,False,1,1,0,TS4 to recorder with TS2,TS1 / TS2+TS4 / TS3 / FS2,0.12713333333332777
+TS4+FS2,no spare slot,TS1 / TS2 / TS3 / TS4+FS2,False,5,1,1,FS2 to new recorder,TS1 / TS2 / TS3 / TS4 / FS2,0.12713333333332777
+TS4+FS2,unequal effort,TS1 / TS2 / TS3 / TS4+FS2,False,1,1,0,TS4 to recorder with TS2,TS1 / TS2+TS4 / TS3 / FS2,0.12713333333332777
