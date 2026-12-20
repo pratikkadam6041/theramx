@@ -1,0 +1,4801 @@
+pair,fixture,action
+611-2075,covered,scope match
+611-2075,outside_scope,scope conflict
+611-2075,incomplete,insufficient
+611-2075,no_event,unexplained
+611-2075,same_origin,insufficient
+612-2076,covered,scope match
+612-2076,outside_scope,scope conflict
+612-2076,incomplete,insufficient
+612-2076,no_event,unexplained
+612-2076,same_origin,insufficient
+613-2077,covered,scope match
+613-2077,outside_scope,scope conflict
+613-2077,incomplete,insufficient
+613-2077,no_event,unexplained
+613-2077,same_origin,insufficient
+614-2078,covered,scope match
+614-2078,outside_scope,scope conflict
+614-2078,incomplete,insufficient
+614-2078,no_event,unexplained
+614-2078,same_origin,insufficient
+615-2079,covered,scope match
+615-2079,outside_scope,scope conflict
+615-2079,incomplete,insufficient
+615-2079,no_event,unexplained
+615-2079,same_origin,insufficient
+616-2080,covered,scope match
+616-2080,outside_scope,scope conflict
+616-2080,incomplete,insufficient
+616-2080,no_event,unexplained
+616-2080,same_origin,insufficient
+617-2081,covered,scope match
+617-2081,outside_scope,scope conflict
+617-2081,incomplete,insufficient
+617-2081,no_event,unexplained
+617-2081,same_origin,insufficient
+618-2082,covered,scope match
+618-2082,outside_scope,scope conflict
+618-2082,incomplete,insufficient
+618-2082,no_event,unexplained
+618-2082,same_origin,insufficient
+619-2083,covered,scope match
+619-2083,outside_scope,scope conflict
+619-2083,incomplete,insufficient
+619-2083,no_event,unexplained
+619-2083,same_origin,insufficient
+620-2084,covered,scope match
+620-2084,outside_scope,scope conflict
+620-2084,incomplete,insufficient
+620-2084,no_event,unexplained
+620-2084,same_origin,insufficient
+621-2085,covered,scope match
+621-2085,outside_scope,scope conflict
+621-2085,incomplete,insufficient
+621-2085,no_event,unexplained
+621-2085,same_origin,insufficient
+622-2086,covered,scope match
+622-2086,outside_scope,scope conflict
+622-2086,incomplete,insufficient
+622-2086,no_event,unexplained
+622-2086,same_origin,insufficient
+623-2087,covered,scope match
+623-2087,outside_scope,scope conflict
+623-2087,incomplete,insufficient
+623-2087,no_event,unexplained
+623-2087,same_origin,insufficient
+624-2088,covered,scope match
+624-2088,outside_scope,scope conflict
+624-2088,incomplete,insufficient
+624-2088,no_event,unexplained
+624-2088,same_origin,insufficient
+625-2089,covered,scope match
+625-2089,outside_scope,scope conflict
+625-2089,incomplete,insufficient
+625-2089,no_event,unexplained
+625-2089,same_origin,insufficient
+626-2090,covered,scope match
+626-2090,outside_scope,scope conflict
+626-2090,incomplete,insufficient
+626-2090,no_event,unexplained
+626-2090,same_origin,insufficient
+627-2091,covered,scope match
+627-2091,outside_scope,scope conflict
+627-2091,incomplete,insufficient
+627-2091,no_event,unexplained
+627-2091,same_origin,insufficient
+628-2092,covered,scope match
+628-2092,outside_scope,scope conflict
+628-2092,incomplete,insufficient
+628-2092,no_event,unexplained
+628-2092,same_origin,insufficient
+629-2093,covered,scope match
+629-2093,outside_scope,scope conflict
+629-2093,incomplete,insufficient
+629-2093,no_event,unexplained
+629-2093,same_origin,insufficient
+630-2094,covered,scope match
+630-2094,outside_scope,scope conflict
+630-2094,incomplete,insufficient
+630-2094,no_event,unexplained
+630-2094,same_origin,insufficient
+631-2095,covered,scope match
+631-2095,outside_scope,scope conflict
+631-2095,incomplete,insufficient
+631-2095,no_event,unexplained
+631-2095,same_origin,insufficient
+632-2096,covered,scope match
+632-2096,outside_scope,scope conflict
+632-2096,incomplete,insufficient
+632-2096,no_event,unexplained
+632-2096,same_origin,insufficient
+633-2097,covered,scope match
+633-2097,outside_scope,scope conflict
+633-2097,incomplete,insufficient
+633-2097,no_event,unexplained
+633-2097,same_origin,insufficient
+634-2098,covered,scope match
+634-2098,outside_scope,scope conflict
+634-2098,incomplete,insufficient
+634-2098,no_event,unexplained
+634-2098,same_origin,insufficient
+635-2099,covered,scope match
+635-2099,outside_scope,scope conflict
+635-2099,incomplete,insufficient
+635-2099,no_event,unexplained
+635-2099,same_origin,insufficient
+636-2100,covered,scope match
+636-2100,outside_scope,scope conflict
+636-2100,incomplete,insufficient
+636-2100,no_event,unexplained
+636-2100,same_origin,insufficient
+637-2101,covered,scope match
+637-2101,outside_scope,scope conflict
+637-2101,incomplete,insufficient
+637-2101,no_event,unexplained
+637-2101,same_origin,insufficient
+638-2102,covered,scope match
+638-2102,outside_scope,scope conflict
+638-2102,incomplete,insufficient
+638-2102,no_event,unexplained
+638-2102,same_origin,insufficient
+639-2103,covered,scope match
+639-2103,outside_scope,scope conflict
+639-2103,incomplete,insufficient
+639-2103,no_event,unexplained
+639-2103,same_origin,insufficient
+640-2104,covered,scope match
+640-2104,outside_scope,scope conflict
+640-2104,incomplete,insufficient
+640-2104,no_event,unexplained
+640-2104,same_origin,insufficient
+641-2105,covered,scope match
+641-2105,outside_scope,scope conflict
+641-2105,incomplete,insufficient
+641-2105,no_event,unexplained
+641-2105,same_origin,insufficient
+642-2106,covered,scope match
+642-2106,outside_scope,scope conflict
+642-2106,incomplete,insufficient
+642-2106,no_event,unexplained
+642-2106,same_origin,insufficient
+643-2107,covered,scope match
+643-2107,outside_scope,scope conflict
+643-2107,incomplete,insufficient
+643-2107,no_event,unexplained
+643-2107,same_origin,insufficient
+644-2108,covered,scope match
+644-2108,outside_scope,scope conflict
+644-2108,incomplete,insufficient
+644-2108,no_event,unexplained
+644-2108,same_origin,insufficient
+645-2109,covered,scope match
+645-2109,outside_scope,scope conflict
+645-2109,incomplete,insufficient
+645-2109,no_event,unexplained
+645-2109,same_origin,insufficient
+646-2110,covered,scope match
+646-2110,outside_scope,scope conflict
+646-2110,incomplete,insufficient
+646-2110,no_event,unexplained
+646-2110,same_origin,insufficient
+647-2111,covered,scope match
+647-2111,outside_scope,scope conflict
+647-2111,incomplete,insufficient
+647-2111,no_event,unexplained
+647-2111,same_origin,insufficient
+648-2112,covered,scope match
+648-2112,outside_scope,scope conflict
+648-2112,incomplete,insufficient
+648-2112,no_event,unexplained
+648-2112,same_origin,insufficient
+649-2113,covered,scope match
+649-2113,outside_scope,scope conflict
+649-2113,incomplete,insufficient
+649-2113,no_event,unexplained
+649-2113,same_origin,insufficient
+650-2114,covered,scope match
+650-2114,outside_scope,scope conflict
+650-2114,incomplete,insufficient
+650-2114,no_event,unexplained
+650-2114,same_origin,insufficient
+652-2116,covered,scope match
+652-2116,outside_scope,scope conflict
+652-2116,incomplete,insufficient
+652-2116,no_event,unexplained
+652-2116,same_origin,insufficient
+653-2117,covered,scope match
+653-2117,outside_scope,scope conflict
+653-2117,incomplete,insufficient
+653-2117,no_event,unexplained
+653-2117,same_origin,insufficient
+654-2118,covered,scope match
+654-2118,outside_scope,scope conflict
+654-2118,incomplete,insufficient
+654-2118,no_event,unexplained
+654-2118,same_origin,insufficient
+655-2119,covered,scope match
+655-2119,outside_scope,scope conflict
+655-2119,incomplete,insufficient
+655-2119,no_event,unexplained
+655-2119,same_origin,insufficient
+656-2120,covered,scope match
+656-2120,outside_scope,scope conflict
+656-2120,incomplete,insufficient
+656-2120,no_event,unexplained
+656-2120,same_origin,insufficient
+657-2121,covered,scope match
+657-2121,outside_scope,scope conflict
+657-2121,incomplete,insufficient
+657-2121,no_event,unexplained
+657-2121,same_origin,insufficient
+658-2122,covered,scope match
+658-2122,outside_scope,scope conflict
+658-2122,incomplete,insufficient
+658-2122,no_event,unexplained
+658-2122,same_origin,insufficient
+659-2123,covered,scope match
+659-2123,outside_scope,scope conflict
+659-2123,incomplete,insufficient
+659-2123,no_event,unexplained
+659-2123,same_origin,insufficient
+660-2124,covered,scope match
+660-2124,outside_scope,scope conflict
+660-2124,incomplete,insufficient
+660-2124,no_event,unexplained
+660-2124,same_origin,insufficient
+661-2125,covered,scope match
+661-2125,outside_scope,scope conflict
+661-2125,incomplete,insufficient
+661-2125,no_event,unexplained
+661-2125,same_origin,insufficient
+662-2126,covered,scope match
+662-2126,outside_scope,scope conflict
+662-2126,incomplete,insufficient
+662-2126,no_event,unexplained
+662-2126,same_origin,insufficient
+663-2127,covered,scope match
+663-2127,outside_scope,scope conflict
+663-2127,incomplete,insufficient
+663-2127,no_event,unexplained
+663-2127,same_origin,insufficient
+664-2128,covered,scope match
+664-2128,outside_scope,scope conflict
+664-2128,incomplete,insufficient
+664-2128,no_event,unexplained
+664-2128,same_origin,insufficient
+665-2129,covered,scope match
+665-2129,outside_scope,scope conflict
+665-2129,incomplete,insufficient
+665-2129,no_event,unexplained
+665-2129,same_origin,insufficient
+666-2130,covered,scope match
+666-2130,outside_scope,scope conflict
+666-2130,incomplete,insufficient
+666-2130,no_event,unexplained
+666-2130,same_origin,insufficient
+667-2131,covered,scope match
+667-2131,outside_scope,scope conflict
+667-2131,incomplete,insufficient
+667-2131,no_event,unexplained
+667-2131,same_origin,insufficient
+668-2132,covered,scope match
+668-2132,outside_scope,scope conflict
+668-2132,incomplete,insufficient
+668-2132,no_event,unexplained
+668-2132,same_origin,insufficient
+669-2133,covered,scope match
+669-2133,outside_scope,scope conflict
+669-2133,incomplete,insufficient
+669-2133,no_event,unexplained
+669-2133,same_origin,insufficient
+670-2134,covered,scope match
+670-2134,outside_scope,scope conflict
+670-2134,incomplete,insufficient
+670-2134,no_event,unexplained
+670-2134,same_origin,insufficient
+671-2135,covered,scope match
+671-2135,outside_scope,scope conflict
+671-2135,incomplete,insufficient
+671-2135,no_event,unexplained
+671-2135,same_origin,insufficient
+672-2136,covered,scope match
+672-2136,outside_scope,scope conflict
+672-2136,incomplete,insufficient
+672-2136,no_event,unexplained
+672-2136,same_origin,insufficient
+673-2137,covered,scope match
+673-2137,outside_scope,scope conflict
+673-2137,incomplete,insufficient
+673-2137,no_event,unexplained
+673-2137,same_origin,insufficient
+674-2138,covered,scope match
+674-2138,outside_scope,scope conflict
+674-2138,incomplete,insufficient
+674-2138,no_event,unexplained
+674-2138,same_origin,insufficient
+675-2139,covered,scope match
+675-2139,outside_scope,scope conflict
+675-2139,incomplete,insufficient
+675-2139,no_event,unexplained
+675-2139,same_origin,insufficient
+676-2140,covered,scope match
+676-2140,outside_scope,scope conflict
+676-2140,incomplete,insufficient
+676-2140,no_event,unexplained
+676-2140,same_origin,insufficient
+677-2141,covered,scope match
+677-2141,outside_scope,scope conflict
+677-2141,incomplete,insufficient
+677-2141,no_event,unexplained
+677-2141,same_origin,insufficient
+678-2142,covered,scope match
+678-2142,outside_scope,scope conflict
+678-2142,incomplete,insufficient
+678-2142,no_event,unexplained
+678-2142,same_origin,insufficient
+679-2143,covered,scope match
+679-2143,outside_scope,scope conflict
+679-2143,incomplete,insufficient
+679-2143,no_event,unexplained
+679-2143,same_origin,insufficient
+680-2144,covered,scope match
+680-2144,outside_scope,scope conflict
+680-2144,incomplete,insufficient
+680-2144,no_event,unexplained
+680-2144,same_origin,insufficient
+681-2145,covered,scope match
+681-2145,outside_scope,scope conflict
+681-2145,incomplete,insufficient
+681-2145,no_event,unexplained
+681-2145,same_origin,insufficient
+682-2146,covered,scope match
+682-2146,outside_scope,scope conflict
+682-2146,incomplete,insufficient
+682-2146,no_event,unexplained
+682-2146,same_origin,insufficient
+683-2147,covered,scope match
+683-2147,outside_scope,scope conflict
+683-2147,incomplete,insufficient
+683-2147,no_event,unexplained
+683-2147,same_origin,insufficient
+684-2148,covered,scope match
+684-2148,outside_scope,scope conflict
+684-2148,incomplete,insufficient
+684-2148,no_event,unexplained
+684-2148,same_origin,insufficient
+685-2149,covered,scope match
+685-2149,outside_scope,scope conflict
+685-2149,incomplete,insufficient
+685-2149,no_event,unexplained
+685-2149,same_origin,insufficient
+686-2150,covered,scope match
+686-2150,outside_scope,scope conflict
+686-2150,incomplete,insufficient
+686-2150,no_event,unexplained
+686-2150,same_origin,insufficient
+687-2151,covered,scope match
+687-2151,outside_scope,scope conflict
+687-2151,incomplete,insufficient
+687-2151,no_event,unexplained
+687-2151,same_origin,insufficient
+688-2152,covered,scope match
+688-2152,outside_scope,scope conflict
+688-2152,incomplete,insufficient
+688-2152,no_event,unexplained
+688-2152,same_origin,insufficient
+689-2153,covered,scope match
+689-2153,outside_scope,scope conflict
+689-2153,incomplete,insufficient
+689-2153,no_event,unexplained
+689-2153,same_origin,insufficient
+690-2154,covered,scope match
+690-2154,outside_scope,scope conflict
+690-2154,incomplete,insufficient
+690-2154,no_event,unexplained
+690-2154,same_origin,insufficient
+691-2155,covered,scope match
+691-2155,outside_scope,scope conflict
+691-2155,incomplete,insufficient
+691-2155,no_event,unexplained
+691-2155,same_origin,insufficient
+693-2157,covered,scope match
+693-2157,outside_scope,scope conflict
+693-2157,incomplete,insufficient
+693-2157,no_event,unexplained
+693-2157,same_origin,insufficient
+694-2158,covered,scope match
+694-2158,outside_scope,scope conflict
+694-2158,incomplete,insufficient
+694-2158,no_event,unexplained
+694-2158,same_origin,insufficient
+695-2159,covered,scope match
+695-2159,outside_scope,scope conflict
+695-2159,incomplete,insufficient
+695-2159,no_event,unexplained
+695-2159,same_origin,insufficient
+696-2160,covered,scope match
+696-2160,outside_scope,scope conflict
+696-2160,incomplete,insufficient
+696-2160,no_event,unexplained
+696-2160,same_origin,insufficient
+697-2161,covered,scope match
+697-2161,outside_scope,scope conflict
+697-2161,incomplete,insufficient
+697-2161,no_event,unexplained
+697-2161,same_origin,insufficient
+698-2162,covered,scope match
+698-2162,outside_scope,scope conflict
+698-2162,incomplete,insufficient
+698-2162,no_event,unexplained
+698-2162,same_origin,insufficient
+699-2163,covered,scope match
+699-2163,outside_scope,scope conflict
+699-2163,incomplete,insufficient
+699-2163,no_event,unexplained
+699-2163,same_origin,insufficient
+700-2164,covered,scope match
+700-2164,outside_scope,scope conflict
+700-2164,incomplete,insufficient
+700-2164,no_event,unexplained
+700-2164,same_origin,insufficient
+701-2165,covered,scope match
+701-2165,outside_scope,scope conflict
+701-2165,incomplete,insufficient
+701-2165,no_event,unexplained
+701-2165,same_origin,insufficient
+702-2166,covered,scope match
+702-2166,outside_scope,scope conflict
+702-2166,incomplete,insufficient
+702-2166,no_event,unexplained
+702-2166,same_origin,insufficient
+703-2167,covered,scope match
+703-2167,outside_scope,scope conflict
+703-2167,incomplete,insufficient
+703-2167,no_event,unexplained
+703-2167,same_origin,insufficient
+704-2168,covered,scope match
+704-2168,outside_scope,scope conflict
+704-2168,incomplete,insufficient
+704-2168,no_event,unexplained
+704-2168,same_origin,insufficient
+705-2169,covered,scope match
+705-2169,outside_scope,scope conflict
+705-2169,incomplete,insufficient
+705-2169,no_event,unexplained
+705-2169,same_origin,insufficient
+706-2170,covered,scope match
+706-2170,outside_scope,scope conflict
+706-2170,incomplete,insufficient
+706-2170,no_event,unexplained
+706-2170,same_origin,insufficient
+707-2171,covered,scope match
+707-2171,outside_scope,scope conflict
+707-2171,incomplete,insufficient
+707-2171,no_event,unexplained
+707-2171,same_origin,insufficient
+708-2172,covered,scope match
+708-2172,outside_scope,scope conflict
+708-2172,incomplete,insufficient
+708-2172,no_event,unexplained
+708-2172,same_origin,insufficient
+709-2173,covered,scope match
+709-2173,outside_scope,scope conflict
+709-2173,incomplete,insufficient
+709-2173,no_event,unexplained
+709-2173,same_origin,insufficient
+710-2174,covered,scope match
+710-2174,outside_scope,scope conflict
+710-2174,incomplete,insufficient
+710-2174,no_event,unexplained
+710-2174,same_origin,insufficient
+711-2175,covered,scope match
+711-2175,outside_scope,scope conflict
+711-2175,incomplete,insufficient
+711-2175,no_event,unexplained
+711-2175,same_origin,insufficient
+712-2176,covered,scope match
+712-2176,outside_scope,scope conflict
+712-2176,incomplete,insufficient
+712-2176,no_event,unexplained
+712-2176,same_origin,insufficient
+713-2177,covered,scope match
+713-2177,outside_scope,scope conflict
+713-2177,incomplete,insufficient
+713-2177,no_event,unexplained
+713-2177,same_origin,insufficient
+714-2178,covered,scope match
+714-2178,outside_scope,scope conflict
+714-2178,incomplete,insufficient
+714-2178,no_event,unexplained
+714-2178,same_origin,insufficient
+715-2179,covered,scope match
+715-2179,outside_scope,scope conflict
+715-2179,incomplete,insufficient
+715-2179,no_event,unexplained
+715-2179,same_origin,insufficient
+716-2180,covered,scope match
+716-2180,outside_scope,scope conflict
+716-2180,incomplete,insufficient
+716-2180,no_event,unexplained
+716-2180,same_origin,insufficient
+717-2181,covered,scope match
+717-2181,outside_scope,scope conflict
+717-2181,incomplete,insufficient
+717-2181,no_event,unexplained
+717-2181,same_origin,insufficient
+718-2182,covered,scope match
+718-2182,outside_scope,scope conflict
+718-2182,incomplete,insufficient
+718-2182,no_event,unexplained
+718-2182,same_origin,insufficient
+719-2183,covered,scope match
+719-2183,outside_scope,scope conflict
+719-2183,incomplete,insufficient
+719-2183,no_event,unexplained
+719-2183,same_origin,insufficient
+720-2184,covered,scope match
+720-2184,outside_scope,scope conflict
+720-2184,incomplete,insufficient
+720-2184,no_event,unexplained
+720-2184,same_origin,insufficient
+721-2185,covered,scope match
+721-2185,outside_scope,scope conflict
+721-2185,incomplete,insufficient
+721-2185,no_event,unexplained
+721-2185,same_origin,insufficient
+722-2186,covered,scope match
+722-2186,outside_scope,scope conflict
+722-2186,incomplete,insufficient
+722-2186,no_event,unexplained
+722-2186,same_origin,insufficient
+723-2187,covered,scope match
+723-2187,outside_scope,scope conflict
+723-2187,incomplete,insufficient
+723-2187,no_event,unexplained
+723-2187,same_origin,insufficient
+724-2188,covered,scope match
+724-2188,outside_scope,scope conflict
+724-2188,incomplete,insufficient
+724-2188,no_event,unexplained
+724-2188,same_origin,insufficient
+725-2189,covered,scope match
+725-2189,outside_scope,scope conflict
+725-2189,incomplete,insufficient
+725-2189,no_event,unexplained
+725-2189,same_origin,insufficient
+726-2190,covered,scope match
+726-2190,outside_scope,scope conflict
+726-2190,incomplete,insufficient
+726-2190,no_event,unexplained
+726-2190,same_origin,insufficient
+727-2191,covered,scope match
+727-2191,outside_scope,scope conflict
+727-2191,incomplete,insufficient
+727-2191,no_event,unexplained
+727-2191,same_origin,insufficient
+728-2192,covered,scope match
+728-2192,outside_scope,scope conflict
+728-2192,incomplete,insufficient
+728-2192,no_event,unexplained
+728-2192,same_origin,insufficient
+729-2193,covered,scope match
+729-2193,outside_scope,scope conflict
+729-2193,incomplete,insufficient
+729-2193,no_event,unexplained
+729-2193,same_origin,insufficient
+730-2194,covered,scope match
+730-2194,outside_scope,scope conflict
+730-2194,incomplete,insufficient
+730-2194,no_event,unexplained
+730-2194,same_origin,insufficient
+731-2195,covered,scope match
+731-2195,outside_scope,scope conflict
+731-2195,incomplete,insufficient
+731-2195,no_event,unexplained
+731-2195,same_origin,insufficient
+732-2196,covered,scope match
+732-2196,outside_scope,scope conflict
+732-2196,incomplete,insufficient
+732-2196,no_event,unexplained
+732-2196,same_origin,insufficient
+1343-2075,covered,scope match
+1343-2075,outside_scope,scope conflict
+1343-2075,incomplete,insufficient
+1343-2075,no_event,unexplained
+1343-2075,same_origin,insufficient
+1344-2076,covered,scope match
+1344-2076,outside_scope,scope conflict
+1344-2076,incomplete,insufficient
+1344-2076,no_event,unexplained
+1344-2076,same_origin,insufficient
+1345-2077,covered,scope match
+1345-2077,outside_scope,scope conflict
+1345-2077,incomplete,insufficient
+1345-2077,no_event,unexplained
+1345-2077,same_origin,insufficient
+1346-2078,covered,scope match
+1346-2078,outside_scope,scope conflict
+1346-2078,incomplete,insufficient
+1346-2078,no_event,unexplained
+1346-2078,same_origin,insufficient
+1347-2079,covered,scope match
+1347-2079,outside_scope,scope conflict
+1347-2079,incomplete,insufficient
+1347-2079,no_event,unexplained
+1347-2079,same_origin,insufficient
+1348-2080,covered,scope match
+1348-2080,outside_scope,scope conflict
+1348-2080,incomplete,insufficient
+1348-2080,no_event,unexplained
+1348-2080,same_origin,insufficient
+1349-2081,covered,scope match
+1349-2081,outside_scope,scope conflict
+1349-2081,incomplete,insufficient
+1349-2081,no_event,unexplained
+1349-2081,same_origin,insufficient
+1350-2082,covered,scope match
+1350-2082,outside_scope,scope conflict
+1350-2082,incomplete,insufficient
+1350-2082,no_event,unexplained
+1350-2082,same_origin,insufficient
+1351-2083,covered,scope match
+1351-2083,outside_scope,scope conflict
+1351-2083,incomplete,insufficient
+1351-2083,no_event,unexplained
+1351-2083,same_origin,insufficient
+1352-2084,covered,scope match
+1352-2084,outside_scope,scope conflict
+1352-2084,incomplete,insufficient
+1352-2084,no_event,unexplained
+1352-2084,same_origin,insufficient
+1353-2085,covered,scope match
+1353-2085,outside_scope,scope conflict
+1353-2085,incomplete,insufficient
+1353-2085,no_event,unexplained
+1353-2085,same_origin,insufficient
+1354-2086,covered,scope match
+1354-2086,outside_scope,scope conflict
+1354-2086,incomplete,insufficient
+1354-2086,no_event,unexplained
+1354-2086,same_origin,insufficient
+1355-2087,covered,scope match
+1355-2087,outside_scope,scope conflict
+1355-2087,incomplete,insufficient
+1355-2087,no_event,unexplained
+1355-2087,same_origin,insufficient
+1356-2088,covered,scope match
+1356-2088,outside_scope,scope conflict
+1356-2088,incomplete,insufficient
+1356-2088,no_event,unexplained
+1356-2088,same_origin,insufficient
+1357-2089,covered,scope match
+1357-2089,outside_scope,scope conflict
+1357-2089,incomplete,insufficient
+1357-2089,no_event,unexplained
+1357-2089,same_origin,insufficient
+1358-2090,covered,scope match
+1358-2090,outside_scope,scope conflict
+1358-2090,incomplete,insufficient
+1358-2090,no_event,unexplained
+1358-2090,same_origin,insufficient
+1359-2091,covered,scope match
+1359-2091,outside_scope,scope conflict
+1359-2091,incomplete,insufficient
+1359-2091,no_event,unexplained
+1359-2091,same_origin,insufficient
+1360-2092,covered,scope match
+1360-2092,outside_scope,scope conflict
+1360-2092,incomplete,insufficient
+1360-2092,no_event,unexplained
+1360-2092,same_origin,insufficient
+1361-2093,covered,scope match
+1361-2093,outside_scope,scope conflict
+1361-2093,incomplete,insufficient
+1361-2093,no_event,unexplained
+1361-2093,same_origin,insufficient
+1362-2094,covered,scope match
+1362-2094,outside_scope,scope conflict
+1362-2094,incomplete,insufficient
+1362-2094,no_event,unexplained
+1362-2094,same_origin,insufficient
+1363-2095,covered,scope match
+1363-2095,outside_scope,scope conflict
+1363-2095,incomplete,insufficient
+1363-2095,no_event,unexplained
+1363-2095,same_origin,insufficient
+1364-2096,covered,scope match
+1364-2096,outside_scope,scope conflict
+1364-2096,incomplete,insufficient
+1364-2096,no_event,unexplained
+1364-2096,same_origin,insufficient
+1365-2097,covered,scope match
+1365-2097,outside_scope,scope conflict
+1365-2097,incomplete,insufficient
+1365-2097,no_event,unexplained
+1365-2097,same_origin,insufficient
+1366-2098,covered,scope match
+1366-2098,outside_scope,scope conflict
+1366-2098,incomplete,insufficient
+1366-2098,no_event,unexplained
+1366-2098,same_origin,insufficient
+1367-2099,covered,scope match
+1367-2099,outside_scope,scope conflict
+1367-2099,incomplete,insufficient
+1367-2099,no_event,unexplained
+1367-2099,same_origin,insufficient
+1368-2100,covered,scope match
+1368-2100,outside_scope,scope conflict
+1368-2100,incomplete,insufficient
+1368-2100,no_event,unexplained
+1368-2100,same_origin,insufficient
+1369-2101,covered,scope match
+1369-2101,outside_scope,scope conflict
+1369-2101,incomplete,insufficient
+1369-2101,no_event,unexplained
+1369-2101,same_origin,insufficient
+1370-2102,covered,scope match
+1370-2102,outside_scope,scope conflict
+1370-2102,incomplete,insufficient
+1370-2102,no_event,unexplained
+1370-2102,same_origin,insufficient
+1371-2103,covered,scope match
+1371-2103,outside_scope,scope conflict
+1371-2103,incomplete,insufficient
+1371-2103,no_event,unexplained
+1371-2103,same_origin,insufficient
+1372-2104,covered,scope match
+1372-2104,outside_scope,scope conflict
+1372-2104,incomplete,insufficient
+1372-2104,no_event,unexplained
+1372-2104,same_origin,insufficient
+1373-2105,covered,scope match
+1373-2105,outside_scope,scope conflict
+1373-2105,incomplete,insufficient
+1373-2105,no_event,unexplained
+1373-2105,same_origin,insufficient
+1374-2106,covered,scope match
+1374-2106,outside_scope,scope conflict
+1374-2106,incomplete,insufficient
+1374-2106,no_event,unexplained
+1374-2106,same_origin,insufficient
+1375-2107,covered,scope match
+1375-2107,outside_scope,scope conflict
+1375-2107,incomplete,insufficient
+1375-2107,no_event,unexplained
+1375-2107,same_origin,insufficient
+1376-2108,covered,scope match
+1376-2108,outside_scope,scope conflict
+1376-2108,incomplete,insufficient
+1376-2108,no_event,unexplained
+1376-2108,same_origin,insufficient
+1377-2109,covered,scope match
+1377-2109,outside_scope,scope conflict
+1377-2109,incomplete,insufficient
+1377-2109,no_event,unexplained
+1377-2109,same_origin,insufficient
+1378-2110,covered,scope match
+1378-2110,outside_scope,scope conflict
+1378-2110,incomplete,insufficient
+1378-2110,no_event,unexplained
+1378-2110,same_origin,insufficient
+1379-2111,covered,scope match
+1379-2111,outside_scope,scope conflict
+1379-2111,incomplete,insufficient
+1379-2111,no_event,unexplained
+1379-2111,same_origin,insufficient
+1380-2112,covered,scope match
+1380-2112,outside_scope,scope conflict
+1380-2112,incomplete,insufficient
+1380-2112,no_event,unexplained
+1380-2112,same_origin,insufficient
+1381-2113,covered,scope match
+1381-2113,outside_scope,scope conflict
+1381-2113,incomplete,insufficient
+1381-2113,no_event,unexplained
+1381-2113,same_origin,insufficient
+1382-2114,covered,scope match
+1382-2114,outside_scope,scope conflict
+1382-2114,incomplete,insufficient
+1382-2114,no_event,unexplained
+1382-2114,same_origin,insufficient
+1384-2116,covered,scope match
+1384-2116,outside_scope,scope conflict
+1384-2116,incomplete,insufficient
+1384-2116,no_event,unexplained
+1384-2116,same_origin,insufficient
+1385-2117,covered,scope match
+1385-2117,outside_scope,scope conflict
+1385-2117,incomplete,insufficient
+1385-2117,no_event,unexplained
+1385-2117,same_origin,insufficient
+1386-2118,covered,scope match
+1386-2118,outside_scope,scope conflict
+1386-2118,incomplete,insufficient
+1386-2118,no_event,unexplained
+1386-2118,same_origin,insufficient
+1387-2119,covered,scope match
+1387-2119,outside_scope,scope conflict
+1387-2119,incomplete,insufficient
+1387-2119,no_event,unexplained
+1387-2119,same_origin,insufficient
+1388-2120,covered,scope match
+1388-2120,outside_scope,scope conflict
+1388-2120,incomplete,insufficient
+1388-2120,no_event,unexplained
+1388-2120,same_origin,insufficient
+1389-2121,covered,scope match
+1389-2121,outside_scope,scope conflict
+1389-2121,incomplete,insufficient
+1389-2121,no_event,unexplained
+1389-2121,same_origin,insufficient
+1390-2122,covered,scope match
+1390-2122,outside_scope,scope conflict
+1390-2122,incomplete,insufficient
+1390-2122,no_event,unexplained
+1390-2122,same_origin,insufficient
+1391-2123,covered,scope match
+1391-2123,outside_scope,scope conflict
+1391-2123,incomplete,insufficient
+1391-2123,no_event,unexplained
+1391-2123,same_origin,insufficient
+1392-2124,covered,scope match
+1392-2124,outside_scope,scope conflict
+1392-2124,incomplete,insufficient
+1392-2124,no_event,unexplained
+1392-2124,same_origin,insufficient
+1393-2125,covered,scope match
+1393-2125,outside_scope,scope conflict
+1393-2125,incomplete,insufficient
+1393-2125,no_event,unexplained
+1393-2125,same_origin,insufficient
+1394-2126,covered,scope match
+1394-2126,outside_scope,scope conflict
+1394-2126,incomplete,insufficient
+1394-2126,no_event,unexplained
+1394-2126,same_origin,insufficient
+1395-2127,covered,scope match
+1395-2127,outside_scope,scope conflict
+1395-2127,incomplete,insufficient
+1395-2127,no_event,unexplained
+1395-2127,same_origin,insufficient
+1396-2128,covered,scope match
+1396-2128,outside_scope,scope conflict
+1396-2128,incomplete,insufficient
+1396-2128,no_event,unexplained
+1396-2128,same_origin,insufficient
+1397-2129,covered,scope match
+1397-2129,outside_scope,scope conflict
+1397-2129,incomplete,insufficient
+1397-2129,no_event,unexplained
+1397-2129,same_origin,insufficient
+1398-2130,covered,scope match
+1398-2130,outside_scope,scope conflict
+1398-2130,incomplete,insufficient
+1398-2130,no_event,unexplained
+1398-2130,same_origin,insufficient
+1399-2131,covered,scope match
+1399-2131,outside_scope,scope conflict
+1399-2131,incomplete,insufficient
+1399-2131,no_event,unexplained
+1399-2131,same_origin,insufficient
+1400-2132,covered,scope match
+1400-2132,outside_scope,scope conflict
+1400-2132,incomplete,insufficient
+1400-2132,no_event,unexplained
+1400-2132,same_origin,insufficient
+1401-2133,covered,scope match
+1401-2133,outside_scope,scope conflict
+1401-2133,incomplete,insufficient
+1401-2133,no_event,unexplained
+1401-2133,same_origin,insufficient
+1402-2134,covered,scope match
+1402-2134,outside_scope,scope conflict
+1402-2134,incomplete,insufficient
+1402-2134,no_event,unexplained
+1402-2134,same_origin,insufficient
+1403-2135,covered,scope match
+1403-2135,outside_scope,scope conflict
+1403-2135,incomplete,insufficient
+1403-2135,no_event,unexplained
+1403-2135,same_origin,insufficient
+1404-2136,covered,scope match
+1404-2136,outside_scope,scope conflict
+1404-2136,incomplete,insufficient
+1404-2136,no_event,unexplained
+1404-2136,same_origin,insufficient
+1405-2137,covered,scope match
+1405-2137,outside_scope,scope conflict
+1405-2137,incomplete,insufficient
+1405-2137,no_event,unexplained
+1405-2137,same_origin,insufficient
+1406-2138,covered,scope match
+1406-2138,outside_scope,scope conflict
+1406-2138,incomplete,insufficient
+1406-2138,no_event,unexplained
+1406-2138,same_origin,insufficient
+1407-2139,covered,scope match
+1407-2139,outside_scope,scope conflict
+1407-2139,incomplete,insufficient
+1407-2139,no_event,unexplained
+1407-2139,same_origin,insufficient
+1408-2140,covered,scope match
+1408-2140,outside_scope,scope conflict
+1408-2140,incomplete,insufficient
+1408-2140,no_event,unexplained
+1408-2140,same_origin,insufficient
+1409-2141,covered,scope match
+1409-2141,outside_scope,scope conflict
+1409-2141,incomplete,insufficient
+1409-2141,no_event,unexplained
+1409-2141,same_origin,insufficient
+1410-2142,covered,scope match
+1410-2142,outside_scope,scope conflict
+1410-2142,incomplete,insufficient
+1410-2142,no_event,unexplained
+1410-2142,same_origin,insufficient
+1411-2143,covered,scope match
+1411-2143,outside_scope,scope conflict
+1411-2143,incomplete,insufficient
+1411-2143,no_event,unexplained
+1411-2143,same_origin,insufficient
+1412-2144,covered,scope match
+1412-2144,outside_scope,scope conflict
+1412-2144,incomplete,insufficient
+1412-2144,no_event,unexplained
+1412-2144,same_origin,insufficient
+1413-2145,covered,scope match
+1413-2145,outside_scope,scope conflict
+1413-2145,incomplete,insufficient
+1413-2145,no_event,unexplained
+1413-2145,same_origin,insufficient
+1414-2146,covered,scope match
+1414-2146,outside_scope,scope conflict
+1414-2146,incomplete,insufficient
+1414-2146,no_event,unexplained
+1414-2146,same_origin,insufficient
+1415-2147,covered,scope match
+1415-2147,outside_scope,scope conflict
+1415-2147,incomplete,insufficient
+1415-2147,no_event,unexplained
+1415-2147,same_origin,insufficient
+1416-2148,covered,scope match
+1416-2148,outside_scope,scope conflict
+1416-2148,incomplete,insufficient
+1416-2148,no_event,unexplained
+1416-2148,same_origin,insufficient
+1417-2149,covered,scope match
+1417-2149,outside_scope,scope conflict
+1417-2149,incomplete,insufficient
+1417-2149,no_event,unexplained
+1417-2149,same_origin,insufficient
+1418-2150,covered,scope match
+1418-2150,outside_scope,scope conflict
+1418-2150,incomplete,insufficient
+1418-2150,no_event,unexplained
+1418-2150,same_origin,insufficient
+1419-2151,covered,scope match
+1419-2151,outside_scope,scope conflict
+1419-2151,incomplete,insufficient
+1419-2151,no_event,unexplained
+1419-2151,same_origin,insufficient
+1420-2152,covered,scope match
+1420-2152,outside_scope,scope conflict
+1420-2152,incomplete,insufficient
+1420-2152,no_event,unexplained
+1420-2152,same_origin,insufficient
+1421-2153,covered,scope match
+1421-2153,outside_scope,scope conflict
+1421-2153,incomplete,insufficient
+1421-2153,no_event,unexplained
+1421-2153,same_origin,insufficient
+1422-2154,covered,scope match
+1422-2154,outside_scope,scope conflict
+1422-2154,incomplete,insufficient
+1422-2154,no_event,unexplained
+1422-2154,same_origin,insufficient
+1423-2155,covered,scope match
+1423-2155,outside_scope,scope conflict
+1423-2155,incomplete,insufficient
+1423-2155,no_event,unexplained
+1423-2155,same_origin,insufficient
+1425-2157,covered,scope match
+1425-2157,outside_scope,scope conflict
+1425-2157,incomplete,insufficient
+1425-2157,no_event,unexplained
+1425-2157,same_origin,insufficient
+1426-2158,covered,scope match
+1426-2158,outside_scope,scope conflict
+1426-2158,incomplete,insufficient
+1426-2158,no_event,unexplained
+1426-2158,same_origin,insufficient
+1427-2159,covered,scope match
+1427-2159,outside_scope,scope conflict
+1427-2159,incomplete,insufficient
+1427-2159,no_event,unexplained
+1427-2159,same_origin,insufficient
+1428-2160,covered,scope match
+1428-2160,outside_scope,scope conflict
+1428-2160,incomplete,insufficient
+1428-2160,no_event,unexplained
+1428-2160,same_origin,insufficient
+1429-2161,covered,scope match
+1429-2161,outside_scope,scope conflict
+1429-2161,incomplete,insufficient
+1429-2161,no_event,unexplained
+1429-2161,same_origin,insufficient
+1430-2162,covered,scope match
+1430-2162,outside_scope,scope conflict
+1430-2162,incomplete,insufficient
+1430-2162,no_event,unexplained
+1430-2162,same_origin,insufficient
+1431-2163,covered,scope match
+1431-2163,outside_scope,scope conflict
+1431-2163,incomplete,insufficient
+1431-2163,no_event,unexplained
+1431-2163,same_origin,insufficient
+1432-2164,covered,scope match
+1432-2164,outside_scope,scope conflict
+1432-2164,incomplete,insufficient
+1432-2164,no_event,unexplained
+1432-2164,same_origin,insufficient
+1433-2165,covered,scope match
+1433-2165,outside_scope,scope conflict
+1433-2165,incomplete,insufficient
+1433-2165,no_event,unexplained
+1433-2165,same_origin,insufficient
+1434-2166,covered,scope match
+1434-2166,outside_scope,scope conflict
+1434-2166,incomplete,insufficient
+1434-2166,no_event,unexplained
+1434-2166,same_origin,insufficient
+1435-2167,covered,scope match
+1435-2167,outside_scope,scope conflict
+1435-2167,incomplete,insufficient
+1435-2167,no_event,unexplained
+1435-2167,same_origin,insufficient
+1436-2168,covered,scope match
+1436-2168,outside_scope,scope conflict
+1436-2168,incomplete,insufficient
+1436-2168,no_event,unexplained
+1436-2168,same_origin,insufficient
+1437-2169,covered,scope match
+1437-2169,outside_scope,scope conflict
+1437-2169,incomplete,insufficient
+1437-2169,no_event,unexplained
+1437-2169,same_origin,insufficient
+1438-2170,covered,scope match
+1438-2170,outside_scope,scope conflict
+1438-2170,incomplete,insufficient
+1438-2170,no_event,unexplained
+1438-2170,same_origin,insufficient
+1439-2171,covered,scope match
+1439-2171,outside_scope,scope conflict
+1439-2171,incomplete,insufficient
+1439-2171,no_event,unexplained
+1439-2171,same_origin,insufficient
+1440-2172,covered,scope match
+1440-2172,outside_scope,scope conflict
+1440-2172,incomplete,insufficient
+1440-2172,no_event,unexplained
+1440-2172,same_origin,insufficient
+1441-2173,covered,scope match
+1441-2173,outside_scope,scope conflict
+1441-2173,incomplete,insufficient
+1441-2173,no_event,unexplained
+1441-2173,same_origin,insufficient
+1442-2174,covered,scope match
+1442-2174,outside_scope,scope conflict
+1442-2174,incomplete,insufficient
+1442-2174,no_event,unexplained
+1442-2174,same_origin,insufficient
+1443-2175,covered,scope match
+1443-2175,outside_scope,scope conflict
+1443-2175,incomplete,insufficient
+1443-2175,no_event,unexplained
+1443-2175,same_origin,insufficient
+1444-2176,covered,scope match
+1444-2176,outside_scope,scope conflict
+1444-2176,incomplete,insufficient
+1444-2176,no_event,unexplained
+1444-2176,same_origin,insufficient
+1445-2177,covered,scope match
+1445-2177,outside_scope,scope conflict
+1445-2177,incomplete,insufficient
+1445-2177,no_event,unexplained
+1445-2177,same_origin,insufficient
+1446-2178,covered,scope match
+1446-2178,outside_scope,scope conflict
+1446-2178,incomplete,insufficient
+1446-2178,no_event,unexplained
+1446-2178,same_origin,insufficient
+1447-2179,covered,scope match
+1447-2179,outside_scope,scope conflict
+1447-2179,incomplete,insufficient
+1447-2179,no_event,unexplained
+1447-2179,same_origin,insufficient
+1448-2180,covered,scope match
+1448-2180,outside_scope,scope conflict
+1448-2180,incomplete,insufficient
+1448-2180,no_event,unexplained
+1448-2180,same_origin,insufficient
+1449-2181,covered,scope match
+1449-2181,outside_scope,scope conflict
+1449-2181,incomplete,insufficient
+1449-2181,no_event,unexplained
+1449-2181,same_origin,insufficient
+1450-2182,covered,scope match
+1450-2182,outside_scope,scope conflict
+1450-2182,incomplete,insufficient
+1450-2182,no_event,unexplained
+1450-2182,same_origin,insufficient
+1451-2183,covered,scope match
+1451-2183,outside_scope,scope conflict
+1451-2183,incomplete,insufficient
+1451-2183,no_event,unexplained
+1451-2183,same_origin,insufficient
+1452-2184,covered,scope match
+1452-2184,outside_scope,scope conflict
+1452-2184,incomplete,insufficient
+1452-2184,no_event,unexplained
+1452-2184,same_origin,insufficient
+1453-2185,covered,scope match
+1453-2185,outside_scope,scope conflict
+1453-2185,incomplete,insufficient
+1453-2185,no_event,unexplained
+1453-2185,same_origin,insufficient
+1454-2186,covered,scope match
+1454-2186,outside_scope,scope conflict
+1454-2186,incomplete,insufficient
+1454-2186,no_event,unexplained
+1454-2186,same_origin,insufficient
+1455-2197,covered,scope match
+1455-2197,outside_scope,scope conflict
+1455-2197,incomplete,insufficient
+1455-2197,no_event,unexplained
+1455-2197,same_origin,insufficient
+1456-2198,covered,scope match
+1456-2198,outside_scope,scope conflict
+1456-2198,incomplete,insufficient
+1456-2198,no_event,unexplained
+1456-2198,same_origin,insufficient
+1457-2199,covered,scope match
+1457-2199,outside_scope,scope conflict
+1457-2199,incomplete,insufficient
+1457-2199,no_event,unexplained
+1457-2199,same_origin,insufficient
+1458-2200,covered,scope match
+1458-2200,outside_scope,scope conflict
+1458-2200,incomplete,insufficient
+1458-2200,no_event,unexplained
+1458-2200,same_origin,insufficient
+1459-2201,covered,scope match
+1459-2201,outside_scope,scope conflict
+1459-2201,incomplete,insufficient
+1459-2201,no_event,unexplained
+1459-2201,same_origin,insufficient
+1460-2202,covered,scope match
+1460-2202,outside_scope,scope conflict
+1460-2202,incomplete,insufficient
+1460-2202,no_event,unexplained
+1460-2202,same_origin,insufficient
+1461-2203,covered,scope match
+1461-2203,outside_scope,scope conflict
+1461-2203,incomplete,insufficient
+1461-2203,no_event,unexplained
+1461-2203,same_origin,insufficient
+1462-2204,covered,scope match
+1462-2204,outside_scope,scope conflict
+1462-2204,incomplete,insufficient
+1462-2204,no_event,unexplained
+1462-2204,same_origin,insufficient
+1463-2205,covered,scope match
+1463-2205,outside_scope,scope conflict
+1463-2205,incomplete,insufficient
+1463-2205,no_event,unexplained
+1463-2205,same_origin,insufficient
+1464-2187,covered,scope match
+1464-2187,outside_scope,scope conflict
+1464-2187,incomplete,insufficient
+1464-2187,no_event,unexplained
+1464-2187,same_origin,insufficient
+478-1942,covered,scope match
+478-1942,outside_scope,scope conflict
+478-1942,incomplete,insufficient
+478-1942,no_event,unexplained
+478-1942,same_origin,insufficient
+479-1943,covered,scope match
+479-1943,outside_scope,scope conflict
+479-1943,incomplete,insufficient
+479-1943,no_event,unexplained
+479-1943,same_origin,insufficient
+480-1944,covered,scope match
+480-1944,outside_scope,scope conflict
+480-1944,incomplete,insufficient
+480-1944,no_event,unexplained
+480-1944,same_origin,insufficient
+481-1945,covered,scope match
+481-1945,outside_scope,scope conflict
+481-1945,incomplete,insufficient
+481-1945,no_event,unexplained
+481-1945,same_origin,insufficient
+482-1946,covered,scope match
+482-1946,outside_scope,scope conflict
+482-1946,incomplete,insufficient
+482-1946,no_event,unexplained
+482-1946,same_origin,insufficient
+483-1947,covered,scope match
+483-1947,outside_scope,scope conflict
+483-1947,incomplete,insufficient
+483-1947,no_event,unexplained
+483-1947,same_origin,insufficient
+484-1948,covered,scope match
+484-1948,outside_scope,scope conflict
+484-1948,incomplete,insufficient
+484-1948,no_event,unexplained
+484-1948,same_origin,insufficient
+485-1949,covered,scope match
+485-1949,outside_scope,scope conflict
+485-1949,incomplete,insufficient
+485-1949,no_event,unexplained
+485-1949,same_origin,insufficient
+486-1950,covered,scope match
+486-1950,outside_scope,scope conflict
+486-1950,incomplete,insufficient
+486-1950,no_event,unexplained
+486-1950,same_origin,insufficient
+487-1951,covered,scope match
+487-1951,outside_scope,scope conflict
+487-1951,incomplete,insufficient
+487-1951,no_event,unexplained
+487-1951,same_origin,insufficient
+488-1952,covered,scope match
+488-1952,outside_scope,scope conflict
+488-1952,incomplete,insufficient
+488-1952,no_event,unexplained
+488-1952,same_origin,insufficient
+489-1953,covered,scope match
+489-1953,outside_scope,scope conflict
+489-1953,incomplete,insufficient
+489-1953,no_event,unexplained
+489-1953,same_origin,insufficient
+490-1954,covered,scope match
+490-1954,outside_scope,scope conflict
+490-1954,incomplete,insufficient
+490-1954,no_event,unexplained
+490-1954,same_origin,insufficient
+491-1955,covered,scope match
+491-1955,outside_scope,scope conflict
+491-1955,incomplete,insufficient
+491-1955,no_event,unexplained
+491-1955,same_origin,insufficient
+492-1956,covered,scope match
+492-1956,outside_scope,scope conflict
+492-1956,incomplete,insufficient
+492-1956,no_event,unexplained
+492-1956,same_origin,insufficient
+493-1957,covered,scope match
+493-1957,outside_scope,scope conflict
+493-1957,incomplete,insufficient
+493-1957,no_event,unexplained
+493-1957,same_origin,insufficient
+494-1958,covered,scope match
+494-1958,outside_scope,scope conflict
+494-1958,incomplete,insufficient
+494-1958,no_event,unexplained
+494-1958,same_origin,insufficient
+495-1959,covered,scope match
+495-1959,outside_scope,scope conflict
+495-1959,incomplete,insufficient
+495-1959,no_event,unexplained
+495-1959,same_origin,insufficient
+496-1960,covered,scope match
+496-1960,outside_scope,scope conflict
+496-1960,incomplete,insufficient
+496-1960,no_event,unexplained
+496-1960,same_origin,insufficient
+497-1961,covered,scope match
+497-1961,outside_scope,scope conflict
+497-1961,incomplete,insufficient
+497-1961,no_event,unexplained
+497-1961,same_origin,insufficient
+498-1962,covered,scope match
+498-1962,outside_scope,scope conflict
+498-1962,incomplete,insufficient
+498-1962,no_event,unexplained
+498-1962,same_origin,insufficient
+499-1963,covered,scope match
+499-1963,outside_scope,scope conflict
+499-1963,incomplete,insufficient
+499-1963,no_event,unexplained
+499-1963,same_origin,insufficient
+500-1964,covered,scope match
+500-1964,outside_scope,scope conflict
+500-1964,incomplete,insufficient
+500-1964,no_event,unexplained
+500-1964,same_origin,insufficient
+501-1965,covered,scope match
+501-1965,outside_scope,scope conflict
+501-1965,incomplete,insufficient
+501-1965,no_event,unexplained
+501-1965,same_origin,insufficient
+502-1966,covered,scope match
+502-1966,outside_scope,scope conflict
+502-1966,incomplete,insufficient
+502-1966,no_event,unexplained
+502-1966,same_origin,insufficient
+503-1967,covered,scope match
+503-1967,outside_scope,scope conflict
+503-1967,incomplete,insufficient
+503-1967,no_event,unexplained
+503-1967,same_origin,insufficient
+504-1968,covered,scope match
+504-1968,outside_scope,scope conflict
+504-1968,incomplete,insufficient
+504-1968,no_event,unexplained
+504-1968,same_origin,insufficient
+505-1969,covered,scope match
+505-1969,outside_scope,scope conflict
+505-1969,incomplete,insufficient
+505-1969,no_event,unexplained
+505-1969,same_origin,insufficient
+506-1970,covered,scope match
+506-1970,outside_scope,scope conflict
+506-1970,incomplete,insufficient
+506-1970,no_event,unexplained
+506-1970,same_origin,insufficient
+507-1971,covered,scope match
+507-1971,outside_scope,scope conflict
+507-1971,incomplete,insufficient
+507-1971,no_event,unexplained
+507-1971,same_origin,insufficient
+508-1972,covered,scope match
+508-1972,outside_scope,scope conflict
+508-1972,incomplete,insufficient
+508-1972,no_event,unexplained
+508-1972,same_origin,insufficient
+509-1973,covered,scope match
+509-1973,outside_scope,scope conflict
+509-1973,incomplete,insufficient
+509-1973,no_event,unexplained
+509-1973,same_origin,insufficient
+510-1974,covered,scope match
+510-1974,outside_scope,scope conflict
+510-1974,incomplete,insufficient
+510-1974,no_event,unexplained
+510-1974,same_origin,insufficient
+511-1975,covered,scope match
+511-1975,outside_scope,scope conflict
+511-1975,incomplete,insufficient
+511-1975,no_event,unexplained
+511-1975,same_origin,insufficient
+512-1976,covered,scope match
+512-1976,outside_scope,scope conflict
+512-1976,incomplete,insufficient
+512-1976,no_event,unexplained
+512-1976,same_origin,insufficient
+513-1977,covered,scope match
+513-1977,outside_scope,scope conflict
+513-1977,incomplete,insufficient
+513-1977,no_event,unexplained
+513-1977,same_origin,insufficient
+514-1978,covered,scope match
+514-1978,outside_scope,scope conflict
+514-1978,incomplete,insufficient
+514-1978,no_event,unexplained
+514-1978,same_origin,insufficient
+515-1979,covered,scope match
+515-1979,outside_scope,scope conflict
+515-1979,incomplete,insufficient
+515-1979,no_event,unexplained
+515-1979,same_origin,insufficient
+516-1980,covered,scope match
+516-1980,outside_scope,scope conflict
+516-1980,incomplete,insufficient
+516-1980,no_event,unexplained
+516-1980,same_origin,insufficient
+517-1981,covered,scope match
+517-1981,outside_scope,scope conflict
+517-1981,incomplete,insufficient
+517-1981,no_event,unexplained
+517-1981,same_origin,insufficient
+519-1983,covered,scope match
+519-1983,outside_scope,scope conflict
+519-1983,incomplete,insufficient
+519-1983,no_event,unexplained
+519-1983,same_origin,insufficient
+520-1984,covered,scope match
+520-1984,outside_scope,scope conflict
+520-1984,incomplete,insufficient
+520-1984,no_event,unexplained
+520-1984,same_origin,insufficient
+521-1985,covered,scope match
+521-1985,outside_scope,scope conflict
+521-1985,incomplete,insufficient
+521-1985,no_event,unexplained
+521-1985,same_origin,insufficient
+522-1986,covered,scope match
+522-1986,outside_scope,scope conflict
+522-1986,incomplete,insufficient
+522-1986,no_event,unexplained
+522-1986,same_origin,insufficient
+523-1987,covered,scope match
+523-1987,outside_scope,scope conflict
+523-1987,incomplete,insufficient
+523-1987,no_event,unexplained
+523-1987,same_origin,insufficient
+524-1988,covered,scope match
+524-1988,outside_scope,scope conflict
+524-1988,incomplete,insufficient
+524-1988,no_event,unexplained
+524-1988,same_origin,insufficient
+525-1989,covered,scope match
+525-1989,outside_scope,scope conflict
+525-1989,incomplete,insufficient
+525-1989,no_event,unexplained
+525-1989,same_origin,insufficient
+526-1990,covered,scope match
+526-1990,outside_scope,scope conflict
+526-1990,incomplete,insufficient
+526-1990,no_event,unexplained
+526-1990,same_origin,insufficient
+527-1991,covered,scope match
+527-1991,outside_scope,scope conflict
+527-1991,incomplete,insufficient
+527-1991,no_event,unexplained
+527-1991,same_origin,insufficient
+528-1992,covered,scope match
+528-1992,outside_scope,scope conflict
+528-1992,incomplete,insufficient
+528-1992,no_event,unexplained
+528-1992,same_origin,insufficient
+529-1993,covered,scope match
+529-1993,outside_scope,scope conflict
+529-1993,incomplete,insufficient
+529-1993,no_event,unexplained
+529-1993,same_origin,insufficient
+530-1994,covered,scope match
+530-1994,outside_scope,scope conflict
+530-1994,incomplete,insufficient
+530-1994,no_event,unexplained
+530-1994,same_origin,insufficient
+531-1995,covered,scope match
+531-1995,outside_scope,scope conflict
+531-1995,incomplete,insufficient
+531-1995,no_event,unexplained
+531-1995,same_origin,insufficient
+532-1996,covered,scope match
+532-1996,outside_scope,scope conflict
+532-1996,incomplete,insufficient
+532-1996,no_event,unexplained
+532-1996,same_origin,insufficient
+533-1997,covered,scope match
+533-1997,outside_scope,scope conflict
+533-1997,incomplete,insufficient
+533-1997,no_event,unexplained
+533-1997,same_origin,insufficient
+534-1998,covered,scope match
+534-1998,outside_scope,scope conflict
+534-1998,incomplete,insufficient
+534-1998,no_event,unexplained
+534-1998,same_origin,insufficient
+535-1999,covered,scope match
+535-1999,outside_scope,scope conflict
+535-1999,incomplete,insufficient
+535-1999,no_event,unexplained
+535-1999,same_origin,insufficient
+536-2000,covered,scope match
+536-2000,outside_scope,scope conflict
+536-2000,incomplete,insufficient
+536-2000,no_event,unexplained
+536-2000,same_origin,insufficient
+537-2001,covered,scope match
+537-2001,outside_scope,scope conflict
+537-2001,incomplete,insufficient
+537-2001,no_event,unexplained
+537-2001,same_origin,insufficient
+538-2002,covered,scope match
+538-2002,outside_scope,scope conflict
+538-2002,incomplete,insufficient
+538-2002,no_event,unexplained
+538-2002,same_origin,insufficient
+539-2003,covered,scope match
+539-2003,outside_scope,scope conflict
+539-2003,incomplete,insufficient
+539-2003,no_event,unexplained
+539-2003,same_origin,insufficient
+540-2004,covered,scope match
+540-2004,outside_scope,scope conflict
+540-2004,incomplete,insufficient
+540-2004,no_event,unexplained
+540-2004,same_origin,insufficient
+541-2005,covered,scope match
+541-2005,outside_scope,scope conflict
+541-2005,incomplete,insufficient
+541-2005,no_event,unexplained
+541-2005,same_origin,insufficient
+542-2006,covered,scope match
+542-2006,outside_scope,scope conflict
+542-2006,incomplete,insufficient
+542-2006,no_event,unexplained
+542-2006,same_origin,insufficient
+543-2007,covered,scope match
+543-2007,outside_scope,scope conflict
+543-2007,incomplete,insufficient
+543-2007,no_event,unexplained
+543-2007,same_origin,insufficient
+544-2008,covered,scope match
+544-2008,outside_scope,scope conflict
+544-2008,incomplete,insufficient
+544-2008,no_event,unexplained
+544-2008,same_origin,insufficient
+545-2009,covered,scope match
+545-2009,outside_scope,scope conflict
+545-2009,incomplete,insufficient
+545-2009,no_event,unexplained
+545-2009,same_origin,insufficient
+546-2010,covered,scope match
+546-2010,outside_scope,scope conflict
+546-2010,incomplete,insufficient
+546-2010,no_event,unexplained
+546-2010,same_origin,insufficient
+547-2011,covered,scope match
+547-2011,outside_scope,scope conflict
+547-2011,incomplete,insufficient
+547-2011,no_event,unexplained
+547-2011,same_origin,insufficient
+548-2012,covered,scope match
+548-2012,outside_scope,scope conflict
+548-2012,incomplete,insufficient
+548-2012,no_event,unexplained
+548-2012,same_origin,insufficient
+549-2013,covered,scope match
+549-2013,outside_scope,scope conflict
+549-2013,incomplete,insufficient
+549-2013,no_event,unexplained
+549-2013,same_origin,insufficient
+550-2014,covered,scope match
+550-2014,outside_scope,scope conflict
+550-2014,incomplete,insufficient
+550-2014,no_event,unexplained
+550-2014,same_origin,insufficient
+551-2015,covered,scope match
+551-2015,outside_scope,scope conflict
+551-2015,incomplete,insufficient
+551-2015,no_event,unexplained
+551-2015,same_origin,insufficient
+552-2016,covered,scope match
+552-2016,outside_scope,scope conflict
+552-2016,incomplete,insufficient
+552-2016,no_event,unexplained
+552-2016,same_origin,insufficient
+553-2017,covered,scope match
+553-2017,outside_scope,scope conflict
+553-2017,incomplete,insufficient
+553-2017,no_event,unexplained
+553-2017,same_origin,insufficient
+554-2018,covered,scope match
+554-2018,outside_scope,scope conflict
+554-2018,incomplete,insufficient
+554-2018,no_event,unexplained
+554-2018,same_origin,insufficient
+555-2019,covered,scope match
+555-2019,outside_scope,scope conflict
+555-2019,incomplete,insufficient
+555-2019,no_event,unexplained
+555-2019,same_origin,insufficient
+556-2020,covered,scope match
+556-2020,outside_scope,scope conflict
+556-2020,incomplete,insufficient
+556-2020,no_event,unexplained
+556-2020,same_origin,insufficient
+557-2021,covered,scope match
+557-2021,outside_scope,scope conflict
+557-2021,incomplete,insufficient
+557-2021,no_event,unexplained
+557-2021,same_origin,insufficient
+558-2022,covered,scope match
+558-2022,outside_scope,scope conflict
+558-2022,incomplete,insufficient
+558-2022,no_event,unexplained
+558-2022,same_origin,insufficient
+560-2024,covered,scope match
+560-2024,outside_scope,scope conflict
+560-2024,incomplete,insufficient
+560-2024,no_event,unexplained
+560-2024,same_origin,insufficient
+561-2025,covered,scope match
+561-2025,outside_scope,scope conflict
+561-2025,incomplete,insufficient
+561-2025,no_event,unexplained
+561-2025,same_origin,insufficient
+562-2026,covered,scope match
+562-2026,outside_scope,scope conflict
+562-2026,incomplete,insufficient
+562-2026,no_event,unexplained
+562-2026,same_origin,insufficient
+563-2027,covered,scope match
+563-2027,outside_scope,scope conflict
+563-2027,incomplete,insufficient
+563-2027,no_event,unexplained
+563-2027,same_origin,insufficient
+564-2028,covered,scope match
+564-2028,outside_scope,scope conflict
+564-2028,incomplete,insufficient
+564-2028,no_event,unexplained
+564-2028,same_origin,insufficient
+565-2029,covered,scope match
+565-2029,outside_scope,scope conflict
+565-2029,incomplete,insufficient
+565-2029,no_event,unexplained
+565-2029,same_origin,insufficient
+566-2030,covered,scope match
+566-2030,outside_scope,scope conflict
+566-2030,incomplete,insufficient
+566-2030,no_event,unexplained
+566-2030,same_origin,insufficient
+567-2031,covered,scope match
+567-2031,outside_scope,scope conflict
+567-2031,incomplete,insufficient
+567-2031,no_event,unexplained
+567-2031,same_origin,insufficient
+568-2032,covered,scope match
+568-2032,outside_scope,scope conflict
+568-2032,incomplete,insufficient
+568-2032,no_event,unexplained
+568-2032,same_origin,insufficient
+569-2033,covered,scope match
+569-2033,outside_scope,scope conflict
+569-2033,incomplete,insufficient
+569-2033,no_event,unexplained
+569-2033,same_origin,insufficient
+570-2034,covered,scope match
+570-2034,outside_scope,scope conflict
+570-2034,incomplete,insufficient
+570-2034,no_event,unexplained
+570-2034,same_origin,insufficient
+571-2035,covered,scope match
+571-2035,outside_scope,scope conflict
+571-2035,incomplete,insufficient
+571-2035,no_event,unexplained
+571-2035,same_origin,insufficient
+572-2036,covered,scope match
+572-2036,outside_scope,scope conflict
+572-2036,incomplete,insufficient
+572-2036,no_event,unexplained
+572-2036,same_origin,insufficient
+573-2037,covered,scope match
+573-2037,outside_scope,scope conflict
+573-2037,incomplete,insufficient
+573-2037,no_event,unexplained
+573-2037,same_origin,insufficient
+574-2038,covered,scope match
+574-2038,outside_scope,scope conflict
+574-2038,incomplete,insufficient
+574-2038,no_event,unexplained
+574-2038,same_origin,insufficient
+575-2039,covered,scope match
+575-2039,outside_scope,scope conflict
+575-2039,incomplete,insufficient
+575-2039,no_event,unexplained
+575-2039,same_origin,insufficient
+576-2040,covered,scope match
+576-2040,outside_scope,scope conflict
+576-2040,incomplete,insufficient
+576-2040,no_event,unexplained
+576-2040,same_origin,insufficient
+577-2041,covered,scope match
+577-2041,outside_scope,scope conflict
+577-2041,incomplete,insufficient
+577-2041,no_event,unexplained
+577-2041,same_origin,insufficient
+578-2042,covered,scope match
+578-2042,outside_scope,scope conflict
+578-2042,incomplete,insufficient
+578-2042,no_event,unexplained
+578-2042,same_origin,insufficient
+579-2043,covered,scope match
+579-2043,outside_scope,scope conflict
+579-2043,incomplete,insufficient
+579-2043,no_event,unexplained
+579-2043,same_origin,insufficient
+580-2044,covered,scope match
+580-2044,outside_scope,scope conflict
+580-2044,incomplete,insufficient
+580-2044,no_event,unexplained
+580-2044,same_origin,insufficient
+581-2045,covered,scope match
+581-2045,outside_scope,scope conflict
+581-2045,incomplete,insufficient
+581-2045,no_event,unexplained
+581-2045,same_origin,insufficient
+582-2046,covered,scope match
+582-2046,outside_scope,scope conflict
+582-2046,incomplete,insufficient
+582-2046,no_event,unexplained
+582-2046,same_origin,insufficient
+583-2047,covered,scope match
+583-2047,outside_scope,scope conflict
+583-2047,incomplete,insufficient
+583-2047,no_event,unexplained
+583-2047,same_origin,insufficient
+584-2048,covered,scope match
+584-2048,outside_scope,scope conflict
+584-2048,incomplete,insufficient
+584-2048,no_event,unexplained
+584-2048,same_origin,insufficient
+585-2049,covered,scope match
+585-2049,outside_scope,scope conflict
+585-2049,incomplete,insufficient
+585-2049,no_event,unexplained
+585-2049,same_origin,insufficient
+586-2050,covered,scope match
+586-2050,outside_scope,scope conflict
+586-2050,incomplete,insufficient
+586-2050,no_event,unexplained
+586-2050,same_origin,insufficient
+587-2051,covered,scope match
+587-2051,outside_scope,scope conflict
+587-2051,incomplete,insufficient
+587-2051,no_event,unexplained
+587-2051,same_origin,insufficient
+588-2052,covered,scope match
+588-2052,outside_scope,scope conflict
+588-2052,incomplete,insufficient
+588-2052,no_event,unexplained
+588-2052,same_origin,insufficient
+589-2053,covered,scope match
+589-2053,outside_scope,scope conflict
+589-2053,incomplete,insufficient
+589-2053,no_event,unexplained
+589-2053,same_origin,insufficient
+590-2054,covered,scope match
+590-2054,outside_scope,scope conflict
+590-2054,incomplete,insufficient
+590-2054,no_event,unexplained
+590-2054,same_origin,insufficient
+591-2055,covered,scope match
+591-2055,outside_scope,scope conflict
+591-2055,incomplete,insufficient
+591-2055,no_event,unexplained
+591-2055,same_origin,insufficient
+592-2056,covered,scope match
+592-2056,outside_scope,scope conflict
+592-2056,incomplete,insufficient
+592-2056,no_event,unexplained
+592-2056,same_origin,insufficient
+593-2057,covered,scope match
+593-2057,outside_scope,scope conflict
+593-2057,incomplete,insufficient
+593-2057,no_event,unexplained
+593-2057,same_origin,insufficient
+594-2058,covered,scope match
+594-2058,outside_scope,scope conflict
+594-2058,incomplete,insufficient
+594-2058,no_event,unexplained
+594-2058,same_origin,insufficient
+595-2059,covered,scope match
+595-2059,outside_scope,scope conflict
+595-2059,incomplete,insufficient
+595-2059,no_event,unexplained
+595-2059,same_origin,insufficient
+596-2060,covered,scope match
+596-2060,outside_scope,scope conflict
+596-2060,incomplete,insufficient
+596-2060,no_event,unexplained
+596-2060,same_origin,insufficient
+597-2061,covered,scope match
+597-2061,outside_scope,scope conflict
+597-2061,incomplete,insufficient
+597-2061,no_event,unexplained
+597-2061,same_origin,insufficient
+598-2062,covered,scope match
+598-2062,outside_scope,scope conflict
+598-2062,incomplete,insufficient
+598-2062,no_event,unexplained
+598-2062,same_origin,insufficient
+599-2063,covered,scope match
+599-2063,outside_scope,scope conflict
+599-2063,incomplete,insufficient
+599-2063,no_event,unexplained
+599-2063,same_origin,insufficient
+1210-1942,covered,scope match
+1210-1942,outside_scope,scope conflict
+1210-1942,incomplete,insufficient
+1210-1942,no_event,unexplained
+1210-1942,same_origin,insufficient
+1211-1943,covered,scope match
+1211-1943,outside_scope,scope conflict
+1211-1943,incomplete,insufficient
+1211-1943,no_event,unexplained
+1211-1943,same_origin,insufficient
+1212-1944,covered,scope match
+1212-1944,outside_scope,scope conflict
+1212-1944,incomplete,insufficient
+1212-1944,no_event,unexplained
+1212-1944,same_origin,insufficient
+1213-1945,covered,scope match
+1213-1945,outside_scope,scope conflict
+1213-1945,incomplete,insufficient
+1213-1945,no_event,unexplained
+1213-1945,same_origin,insufficient
+1214-1946,covered,scope match
+1214-1946,outside_scope,scope conflict
+1214-1946,incomplete,insufficient
+1214-1946,no_event,unexplained
+1214-1946,same_origin,insufficient
+1215-1947,covered,scope match
+1215-1947,outside_scope,scope conflict
+1215-1947,incomplete,insufficient
+1215-1947,no_event,unexplained
+1215-1947,same_origin,insufficient
+1216-1948,covered,scope match
+1216-1948,outside_scope,scope conflict
+1216-1948,incomplete,insufficient
+1216-1948,no_event,unexplained
+1216-1948,same_origin,insufficient
+1217-1949,covered,scope match
+1217-1949,outside_scope,scope conflict
+1217-1949,incomplete,insufficient
+1217-1949,no_event,unexplained
+1217-1949,same_origin,insufficient
+1218-1950,covered,scope match
+1218-1950,outside_scope,scope conflict
+1218-1950,incomplete,insufficient
+1218-1950,no_event,unexplained
+1218-1950,same_origin,insufficient
+1219-1951,covered,scope match
+1219-1951,outside_scope,scope conflict
+1219-1951,incomplete,insufficient
+1219-1951,no_event,unexplained
+1219-1951,same_origin,insufficient
+1220-1952,covered,scope match
+1220-1952,outside_scope,scope conflict
+1220-1952,incomplete,insufficient
+1220-1952,no_event,unexplained
+1220-1952,same_origin,insufficient
+1221-1953,covered,scope match
+1221-1953,outside_scope,scope conflict
+1221-1953,incomplete,insufficient
+1221-1953,no_event,unexplained
+1221-1953,same_origin,insufficient
+1222-1954,covered,scope match
+1222-1954,outside_scope,scope conflict
+1222-1954,incomplete,insufficient
+1222-1954,no_event,unexplained
+1222-1954,same_origin,insufficient
+1223-1955,covered,scope match
+1223-1955,outside_scope,scope conflict
+1223-1955,incomplete,insufficient
+1223-1955,no_event,unexplained
+1223-1955,same_origin,insufficient
+1224-1956,covered,scope match
+1224-1956,outside_scope,scope conflict
+1224-1956,incomplete,insufficient
+1224-1956,no_event,unexplained
+1224-1956,same_origin,insufficient
+1225-1957,covered,scope match
+1225-1957,outside_scope,scope conflict
+1225-1957,incomplete,insufficient
+1225-1957,no_event,unexplained
+1225-1957,same_origin,insufficient
+1226-1958,covered,scope match
+1226-1958,outside_scope,scope conflict
+1226-1958,incomplete,insufficient
+1226-1958,no_event,unexplained
+1226-1958,same_origin,insufficient
+1227-1959,covered,scope match
+1227-1959,outside_scope,scope conflict
+1227-1959,incomplete,insufficient
+1227-1959,no_event,unexplained
+1227-1959,same_origin,insufficient
+1228-1960,covered,scope match
+1228-1960,outside_scope,scope conflict
+1228-1960,incomplete,insufficient
+1228-1960,no_event,unexplained
+1228-1960,same_origin,insufficient
+1229-1961,covered,scope match
+1229-1961,outside_scope,scope conflict
+1229-1961,incomplete,insufficient
+1229-1961,no_event,unexplained
+1229-1961,same_origin,insufficient
+1230-1962,covered,scope match
+1230-1962,outside_scope,scope conflict
+1230-1962,incomplete,insufficient
+1230-1962,no_event,unexplained
+1230-1962,same_origin,insufficient
+1231-1963,covered,scope match
+1231-1963,outside_scope,scope conflict
+1231-1963,incomplete,insufficient
+1231-1963,no_event,unexplained
+1231-1963,same_origin,insufficient
+1232-1964,covered,scope match
+1232-1964,outside_scope,scope conflict
+1232-1964,incomplete,insufficient
+1232-1964,no_event,unexplained
+1232-1964,same_origin,insufficient
+1233-1965,covered,scope match
+1233-1965,outside_scope,scope conflict
+1233-1965,incomplete,insufficient
+1233-1965,no_event,unexplained
+1233-1965,same_origin,insufficient
+1234-1966,covered,scope match
+1234-1966,outside_scope,scope conflict
+1234-1966,incomplete,insufficient
+1234-1966,no_event,unexplained
+1234-1966,same_origin,insufficient
+1235-1967,covered,scope match
+1235-1967,outside_scope,scope conflict
+1235-1967,incomplete,insufficient
+1235-1967,no_event,unexplained
+1235-1967,same_origin,insufficient
+1236-1968,covered,scope match
+1236-1968,outside_scope,scope conflict
+1236-1968,incomplete,insufficient
+1236-1968,no_event,unexplained
+1236-1968,same_origin,insufficient
+1237-1969,covered,scope match
+1237-1969,outside_scope,scope conflict
+1237-1969,incomplete,insufficient
+1237-1969,no_event,unexplained
+1237-1969,same_origin,insufficient
+1238-1970,covered,scope match
+1238-1970,outside_scope,scope conflict
+1238-1970,incomplete,insufficient
+1238-1970,no_event,unexplained
+1238-1970,same_origin,insufficient
+1239-1971,covered,scope match
+1239-1971,outside_scope,scope conflict
+1239-1971,incomplete,insufficient
+1239-1971,no_event,unexplained
+1239-1971,same_origin,insufficient
+1240-1972,covered,scope match
+1240-1972,outside_scope,scope conflict
+1240-1972,incomplete,insufficient
+1240-1972,no_event,unexplained
+1240-1972,same_origin,insufficient
+1241-1973,covered,scope match
+1241-1973,outside_scope,scope conflict
+1241-1973,incomplete,insufficient
+1241-1973,no_event,unexplained
+1241-1973,same_origin,insufficient
+1242-1974,covered,scope match
+1242-1974,outside_scope,scope conflict
+1242-1974,incomplete,insufficient
+1242-1974,no_event,unexplained
+1242-1974,same_origin,insufficient
+1243-1975,covered,scope match
+1243-1975,outside_scope,scope conflict
+1243-1975,incomplete,insufficient
+1243-1975,no_event,unexplained
+1243-1975,same_origin,insufficient
+1244-1976,covered,scope match
+1244-1976,outside_scope,scope conflict
+1244-1976,incomplete,insufficient
+1244-1976,no_event,unexplained
+1244-1976,same_origin,insufficient
+1245-1977,covered,scope match
+1245-1977,outside_scope,scope conflict
+1245-1977,incomplete,insufficient
+1245-1977,no_event,unexplained
+1245-1977,same_origin,insufficient
+1246-1978,covered,scope match
+1246-1978,outside_scope,scope conflict
+1246-1978,incomplete,insufficient
+1246-1978,no_event,unexplained
+1246-1978,same_origin,insufficient
+1247-1979,covered,scope match
+1247-1979,outside_scope,scope conflict
+1247-1979,incomplete,insufficient
+1247-1979,no_event,unexplained
+1247-1979,same_origin,insufficient
+1248-1980,covered,scope match
+1248-1980,outside_scope,scope conflict
+1248-1980,incomplete,insufficient
+1248-1980,no_event,unexplained
+1248-1980,same_origin,insufficient
+1249-1981,covered,scope match
+1249-1981,outside_scope,scope conflict
+1249-1981,incomplete,insufficient
+1249-1981,no_event,unexplained
+1249-1981,same_origin,insufficient
+1251-1983,covered,scope match
+1251-1983,outside_scope,scope conflict
+1251-1983,incomplete,insufficient
+1251-1983,no_event,unexplained
+1251-1983,same_origin,insufficient
+1252-1984,covered,scope match
+1252-1984,outside_scope,scope conflict
+1252-1984,incomplete,insufficient
+1252-1984,no_event,unexplained
+1252-1984,same_origin,insufficient
+1253-1985,covered,scope match
+1253-1985,outside_scope,scope conflict
+1253-1985,incomplete,insufficient
+1253-1985,no_event,unexplained
+1253-1985,same_origin,insufficient
+1254-1986,covered,scope match
+1254-1986,outside_scope,scope conflict
+1254-1986,incomplete,insufficient
+1254-1986,no_event,unexplained
+1254-1986,same_origin,insufficient
+1255-1987,covered,scope match
+1255-1987,outside_scope,scope conflict
+1255-1987,incomplete,insufficient
+1255-1987,no_event,unexplained
+1255-1987,same_origin,insufficient
+1256-1988,covered,scope match
+1256-1988,outside_scope,scope conflict
+1256-1988,incomplete,insufficient
+1256-1988,no_event,unexplained
+1256-1988,same_origin,insufficient
+1257-1989,covered,scope match
+1257-1989,outside_scope,scope conflict
+1257-1989,incomplete,insufficient
+1257-1989,no_event,unexplained
+1257-1989,same_origin,insufficient
+1258-1990,covered,scope match
+1258-1990,outside_scope,scope conflict
+1258-1990,incomplete,insufficient
+1258-1990,no_event,unexplained
+1258-1990,same_origin,insufficient
+1259-1991,covered,scope match
+1259-1991,outside_scope,scope conflict
+1259-1991,incomplete,insufficient
+1259-1991,no_event,unexplained
+1259-1991,same_origin,insufficient
+1260-1992,covered,scope match
+1260-1992,outside_scope,scope conflict
+1260-1992,incomplete,insufficient
+1260-1992,no_event,unexplained
+1260-1992,same_origin,insufficient
+1261-1993,covered,scope match
+1261-1993,outside_scope,scope conflict
+1261-1993,incomplete,insufficient
+1261-1993,no_event,unexplained
+1261-1993,same_origin,insufficient
+1262-1994,covered,scope match
+1262-1994,outside_scope,scope conflict
+1262-1994,incomplete,insufficient
+1262-1994,no_event,unexplained
+1262-1994,same_origin,insufficient
+1263-1995,covered,scope match
+1263-1995,outside_scope,scope conflict
+1263-1995,incomplete,insufficient
+1263-1995,no_event,unexplained
+1263-1995,same_origin,insufficient
+1264-1996,covered,scope match
+1264-1996,outside_scope,scope conflict
+1264-1996,incomplete,insufficient
+1264-1996,no_event,unexplained
+1264-1996,same_origin,insufficient
+1265-1997,covered,scope match
+1265-1997,outside_scope,scope conflict
+1265-1997,incomplete,insufficient
+1265-1997,no_event,unexplained
+1265-1997,same_origin,insufficient
+1266-1998,covered,scope match
+1266-1998,outside_scope,scope conflict
+1266-1998,incomplete,insufficient
+1266-1998,no_event,unexplained
+1266-1998,same_origin,insufficient
+1267-1999,covered,scope match
+1267-1999,outside_scope,scope conflict
+1267-1999,incomplete,insufficient
+1267-1999,no_event,unexplained
+1267-1999,same_origin,insufficient
+1268-2000,covered,scope match
+1268-2000,outside_scope,scope conflict
+1268-2000,incomplete,insufficient
+1268-2000,no_event,unexplained
+1268-2000,same_origin,insufficient
+1269-2001,covered,scope match
+1269-2001,outside_scope,scope conflict
+1269-2001,incomplete,insufficient
+1269-2001,no_event,unexplained
+1269-2001,same_origin,insufficient
+1270-2002,covered,scope match
+1270-2002,outside_scope,scope conflict
+1270-2002,incomplete,insufficient
+1270-2002,no_event,unexplained
+1270-2002,same_origin,insufficient
+1271-2003,covered,scope match
+1271-2003,outside_scope,scope conflict
+1271-2003,incomplete,insufficient
+1271-2003,no_event,unexplained
+1271-2003,same_origin,insufficient
+1272-2004,covered,scope match
+1272-2004,outside_scope,scope conflict
+1272-2004,incomplete,insufficient
+1272-2004,no_event,unexplained
+1272-2004,same_origin,insufficient
+1273-2005,covered,scope match
+1273-2005,outside_scope,scope conflict
+1273-2005,incomplete,insufficient
+1273-2005,no_event,unexplained
+1273-2005,same_origin,insufficient
+1274-2006,covered,scope match
+1274-2006,outside_scope,scope conflict
+1274-2006,incomplete,insufficient
+1274-2006,no_event,unexplained
+1274-2006,same_origin,insufficient
+1275-2007,covered,scope match
+1275-2007,outside_scope,scope conflict
+1275-2007,incomplete,insufficient
+1275-2007,no_event,unexplained
+1275-2007,same_origin,insufficient
+1276-2008,covered,scope match
+1276-2008,outside_scope,scope conflict
+1276-2008,incomplete,insufficient
+1276-2008,no_event,unexplained
+1276-2008,same_origin,insufficient
+1277-2009,covered,scope match
+1277-2009,outside_scope,scope conflict
+1277-2009,incomplete,insufficient
+1277-2009,no_event,unexplained
+1277-2009,same_origin,insufficient
+1278-2010,covered,scope match
+1278-2010,outside_scope,scope conflict
+1278-2010,incomplete,insufficient
+1278-2010,no_event,unexplained
+1278-2010,same_origin,insufficient
+1279-2011,covered,scope match
+1279-2011,outside_scope,scope conflict
+1279-2011,incomplete,insufficient
+1279-2011,no_event,unexplained
+1279-2011,same_origin,insufficient
+1280-2012,covered,scope match
+1280-2012,outside_scope,scope conflict
+1280-2012,incomplete,insufficient
+1280-2012,no_event,unexplained
+1280-2012,same_origin,insufficient
+1281-2013,covered,scope match
+1281-2013,outside_scope,scope conflict
+1281-2013,incomplete,insufficient
+1281-2013,no_event,unexplained
+1281-2013,same_origin,insufficient
+1282-2014,covered,scope match
+1282-2014,outside_scope,scope conflict
+1282-2014,incomplete,insufficient
+1282-2014,no_event,unexplained
+1282-2014,same_origin,insufficient
+1283-2015,covered,scope match
+1283-2015,outside_scope,scope conflict
+1283-2015,incomplete,insufficient
+1283-2015,no_event,unexplained
+1283-2015,same_origin,insufficient
+1284-2016,covered,scope match
+1284-2016,outside_scope,scope conflict
+1284-2016,incomplete,insufficient
+1284-2016,no_event,unexplained
+1284-2016,same_origin,insufficient
+1285-2017,covered,scope match
+1285-2017,outside_scope,scope conflict
+1285-2017,incomplete,insufficient
+1285-2017,no_event,unexplained
+1285-2017,same_origin,insufficient
+1286-2018,covered,scope match
+1286-2018,outside_scope,scope conflict
+1286-2018,incomplete,insufficient
+1286-2018,no_event,unexplained
+1286-2018,same_origin,insufficient
+1287-2019,covered,scope match
+1287-2019,outside_scope,scope conflict
+1287-2019,incomplete,insufficient
+1287-2019,no_event,unexplained
+1287-2019,same_origin,insufficient
+1288-2020,covered,scope match
+1288-2020,outside_scope,scope conflict
+1288-2020,incomplete,insufficient
+1288-2020,no_event,unexplained
+1288-2020,same_origin,insufficient
+1289-2021,covered,scope match
+1289-2021,outside_scope,scope conflict
+1289-2021,incomplete,insufficient
+1289-2021,no_event,unexplained
+1289-2021,same_origin,insufficient
+1290-2022,covered,scope match
+1290-2022,outside_scope,scope conflict
+1290-2022,incomplete,insufficient
+1290-2022,no_event,unexplained
+1290-2022,same_origin,insufficient
+1292-2024,covered,scope match
+1292-2024,outside_scope,scope conflict
+1292-2024,incomplete,insufficient
+1292-2024,no_event,unexplained
+1292-2024,same_origin,insufficient
+1293-2025,covered,scope match
+1293-2025,outside_scope,scope conflict
+1293-2025,incomplete,insufficient
+1293-2025,no_event,unexplained
+1293-2025,same_origin,insufficient
+1294-2026,covered,scope match
+1294-2026,outside_scope,scope conflict
+1294-2026,incomplete,insufficient
+1294-2026,no_event,unexplained
+1294-2026,same_origin,insufficient
+1295-2027,covered,scope match
+1295-2027,outside_scope,scope conflict
+1295-2027,incomplete,insufficient
+1295-2027,no_event,unexplained
+1295-2027,same_origin,insufficient
+1296-2028,covered,scope match
+1296-2028,outside_scope,scope conflict
+1296-2028,incomplete,insufficient
+1296-2028,no_event,unexplained
+1296-2028,same_origin,insufficient
+1297-2029,covered,scope match
+1297-2029,outside_scope,scope conflict
+1297-2029,incomplete,insufficient
+1297-2029,no_event,unexplained
+1297-2029,same_origin,insufficient
+1298-2030,covered,scope match
+1298-2030,outside_scope,scope conflict
+1298-2030,incomplete,insufficient
+1298-2030,no_event,unexplained
+1298-2030,same_origin,insufficient
+1299-2031,covered,scope match
+1299-2031,outside_scope,scope conflict
+1299-2031,incomplete,insufficient
+1299-2031,no_event,unexplained
+1299-2031,same_origin,insufficient
+1300-2032,covered,scope match
+1300-2032,outside_scope,scope conflict
+1300-2032,incomplete,insufficient
+1300-2032,no_event,unexplained
+1300-2032,same_origin,insufficient
+1301-2033,covered,scope match
+1301-2033,outside_scope,scope conflict
+1301-2033,incomplete,insufficient
+1301-2033,no_event,unexplained
+1301-2033,same_origin,insufficient
+1302-2034,covered,scope match
+1302-2034,outside_scope,scope conflict
+1302-2034,incomplete,insufficient
+1302-2034,no_event,unexplained
+1302-2034,same_origin,insufficient
+1303-2035,covered,scope match
+1303-2035,outside_scope,scope conflict
+1303-2035,incomplete,insufficient
+1303-2035,no_event,unexplained
+1303-2035,same_origin,insufficient
+1304-2036,covered,scope match
+1304-2036,outside_scope,scope conflict
+1304-2036,incomplete,insufficient
+1304-2036,no_event,unexplained
+1304-2036,same_origin,insufficient
+1305-2037,covered,scope match
+1305-2037,outside_scope,scope conflict
+1305-2037,incomplete,insufficient
+1305-2037,no_event,unexplained
+1305-2037,same_origin,insufficient
+1306-2038,covered,scope match
+1306-2038,outside_scope,scope conflict
+1306-2038,incomplete,insufficient
+1306-2038,no_event,unexplained
+1306-2038,same_origin,insufficient
+1307-2039,covered,scope match
+1307-2039,outside_scope,scope conflict
+1307-2039,incomplete,insufficient
+1307-2039,no_event,unexplained
+1307-2039,same_origin,insufficient
+1308-2040,covered,scope match
+1308-2040,outside_scope,scope conflict
+1308-2040,incomplete,insufficient
+1308-2040,no_event,unexplained
+1308-2040,same_origin,insufficient
+1309-2041,covered,scope match
+1309-2041,outside_scope,scope conflict
+1309-2041,incomplete,insufficient
+1309-2041,no_event,unexplained
+1309-2041,same_origin,insufficient
+1310-2042,covered,scope match
+1310-2042,outside_scope,scope conflict
+1310-2042,incomplete,insufficient
+1310-2042,no_event,unexplained
+1310-2042,same_origin,insufficient
+1311-2043,covered,scope match
+1311-2043,outside_scope,scope conflict
+1311-2043,incomplete,insufficient
+1311-2043,no_event,unexplained
+1311-2043,same_origin,insufficient
+1312-2044,covered,scope match
+1312-2044,outside_scope,scope conflict
+1312-2044,incomplete,insufficient
+1312-2044,no_event,unexplained
+1312-2044,same_origin,insufficient
+1313-2045,covered,scope match
+1313-2045,outside_scope,scope conflict
+1313-2045,incomplete,insufficient
+1313-2045,no_event,unexplained
+1313-2045,same_origin,insufficient
+1314-2046,covered,scope match
+1314-2046,outside_scope,scope conflict
+1314-2046,incomplete,insufficient
+1314-2046,no_event,unexplained
+1314-2046,same_origin,insufficient
+1315-2047,covered,scope match
+1315-2047,outside_scope,scope conflict
+1315-2047,incomplete,insufficient
+1315-2047,no_event,unexplained
+1315-2047,same_origin,insufficient
+1316-2048,covered,scope match
+1316-2048,outside_scope,scope conflict
+1316-2048,incomplete,insufficient
+1316-2048,no_event,unexplained
+1316-2048,same_origin,insufficient
+1317-2049,covered,scope match
+1317-2049,outside_scope,scope conflict
+1317-2049,incomplete,insufficient
+1317-2049,no_event,unexplained
+1317-2049,same_origin,insufficient
+1318-2050,covered,scope match
+1318-2050,outside_scope,scope conflict
+1318-2050,incomplete,insufficient
+1318-2050,no_event,unexplained
+1318-2050,same_origin,insufficient
+1319-2051,covered,scope match
+1319-2051,outside_scope,scope conflict
+1319-2051,incomplete,insufficient
+1319-2051,no_event,unexplained
+1319-2051,same_origin,insufficient
+1320-2052,covered,scope match
+1320-2052,outside_scope,scope conflict
+1320-2052,incomplete,insufficient
+1320-2052,no_event,unexplained
+1320-2052,same_origin,insufficient
+1321-2053,covered,scope match
+1321-2053,outside_scope,scope conflict
+1321-2053,incomplete,insufficient
+1321-2053,no_event,unexplained
+1321-2053,same_origin,insufficient
+1322-2054,covered,scope match
+1322-2054,outside_scope,scope conflict
+1322-2054,incomplete,insufficient
+1322-2054,no_event,unexplained
+1322-2054,same_origin,insufficient
+1323-2055,covered,scope match
+1323-2055,outside_scope,scope conflict
+1323-2055,incomplete,insufficient
+1323-2055,no_event,unexplained
+1323-2055,same_origin,insufficient
+1324-2056,covered,scope match
+1324-2056,outside_scope,scope conflict
+1324-2056,incomplete,insufficient
+1324-2056,no_event,unexplained
+1324-2056,same_origin,insufficient
+1325-2057,covered,scope match
+1325-2057,outside_scope,scope conflict
+1325-2057,incomplete,insufficient
+1325-2057,no_event,unexplained
+1325-2057,same_origin,insufficient
+1326-2058,covered,scope match
+1326-2058,outside_scope,scope conflict
+1326-2058,incomplete,insufficient
+1326-2058,no_event,unexplained
+1326-2058,same_origin,insufficient
+1327-2059,covered,scope match
+1327-2059,outside_scope,scope conflict
+1327-2059,incomplete,insufficient
+1327-2059,no_event,unexplained
+1327-2059,same_origin,insufficient
+1328-2060,covered,scope match
+1328-2060,outside_scope,scope conflict
+1328-2060,incomplete,insufficient
+1328-2060,no_event,unexplained
+1328-2060,same_origin,insufficient
+1329-2061,covered,scope match
+1329-2061,outside_scope,scope conflict
+1329-2061,incomplete,insufficient
+1329-2061,no_event,unexplained
+1329-2061,same_origin,insufficient
+1330-2062,covered,scope match
+1330-2062,outside_scope,scope conflict
+1330-2062,incomplete,insufficient
+1330-2062,no_event,unexplained
+1330-2062,same_origin,insufficient
+1331-2063,covered,scope match
+1331-2063,outside_scope,scope conflict
+1331-2063,incomplete,insufficient
+1331-2063,no_event,unexplained
+1331-2063,same_origin,insufficient
+345-1809,covered,scope match
+345-1809,outside_scope,scope conflict
+345-1809,incomplete,insufficient
+345-1809,no_event,unexplained
+345-1809,same_origin,insufficient
+346-1810,covered,scope match
+346-1810,outside_scope,scope conflict
+346-1810,incomplete,insufficient
+346-1810,no_event,unexplained
+346-1810,same_origin,insufficient
+347-1811,covered,scope match
+347-1811,outside_scope,scope conflict
+347-1811,incomplete,insufficient
+347-1811,no_event,unexplained
+347-1811,same_origin,insufficient
+348-1812,covered,scope match
+348-1812,outside_scope,scope conflict
+348-1812,incomplete,insufficient
+348-1812,no_event,unexplained
+348-1812,same_origin,insufficient
+349-1813,covered,scope match
+349-1813,outside_scope,scope conflict
+349-1813,incomplete,insufficient
+349-1813,no_event,unexplained
+349-1813,same_origin,insufficient
+350-1814,covered,scope match
+350-1814,outside_scope,scope conflict
+350-1814,incomplete,insufficient
+350-1814,no_event,unexplained
+350-1814,same_origin,insufficient
+351-1815,covered,scope match
+351-1815,outside_scope,scope conflict
+351-1815,incomplete,insufficient
+351-1815,no_event,unexplained
+351-1815,same_origin,insufficient
+352-1816,covered,scope match
+352-1816,outside_scope,scope conflict
+352-1816,incomplete,insufficient
+352-1816,no_event,unexplained
+352-1816,same_origin,insufficient
+353-1817,covered,scope match
+353-1817,outside_scope,scope conflict
+353-1817,incomplete,insufficient
+353-1817,no_event,unexplained
+353-1817,same_origin,insufficient
+354-1818,covered,scope match
+354-1818,outside_scope,scope conflict
+354-1818,incomplete,insufficient
+354-1818,no_event,unexplained
+354-1818,same_origin,insufficient
+355-1819,covered,scope match
+355-1819,outside_scope,scope conflict
+355-1819,incomplete,insufficient
+355-1819,no_event,unexplained
+355-1819,same_origin,insufficient
+356-1820,covered,scope match
+356-1820,outside_scope,scope conflict
+356-1820,incomplete,insufficient
+356-1820,no_event,unexplained
+356-1820,same_origin,insufficient
+357-1821,covered,scope match
+357-1821,outside_scope,scope conflict
+357-1821,incomplete,insufficient
+357-1821,no_event,unexplained
+357-1821,same_origin,insufficient
+358-1822,covered,scope match
+358-1822,outside_scope,scope conflict
+358-1822,incomplete,insufficient
+358-1822,no_event,unexplained
+358-1822,same_origin,insufficient
+359-1823,covered,scope match
+359-1823,outside_scope,scope conflict
+359-1823,incomplete,insufficient
+359-1823,no_event,unexplained
+359-1823,same_origin,insufficient
+360-1824,covered,scope match
+360-1824,outside_scope,scope conflict
+360-1824,incomplete,insufficient
+360-1824,no_event,unexplained
+360-1824,same_origin,insufficient
+361-1825,covered,scope match
+361-1825,outside_scope,scope conflict
+361-1825,incomplete,insufficient
+361-1825,no_event,unexplained
+361-1825,same_origin,insufficient
+362-1826,covered,scope match
+362-1826,outside_scope,scope conflict
+362-1826,incomplete,insufficient
+362-1826,no_event,unexplained
+362-1826,same_origin,insufficient
+363-1827,covered,scope match
+363-1827,outside_scope,scope conflict
+363-1827,incomplete,insufficient
+363-1827,no_event,unexplained
+363-1827,same_origin,insufficient
+364-1828,covered,scope match
+364-1828,outside_scope,scope conflict
+364-1828,incomplete,insufficient
+364-1828,no_event,unexplained
+364-1828,same_origin,insufficient
+365-1829,covered,scope match
+365-1829,outside_scope,scope conflict
+365-1829,incomplete,insufficient
+365-1829,no_event,unexplained
+365-1829,same_origin,insufficient
+366-1830,covered,scope match
+366-1830,outside_scope,scope conflict
+366-1830,incomplete,insufficient
+366-1830,no_event,unexplained
+366-1830,same_origin,insufficient
+367-1831,covered,scope match
+367-1831,outside_scope,scope conflict
+367-1831,incomplete,insufficient
+367-1831,no_event,unexplained
+367-1831,same_origin,insufficient
+368-1832,covered,scope match
+368-1832,outside_scope,scope conflict
+368-1832,incomplete,insufficient
+368-1832,no_event,unexplained
+368-1832,same_origin,insufficient
+369-1833,covered,scope match
+369-1833,outside_scope,scope conflict
+369-1833,incomplete,insufficient
+369-1833,no_event,unexplained
+369-1833,same_origin,insufficient
+370-1834,covered,scope match
+370-1834,outside_scope,scope conflict
+370-1834,incomplete,insufficient
+370-1834,no_event,unexplained
+370-1834,same_origin,insufficient
+371-1835,covered,scope match
+371-1835,outside_scope,scope conflict
+371-1835,incomplete,insufficient
+371-1835,no_event,unexplained
+371-1835,same_origin,insufficient
+372-1836,covered,scope match
+372-1836,outside_scope,scope conflict
+372-1836,incomplete,insufficient
+372-1836,no_event,unexplained
+372-1836,same_origin,insufficient
+373-1837,covered,scope match
+373-1837,outside_scope,scope conflict
+373-1837,incomplete,insufficient
+373-1837,no_event,unexplained
+373-1837,same_origin,insufficient
+374-1838,covered,scope match
+374-1838,outside_scope,scope conflict
+374-1838,incomplete,insufficient
+374-1838,no_event,unexplained
+374-1838,same_origin,insufficient
+375-1839,covered,scope match
+375-1839,outside_scope,scope conflict
+375-1839,incomplete,insufficient
+375-1839,no_event,unexplained
+375-1839,same_origin,insufficient
+376-1840,covered,scope match
+376-1840,outside_scope,scope conflict
+376-1840,incomplete,insufficient
+376-1840,no_event,unexplained
+376-1840,same_origin,insufficient
+377-1841,covered,scope match
+377-1841,outside_scope,scope conflict
+377-1841,incomplete,insufficient
+377-1841,no_event,unexplained
+377-1841,same_origin,insufficient
+378-1842,covered,scope match
+378-1842,outside_scope,scope conflict
+378-1842,incomplete,insufficient
+378-1842,no_event,unexplained
+378-1842,same_origin,insufficient
+379-1843,covered,scope match
+379-1843,outside_scope,scope conflict
+379-1843,incomplete,insufficient
+379-1843,no_event,unexplained
+379-1843,same_origin,insufficient
+380-1844,covered,scope match
+380-1844,outside_scope,scope conflict
+380-1844,incomplete,insufficient
+380-1844,no_event,unexplained
+380-1844,same_origin,insufficient
+381-1845,covered,scope match
+381-1845,outside_scope,scope conflict
+381-1845,incomplete,insufficient
+381-1845,no_event,unexplained
+381-1845,same_origin,insufficient
+382-1846,covered,scope match
+382-1846,outside_scope,scope conflict
+382-1846,incomplete,insufficient
+382-1846,no_event,unexplained
+382-1846,same_origin,insufficient
+383-1847,covered,scope match
+383-1847,outside_scope,scope conflict
+383-1847,incomplete,insufficient
+383-1847,no_event,unexplained
+383-1847,same_origin,insufficient
+384-1848,covered,scope match
+384-1848,outside_scope,scope conflict
+384-1848,incomplete,insufficient
+384-1848,no_event,unexplained
+384-1848,same_origin,insufficient
+386-1850,covered,scope match
+386-1850,outside_scope,scope conflict
+386-1850,incomplete,insufficient
+386-1850,no_event,unexplained
+386-1850,same_origin,insufficient
+387-1851,covered,scope match
+387-1851,outside_scope,scope conflict
+387-1851,incomplete,insufficient
+387-1851,no_event,unexplained
+387-1851,same_origin,insufficient
+388-1852,covered,scope match
+388-1852,outside_scope,scope conflict
+388-1852,incomplete,insufficient
+388-1852,no_event,unexplained
+388-1852,same_origin,insufficient
+389-1853,covered,scope match
+389-1853,outside_scope,scope conflict
+389-1853,incomplete,insufficient
+389-1853,no_event,unexplained
+389-1853,same_origin,insufficient
+390-1854,covered,scope match
+390-1854,outside_scope,scope conflict
+390-1854,incomplete,insufficient
+390-1854,no_event,unexplained
+390-1854,same_origin,insufficient
+391-1855,covered,scope match
+391-1855,outside_scope,scope conflict
+391-1855,incomplete,insufficient
+391-1855,no_event,unexplained
+391-1855,same_origin,insufficient
+392-1856,covered,scope match
+392-1856,outside_scope,scope conflict
+392-1856,incomplete,insufficient
+392-1856,no_event,unexplained
+392-1856,same_origin,insufficient
+393-1857,covered,scope match
+393-1857,outside_scope,scope conflict
+393-1857,incomplete,insufficient
+393-1857,no_event,unexplained
+393-1857,same_origin,insufficient
+394-1858,covered,scope match
+394-1858,outside_scope,scope conflict
+394-1858,incomplete,insufficient
+394-1858,no_event,unexplained
+394-1858,same_origin,insufficient
+395-1859,covered,scope match
+395-1859,outside_scope,scope conflict
+395-1859,incomplete,insufficient
+395-1859,no_event,unexplained
+395-1859,same_origin,insufficient
+396-1860,covered,scope match
+396-1860,outside_scope,scope conflict
+396-1860,incomplete,insufficient
+396-1860,no_event,unexplained
+396-1860,same_origin,insufficient
+397-1861,covered,scope match
+397-1861,outside_scope,scope conflict
+397-1861,incomplete,insufficient
+397-1861,no_event,unexplained
+397-1861,same_origin,insufficient
+398-1862,covered,scope match
+398-1862,outside_scope,scope conflict
+398-1862,incomplete,insufficient
+398-1862,no_event,unexplained
+398-1862,same_origin,insufficient
+399-1863,covered,scope match
+399-1863,outside_scope,scope conflict
+399-1863,incomplete,insufficient
+399-1863,no_event,unexplained
+399-1863,same_origin,insufficient
+400-1864,covered,scope match
+400-1864,outside_scope,scope conflict
+400-1864,incomplete,insufficient
+400-1864,no_event,unexplained
+400-1864,same_origin,insufficient
+401-1865,covered,scope match
+401-1865,outside_scope,scope conflict
+401-1865,incomplete,insufficient
+401-1865,no_event,unexplained
+401-1865,same_origin,insufficient
+402-1866,covered,scope match
+402-1866,outside_scope,scope conflict
+402-1866,incomplete,insufficient
+402-1866,no_event,unexplained
+402-1866,same_origin,insufficient
+403-1867,covered,scope match
+403-1867,outside_scope,scope conflict
+403-1867,incomplete,insufficient
+403-1867,no_event,unexplained
+403-1867,same_origin,insufficient
+404-1868,covered,scope match
+404-1868,outside_scope,scope conflict
+404-1868,incomplete,insufficient
+404-1868,no_event,unexplained
+404-1868,same_origin,insufficient
+405-1869,covered,scope match
+405-1869,outside_scope,scope conflict
+405-1869,incomplete,insufficient
+405-1869,no_event,unexplained
+405-1869,same_origin,insufficient
+406-1870,covered,scope match
+406-1870,outside_scope,scope conflict
+406-1870,incomplete,insufficient
+406-1870,no_event,unexplained
+406-1870,same_origin,insufficient
+407-1871,covered,scope match
+407-1871,outside_scope,scope conflict
+407-1871,incomplete,insufficient
+407-1871,no_event,unexplained
+407-1871,same_origin,insufficient
+408-1872,covered,scope match
+408-1872,outside_scope,scope conflict
+408-1872,incomplete,insufficient
+408-1872,no_event,unexplained
+408-1872,same_origin,insufficient
+409-1873,covered,scope match
+409-1873,outside_scope,scope conflict
+409-1873,incomplete,insufficient
+409-1873,no_event,unexplained
+409-1873,same_origin,insufficient
+410-1874,covered,scope match
+410-1874,outside_scope,scope conflict
+410-1874,incomplete,insufficient
+410-1874,no_event,unexplained
+410-1874,same_origin,insufficient
+411-1875,covered,scope match
+411-1875,outside_scope,scope conflict
+411-1875,incomplete,insufficient
+411-1875,no_event,unexplained
+411-1875,same_origin,insufficient
+412-1876,covered,scope match
+412-1876,outside_scope,scope conflict
+412-1876,incomplete,insufficient
+412-1876,no_event,unexplained
+412-1876,same_origin,insufficient
+413-1877,covered,scope match
+413-1877,outside_scope,scope conflict
+413-1877,incomplete,insufficient
+413-1877,no_event,unexplained
+413-1877,same_origin,insufficient
+414-1878,covered,scope match
+414-1878,outside_scope,scope conflict
+414-1878,incomplete,insufficient
+414-1878,no_event,unexplained
+414-1878,same_origin,insufficient
+415-1879,covered,scope match
+415-1879,outside_scope,scope conflict
+415-1879,incomplete,insufficient
+415-1879,no_event,unexplained
+415-1879,same_origin,insufficient
+416-1880,covered,scope match
+416-1880,outside_scope,scope conflict
+416-1880,incomplete,insufficient
+416-1880,no_event,unexplained
+416-1880,same_origin,insufficient
+417-1881,covered,scope match
+417-1881,outside_scope,scope conflict
+417-1881,incomplete,insufficient
+417-1881,no_event,unexplained
+417-1881,same_origin,insufficient
+418-1882,covered,scope match
+418-1882,outside_scope,scope conflict
+418-1882,incomplete,insufficient
+418-1882,no_event,unexplained
+418-1882,same_origin,insufficient
+419-1883,covered,scope match
+419-1883,outside_scope,scope conflict
+419-1883,incomplete,insufficient
+419-1883,no_event,unexplained
+419-1883,same_origin,insufficient
+420-1884,covered,scope match
+420-1884,outside_scope,scope conflict
+420-1884,incomplete,insufficient
+420-1884,no_event,unexplained
+420-1884,same_origin,insufficient
+421-1885,covered,scope match
+421-1885,outside_scope,scope conflict
+421-1885,incomplete,insufficient
+421-1885,no_event,unexplained
+421-1885,same_origin,insufficient
+422-1886,covered,scope match
+422-1886,outside_scope,scope conflict
+422-1886,incomplete,insufficient
+422-1886,no_event,unexplained
+422-1886,same_origin,insufficient
+423-1887,covered,scope match
+423-1887,outside_scope,scope conflict
+423-1887,incomplete,insufficient
+423-1887,no_event,unexplained
+423-1887,same_origin,insufficient
+424-1888,covered,scope match
+424-1888,outside_scope,scope conflict
+424-1888,incomplete,insufficient
+424-1888,no_event,unexplained
+424-1888,same_origin,insufficient
+425-1889,covered,scope match
+425-1889,outside_scope,scope conflict
+425-1889,incomplete,insufficient
+425-1889,no_event,unexplained
+425-1889,same_origin,insufficient
+427-1891,covered,scope match
+427-1891,outside_scope,scope conflict
+427-1891,incomplete,insufficient
+427-1891,no_event,unexplained
+427-1891,same_origin,insufficient
+428-1892,covered,scope match
+428-1892,outside_scope,scope conflict
+428-1892,incomplete,insufficient
+428-1892,no_event,unexplained
+428-1892,same_origin,insufficient
+429-1893,covered,scope match
+429-1893,outside_scope,scope conflict
+429-1893,incomplete,insufficient
+429-1893,no_event,unexplained
+429-1893,same_origin,insufficient
+430-1894,covered,scope match
+430-1894,outside_scope,scope conflict
+430-1894,incomplete,insufficient
+430-1894,no_event,unexplained
+430-1894,same_origin,insufficient
+431-1895,covered,scope match
+431-1895,outside_scope,scope conflict
+431-1895,incomplete,insufficient
+431-1895,no_event,unexplained
+431-1895,same_origin,insufficient
+432-1896,covered,scope match
+432-1896,outside_scope,scope conflict
+432-1896,incomplete,insufficient
+432-1896,no_event,unexplained
+432-1896,same_origin,insufficient
+433-1897,covered,scope match
+433-1897,outside_scope,scope conflict
+433-1897,incomplete,insufficient
+433-1897,no_event,unexplained
+433-1897,same_origin,insufficient
+434-1898,covered,scope match
+434-1898,outside_scope,scope conflict
+434-1898,incomplete,insufficient
+434-1898,no_event,unexplained
+434-1898,same_origin,insufficient
+435-1899,covered,scope match
+435-1899,outside_scope,scope conflict
+435-1899,incomplete,insufficient
+435-1899,no_event,unexplained
+435-1899,same_origin,insufficient
+436-1900,covered,scope match
+436-1900,outside_scope,scope conflict
+436-1900,incomplete,insufficient
+436-1900,no_event,unexplained
+436-1900,same_origin,insufficient
+437-1901,covered,scope match
+437-1901,outside_scope,scope conflict
+437-1901,incomplete,insufficient
+437-1901,no_event,unexplained
+437-1901,same_origin,insufficient
+438-1902,covered,scope match
+438-1902,outside_scope,scope conflict
+438-1902,incomplete,insufficient
+438-1902,no_event,unexplained
+438-1902,same_origin,insufficient
+439-1903,covered,scope match
+439-1903,outside_scope,scope conflict
+439-1903,incomplete,insufficient
+439-1903,no_event,unexplained
+439-1903,same_origin,insufficient
+440-1904,covered,scope match
+440-1904,outside_scope,scope conflict
+440-1904,incomplete,insufficient
+440-1904,no_event,unexplained
+440-1904,same_origin,insufficient
+441-1905,covered,scope match
+441-1905,outside_scope,scope conflict
+441-1905,incomplete,insufficient
+441-1905,no_event,unexplained
+441-1905,same_origin,insufficient
+442-1906,covered,scope match
+442-1906,outside_scope,scope conflict
+442-1906,incomplete,insufficient
+442-1906,no_event,unexplained
+442-1906,same_origin,insufficient
+443-1907,covered,scope match
+443-1907,outside_scope,scope conflict
+443-1907,incomplete,insufficient
+443-1907,no_event,unexplained
+443-1907,same_origin,insufficient
+444-1908,covered,scope match
+444-1908,outside_scope,scope conflict
+444-1908,incomplete,insufficient
+444-1908,no_event,unexplained
+444-1908,same_origin,insufficient
+445-1909,covered,scope match
+445-1909,outside_scope,scope conflict
+445-1909,incomplete,insufficient
+445-1909,no_event,unexplained
+445-1909,same_origin,insufficient
+446-1910,covered,scope match
+446-1910,outside_scope,scope conflict
+446-1910,incomplete,insufficient
+446-1910,no_event,unexplained
+446-1910,same_origin,insufficient
+447-1911,covered,scope match
+447-1911,outside_scope,scope conflict
+447-1911,incomplete,insufficient
+447-1911,no_event,unexplained
+447-1911,same_origin,insufficient
+448-1912,covered,scope match
+448-1912,outside_scope,scope conflict
+448-1912,incomplete,insufficient
+448-1912,no_event,unexplained
+448-1912,same_origin,insufficient
+449-1913,covered,scope match
+449-1913,outside_scope,scope conflict
+449-1913,incomplete,insufficient
+449-1913,no_event,unexplained
+449-1913,same_origin,insufficient
+450-1914,covered,scope match
+450-1914,outside_scope,scope conflict
+450-1914,incomplete,insufficient
+450-1914,no_event,unexplained
+450-1914,same_origin,insufficient
+451-1915,covered,scope match
+451-1915,outside_scope,scope conflict
+451-1915,incomplete,insufficient
+451-1915,no_event,unexplained
+451-1915,same_origin,insufficient
+452-1916,covered,scope match
+452-1916,outside_scope,scope conflict
+452-1916,incomplete,insufficient
+452-1916,no_event,unexplained
+452-1916,same_origin,insufficient
+453-1917,covered,scope match
+453-1917,outside_scope,scope conflict
+453-1917,incomplete,insufficient
+453-1917,no_event,unexplained
+453-1917,same_origin,insufficient
+454-1918,covered,scope match
+454-1918,outside_scope,scope conflict
+454-1918,incomplete,insufficient
+454-1918,no_event,unexplained
+454-1918,same_origin,insufficient
+455-1919,covered,scope match
+455-1919,outside_scope,scope conflict
+455-1919,incomplete,insufficient
+455-1919,no_event,unexplained
+455-1919,same_origin,insufficient
+456-1920,covered,scope match
+456-1920,outside_scope,scope conflict
+456-1920,incomplete,insufficient
+456-1920,no_event,unexplained
+456-1920,same_origin,insufficient
+457-1921,covered,scope match
+457-1921,outside_scope,scope conflict
+457-1921,incomplete,insufficient
+457-1921,no_event,unexplained
+457-1921,same_origin,insufficient
+458-1922,covered,scope match
+458-1922,outside_scope,scope conflict
+458-1922,incomplete,insufficient
+458-1922,no_event,unexplained
+458-1922,same_origin,insufficient
+459-1923,covered,scope match
+459-1923,outside_scope,scope conflict
+459-1923,incomplete,insufficient
+459-1923,no_event,unexplained
+459-1923,same_origin,insufficient
+460-1924,covered,scope match
+460-1924,outside_scope,scope conflict
+460-1924,incomplete,insufficient
+460-1924,no_event,unexplained
+460-1924,same_origin,insufficient
+461-1925,covered,scope match
+461-1925,outside_scope,scope conflict
+461-1925,incomplete,insufficient
+461-1925,no_event,unexplained
+461-1925,same_origin,insufficient
+462-1926,covered,scope match
+462-1926,outside_scope,scope conflict
+462-1926,incomplete,insufficient
+462-1926,no_event,unexplained
+462-1926,same_origin,insufficient
+463-1927,covered,scope match
+463-1927,outside_scope,scope conflict
+463-1927,incomplete,insufficient
+463-1927,no_event,unexplained
+463-1927,same_origin,insufficient
+464-1928,covered,scope match
+464-1928,outside_scope,scope conflict
+464-1928,incomplete,insufficient
+464-1928,no_event,unexplained
+464-1928,same_origin,insufficient
+465-1929,covered,scope match
+465-1929,outside_scope,scope conflict
+465-1929,incomplete,insufficient
+465-1929,no_event,unexplained
+465-1929,same_origin,insufficient
+466-1930,covered,scope match
+466-1930,outside_scope,scope conflict
+466-1930,incomplete,insufficient
+466-1930,no_event,unexplained
+466-1930,same_origin,insufficient
+1077-1809,covered,scope match
+1077-1809,outside_scope,scope conflict
+1077-1809,incomplete,insufficient
+1077-1809,no_event,unexplained
+1077-1809,same_origin,insufficient
+1078-1810,covered,scope match
+1078-1810,outside_scope,scope conflict
+1078-1810,incomplete,insufficient
+1078-1810,no_event,unexplained
+1078-1810,same_origin,insufficient
+1079-1811,covered,scope match
+1079-1811,outside_scope,scope conflict
+1079-1811,incomplete,insufficient
+1079-1811,no_event,unexplained
+1079-1811,same_origin,insufficient
+1080-1812,covered,scope match
+1080-1812,outside_scope,scope conflict
+1080-1812,incomplete,insufficient
+1080-1812,no_event,unexplained
+1080-1812,same_origin,insufficient
+1081-1813,covered,scope match
+1081-1813,outside_scope,scope conflict
+1081-1813,incomplete,insufficient
+1081-1813,no_event,unexplained
+1081-1813,same_origin,insufficient
+1082-1814,covered,scope match
+1082-1814,outside_scope,scope conflict
+1082-1814,incomplete,insufficient
+1082-1814,no_event,unexplained
+1082-1814,same_origin,insufficient
+1083-1815,covered,scope match
+1083-1815,outside_scope,scope conflict
+1083-1815,incomplete,insufficient
+1083-1815,no_event,unexplained
+1083-1815,same_origin,insufficient
+1084-1816,covered,scope match
+1084-1816,outside_scope,scope conflict
+1084-1816,incomplete,insufficient
+1084-1816,no_event,unexplained
+1084-1816,same_origin,insufficient
+1085-1817,covered,scope match
+1085-1817,outside_scope,scope conflict
+1085-1817,incomplete,insufficient
+1085-1817,no_event,unexplained
+1085-1817,same_origin,insufficient
+1086-1818,covered,scope match
+1086-1818,outside_scope,scope conflict
+1086-1818,incomplete,insufficient
+1086-1818,no_event,unexplained
+1086-1818,same_origin,insufficient
+1087-1819,covered,scope match
+1087-1819,outside_scope,scope conflict
+1087-1819,incomplete,insufficient
+1087-1819,no_event,unexplained
+1087-1819,same_origin,insufficient
+1088-1820,covered,scope match
+1088-1820,outside_scope,scope conflict
+1088-1820,incomplete,insufficient
+1088-1820,no_event,unexplained
+1088-1820,same_origin,insufficient
+1089-1821,covered,scope match
+1089-1821,outside_scope,scope conflict
+1089-1821,incomplete,insufficient
+1089-1821,no_event,unexplained
+1089-1821,same_origin,insufficient
+1090-1822,covered,scope match
+1090-1822,outside_scope,scope conflict
+1090-1822,incomplete,insufficient
+1090-1822,no_event,unexplained
+1090-1822,same_origin,insufficient
+1091-1823,covered,scope match
+1091-1823,outside_scope,scope conflict
+1091-1823,incomplete,insufficient
+1091-1823,no_event,unexplained
+1091-1823,same_origin,insufficient
+1092-1824,covered,scope match
+1092-1824,outside_scope,scope conflict
+1092-1824,incomplete,insufficient
+1092-1824,no_event,unexplained
+1092-1824,same_origin,insufficient
+1093-1825,covered,scope match
+1093-1825,outside_scope,scope conflict
+1093-1825,incomplete,insufficient
+1093-1825,no_event,unexplained
+1093-1825,same_origin,insufficient
+1094-1826,covered,scope match
+1094-1826,outside_scope,scope conflict
+1094-1826,incomplete,insufficient
+1094-1826,no_event,unexplained
+1094-1826,same_origin,insufficient
+1095-1827,covered,scope match
+1095-1827,outside_scope,scope conflict
+1095-1827,incomplete,insufficient
+1095-1827,no_event,unexplained
+1095-1827,same_origin,insufficient
+1096-1828,covered,scope match
+1096-1828,outside_scope,scope conflict
+1096-1828,incomplete,insufficient
+1096-1828,no_event,unexplained
+1096-1828,same_origin,insufficient
+1097-1829,covered,scope match
+1097-1829,outside_scope,scope conflict
+1097-1829,incomplete,insufficient
+1097-1829,no_event,unexplained
+1097-1829,same_origin,insufficient
+1098-1830,covered,scope match
+1098-1830,outside_scope,scope conflict
+1098-1830,incomplete,insufficient
+1098-1830,no_event,unexplained
+1098-1830,same_origin,insufficient
+1099-1831,covered,scope match
+1099-1831,outside_scope,scope conflict
+1099-1831,incomplete,insufficient
+1099-1831,no_event,unexplained
+1099-1831,same_origin,insufficient
+1100-1832,covered,scope match
+1100-1832,outside_scope,scope conflict
+1100-1832,incomplete,insufficient
+1100-1832,no_event,unexplained
+1100-1832,same_origin,insufficient
+1101-1833,covered,scope match
+1101-1833,outside_scope,scope conflict
+1101-1833,incomplete,insufficient
+1101-1833,no_event,unexplained
+1101-1833,same_origin,insufficient
+1102-1834,covered,scope match
+1102-1834,outside_scope,scope conflict
+1102-1834,incomplete,insufficient
+1102-1834,no_event,unexplained
+1102-1834,same_origin,insufficient
+1103-1835,covered,scope match
+1103-1835,outside_scope,scope conflict
+1103-1835,incomplete,insufficient
+1103-1835,no_event,unexplained
+1103-1835,same_origin,insufficient
+1104-1836,covered,scope match
+1104-1836,outside_scope,scope conflict
+1104-1836,incomplete,insufficient
+1104-1836,no_event,unexplained
+1104-1836,same_origin,insufficient
+1105-1837,covered,scope match
+1105-1837,outside_scope,scope conflict
+1105-1837,incomplete,insufficient
+1105-1837,no_event,unexplained
+1105-1837,same_origin,insufficient
+1106-1838,covered,scope match
+1106-1838,outside_scope,scope conflict
+1106-1838,incomplete,insufficient
+1106-1838,no_event,unexplained
+1106-1838,same_origin,insufficient
+1107-1839,covered,scope match
+1107-1839,outside_scope,scope conflict
+1107-1839,incomplete,insufficient
+1107-1839,no_event,unexplained
+1107-1839,same_origin,insufficient
+1108-1840,covered,scope match
+1108-1840,outside_scope,scope conflict
+1108-1840,incomplete,insufficient
+1108-1840,no_event,unexplained
+1108-1840,same_origin,insufficient
+1109-1841,covered,scope match
+1109-1841,outside_scope,scope conflict
+1109-1841,incomplete,insufficient
+1109-1841,no_event,unexplained
+1109-1841,same_origin,insufficient
+1110-1842,covered,scope match
+1110-1842,outside_scope,scope conflict
+1110-1842,incomplete,insufficient
+1110-1842,no_event,unexplained
+1110-1842,same_origin,insufficient
+1111-1843,covered,scope match
+1111-1843,outside_scope,scope conflict
+1111-1843,incomplete,insufficient
+1111-1843,no_event,unexplained
+1111-1843,same_origin,insufficient
+1112-1844,covered,scope match
+1112-1844,outside_scope,scope conflict
+1112-1844,incomplete,insufficient
+1112-1844,no_event,unexplained
+1112-1844,same_origin,insufficient
+1113-1845,covered,scope match
+1113-1845,outside_scope,scope conflict
+1113-1845,incomplete,insufficient
+1113-1845,no_event,unexplained
+1113-1845,same_origin,insufficient
+1114-1846,covered,scope match
+1114-1846,outside_scope,scope conflict
+1114-1846,incomplete,insufficient
+1114-1846,no_event,unexplained
+1114-1846,same_origin,insufficient
+1115-1847,covered,scope match
+1115-1847,outside_scope,scope conflict
+1115-1847,incomplete,insufficient
+1115-1847,no_event,unexplained
+1115-1847,same_origin,insufficient
+1116-1848,covered,scope match
+1116-1848,outside_scope,scope conflict
+1116-1848,incomplete,insufficient
+1116-1848,no_event,unexplained
+1116-1848,same_origin,insufficient
+1118-1850,covered,scope match
+1118-1850,outside_scope,scope conflict
+1118-1850,incomplete,insufficient
+1118-1850,no_event,unexplained
+1118-1850,same_origin,insufficient
+1119-1851,covered,scope match
+1119-1851,outside_scope,scope conflict
+1119-1851,incomplete,insufficient
+1119-1851,no_event,unexplained
+1119-1851,same_origin,insufficient
+1120-1852,covered,scope match
+1120-1852,outside_scope,scope conflict
+1120-1852,incomplete,insufficient
+1120-1852,no_event,unexplained
+1120-1852,same_origin,insufficient
+1121-1853,covered,scope match
+1121-1853,outside_scope,scope conflict
+1121-1853,incomplete,insufficient
+1121-1853,no_event,unexplained
+1121-1853,same_origin,insufficient
+1122-1854,covered,scope match
+1122-1854,outside_scope,scope conflict
+1122-1854,incomplete,insufficient
+1122-1854,no_event,unexplained
+1122-1854,same_origin,insufficient
+1123-1855,covered,scope match
+1123-1855,outside_scope,scope conflict
+1123-1855,incomplete,insufficient
+1123-1855,no_event,unexplained
+1123-1855,same_origin,insufficient
+1124-1856,covered,scope match
+1124-1856,outside_scope,scope conflict
+1124-1856,incomplete,insufficient
+1124-1856,no_event,unexplained
+1124-1856,same_origin,insufficient
+1125-1857,covered,scope match
+1125-1857,outside_scope,scope conflict
+1125-1857,incomplete,insufficient
+1125-1857,no_event,unexplained
+1125-1857,same_origin,insufficient
+1126-1858,covered,scope match
+1126-1858,outside_scope,scope conflict
+1126-1858,incomplete,insufficient
+1126-1858,no_event,unexplained
+1126-1858,same_origin,insufficient
+1127-1859,covered,scope match
+1127-1859,outside_scope,scope conflict
+1127-1859,incomplete,insufficient
+1127-1859,no_event,unexplained
+1127-1859,same_origin,insufficient
+1128-1860,covered,scope match
+1128-1860,outside_scope,scope conflict
+1128-1860,incomplete,insufficient
+1128-1860,no_event,unexplained
+1128-1860,same_origin,insufficient
+1129-1861,covered,scope match
+1129-1861,outside_scope,scope conflict
+1129-1861,incomplete,insufficient
+1129-1861,no_event,unexplained
+1129-1861,same_origin,insufficient
+1130-1862,covered,scope match
+1130-1862,outside_scope,scope conflict
+1130-1862,incomplete,insufficient
+1130-1862,no_event,unexplained
+1130-1862,same_origin,insufficient
+1131-1863,covered,scope match
+1131-1863,outside_scope,scope conflict
+1131-1863,incomplete,insufficient
+1131-1863,no_event,unexplained
+1131-1863,same_origin,insufficient
+1132-1864,covered,scope match
+1132-1864,outside_scope,scope conflict
+1132-1864,incomplete,insufficient
+1132-1864,no_event,unexplained
+1132-1864,same_origin,insufficient
+1133-1865,covered,scope match
+1133-1865,outside_scope,scope conflict
+1133-1865,incomplete,insufficient
+1133-1865,no_event,unexplained
+1133-1865,same_origin,insufficient
+1134-1866,covered,scope match
+1134-1866,outside_scope,scope conflict
+1134-1866,incomplete,insufficient
+1134-1866,no_event,unexplained
+1134-1866,same_origin,insufficient
+1135-1867,covered,scope match
+1135-1867,outside_scope,scope conflict
+1135-1867,incomplete,insufficient
+1135-1867,no_event,unexplained
+1135-1867,same_origin,insufficient
+1136-1868,covered,scope match
+1136-1868,outside_scope,scope conflict
+1136-1868,incomplete,insufficient
+1136-1868,no_event,unexplained
+1136-1868,same_origin,insufficient
+1137-1869,covered,scope match
+1137-1869,outside_scope,scope conflict
+1137-1869,incomplete,insufficient
+1137-1869,no_event,unexplained
+1137-1869,same_origin,insufficient
+1138-1870,covered,scope match
+1138-1870,outside_scope,scope conflict
+1138-1870,incomplete,insufficient
+1138-1870,no_event,unexplained
+1138-1870,same_origin,insufficient
+1139-1871,covered,scope match
+1139-1871,outside_scope,scope conflict
+1139-1871,incomplete,insufficient
+1139-1871,no_event,unexplained
+1139-1871,same_origin,insufficient
+1140-1872,covered,scope match
+1140-1872,outside_scope,scope conflict
+1140-1872,incomplete,insufficient
+1140-1872,no_event,unexplained
+1140-1872,same_origin,insufficient
+1141-1873,covered,scope match
+1141-1873,outside_scope,scope conflict
+1141-1873,incomplete,insufficient
+1141-1873,no_event,unexplained
+1141-1873,same_origin,insufficient
+1142-1874,covered,scope match
+1142-1874,outside_scope,scope conflict
+1142-1874,incomplete,insufficient
+1142-1874,no_event,unexplained
+1142-1874,same_origin,insufficient
+1143-1875,covered,scope match
+1143-1875,outside_scope,scope conflict
+1143-1875,incomplete,insufficient
+1143-1875,no_event,unexplained
+1143-1875,same_origin,insufficient
+1144-1876,covered,scope match
+1144-1876,outside_scope,scope conflict
+1144-1876,incomplete,insufficient
+1144-1876,no_event,unexplained
+1144-1876,same_origin,insufficient
+1145-1877,covered,scope match
+1145-1877,outside_scope,scope conflict
+1145-1877,incomplete,insufficient
+1145-1877,no_event,unexplained
+1145-1877,same_origin,insufficient
+1146-1878,covered,scope match
+1146-1878,outside_scope,scope conflict
+1146-1878,incomplete,insufficient
+1146-1878,no_event,unexplained
+1146-1878,same_origin,insufficient
+1147-1879,covered,scope match
+1147-1879,outside_scope,scope conflict
+1147-1879,incomplete,insufficient
+1147-1879,no_event,unexplained
+1147-1879,same_origin,insufficient
+1148-1880,covered,scope match
+1148-1880,outside_scope,scope conflict
+1148-1880,incomplete,insufficient
+1148-1880,no_event,unexplained
+1148-1880,same_origin,insufficient
+1149-1881,covered,scope match
+1149-1881,outside_scope,scope conflict
+1149-1881,incomplete,insufficient
+1149-1881,no_event,unexplained
+1149-1881,same_origin,insufficient
+1150-1882,covered,scope match
+1150-1882,outside_scope,scope conflict
+1150-1882,incomplete,insufficient
+1150-1882,no_event,unexplained
+1150-1882,same_origin,insufficient
+1151-1883,covered,scope match
+1151-1883,outside_scope,scope conflict
+1151-1883,incomplete,insufficient
+1151-1883,no_event,unexplained
+1151-1883,same_origin,insufficient
+1152-1884,covered,scope match
+1152-1884,outside_scope,scope conflict
+1152-1884,incomplete,insufficient
+1152-1884,no_event,unexplained
+1152-1884,same_origin,insufficient
+1153-1885,covered,scope match
+1153-1885,outside_scope,scope conflict
+1153-1885,incomplete,insufficient
+1153-1885,no_event,unexplained
+1153-1885,same_origin,insufficient
+1154-1886,covered,scope match
+1154-1886,outside_scope,scope conflict
+1154-1886,incomplete,insufficient
+1154-1886,no_event,unexplained
+1154-1886,same_origin,insufficient
+1155-1887,covered,scope match
+1155-1887,outside_scope,scope conflict
+1155-1887,incomplete,insufficient
+1155-1887,no_event,unexplained
+1155-1887,same_origin,insufficient
+1156-1888,covered,scope match
+1156-1888,outside_scope,scope conflict
+1156-1888,incomplete,insufficient
+1156-1888,no_event,unexplained
+1156-1888,same_origin,insufficient
+1157-1889,covered,scope match
+1157-1889,outside_scope,scope conflict
+1157-1889,incomplete,insufficient
+1157-1889,no_event,unexplained
+1157-1889,same_origin,insufficient
+1159-1891,covered,scope match
+1159-1891,outside_scope,scope conflict
+1159-1891,incomplete,insufficient
+1159-1891,no_event,unexplained
+1159-1891,same_origin,insufficient
+1160-1892,covered,scope match
+1160-1892,outside_scope,scope conflict
+1160-1892,incomplete,insufficient
+1160-1892,no_event,unexplained
+1160-1892,same_origin,insufficient
+1161-1893,covered,scope match
+1161-1893,outside_scope,scope conflict
+1161-1893,incomplete,insufficient
+1161-1893,no_event,unexplained
+1161-1893,same_origin,insufficient
+1162-1894,covered,scope match
+1162-1894,outside_scope,scope conflict
+1162-1894,incomplete,insufficient
+1162-1894,no_event,unexplained
+1162-1894,same_origin,insufficient
+1163-1895,covered,scope match
+1163-1895,outside_scope,scope conflict
+1163-1895,incomplete,insufficient
+1163-1895,no_event,unexplained
+1163-1895,same_origin,insufficient
+1164-1896,covered,scope match
+1164-1896,outside_scope,scope conflict
+1164-1896,incomplete,insufficient
+1164-1896,no_event,unexplained
+1164-1896,same_origin,insufficient
+1165-1897,covered,scope match
+1165-1897,outside_scope,scope conflict
+1165-1897,incomplete,insufficient
+1165-1897,no_event,unexplained
+1165-1897,same_origin,insufficient
+1166-1898,covered,scope match
+1166-1898,outside_scope,scope conflict
+1166-1898,incomplete,insufficient
+1166-1898,no_event,unexplained
+1166-1898,same_origin,insufficient
+1167-1899,covered,scope match
+1167-1899,outside_scope,scope conflict
+1167-1899,incomplete,insufficient
+1167-1899,no_event,unexplained
+1167-1899,same_origin,insufficient
+1168-1900,covered,scope match
+1168-1900,outside_scope,scope conflict
+1168-1900,incomplete,insufficient
+1168-1900,no_event,unexplained
+1168-1900,same_origin,insufficient
+1169-1901,covered,scope match
+1169-1901,outside_scope,scope conflict
+1169-1901,incomplete,insufficient
+1169-1901,no_event,unexplained
+1169-1901,same_origin,insufficient
+1170-1902,covered,scope match
+1170-1902,outside_scope,scope conflict
+1170-1902,incomplete,insufficient
+1170-1902,no_event,unexplained
+1170-1902,same_origin,insufficient
+1171-1903,covered,scope match
+1171-1903,outside_scope,scope conflict
+1171-1903,incomplete,insufficient
+1171-1903,no_event,unexplained
+1171-1903,same_origin,insufficient
+1172-1904,covered,scope match
+1172-1904,outside_scope,scope conflict
+1172-1904,incomplete,insufficient
+1172-1904,no_event,unexplained
+1172-1904,same_origin,insufficient
+1173-1905,covered,scope match
+1173-1905,outside_scope,scope conflict
+1173-1905,incomplete,insufficient
+1173-1905,no_event,unexplained
+1173-1905,same_origin,insufficient
+1174-1906,covered,scope match
+1174-1906,outside_scope,scope conflict
+1174-1906,incomplete,insufficient
+1174-1906,no_event,unexplained
+1174-1906,same_origin,insufficient
+1175-1907,covered,scope match
+1175-1907,outside_scope,scope conflict
+1175-1907,incomplete,insufficient
+1175-1907,no_event,unexplained
+1175-1907,same_origin,insufficient
+1176-1908,covered,scope match
+1176-1908,outside_scope,scope conflict
+1176-1908,incomplete,insufficient
+1176-1908,no_event,unexplained
+1176-1908,same_origin,insufficient
+1177-1909,covered,scope match
+1177-1909,outside_scope,scope conflict
+1177-1909,incomplete,insufficient
+1177-1909,no_event,unexplained
+1177-1909,same_origin,insufficient
+1178-1910,covered,scope match
+1178-1910,outside_scope,scope conflict
+1178-1910,incomplete,insufficient
+1178-1910,no_event,unexplained
+1178-1910,same_origin,insufficient
+1179-1911,covered,scope match
+1179-1911,outside_scope,scope conflict
+1179-1911,incomplete,insufficient
+1179-1911,no_event,unexplained
+1179-1911,same_origin,insufficient
+1180-1912,covered,scope match
+1180-1912,outside_scope,scope conflict
+1180-1912,incomplete,insufficient
+1180-1912,no_event,unexplained
+1180-1912,same_origin,insufficient
+1181-1913,covered,scope match
+1181-1913,outside_scope,scope conflict
+1181-1913,incomplete,insufficient
+1181-1913,no_event,unexplained
+1181-1913,same_origin,insufficient
+1182-1914,covered,scope match
+1182-1914,outside_scope,scope conflict
+1182-1914,incomplete,insufficient
+1182-1914,no_event,unexplained
+1182-1914,same_origin,insufficient
+1183-1915,covered,scope match
+1183-1915,outside_scope,scope conflict
+1183-1915,incomplete,insufficient
+1183-1915,no_event,unexplained
+1183-1915,same_origin,insufficient
+1184-1916,covered,scope match
+1184-1916,outside_scope,scope conflict
+1184-1916,incomplete,insufficient
+1184-1916,no_event,unexplained
+1184-1916,same_origin,insufficient
+1185-1917,covered,scope match
+1185-1917,outside_scope,scope conflict
+1185-1917,incomplete,insufficient
+1185-1917,no_event,unexplained
+1185-1917,same_origin,insufficient
+1186-1918,covered,scope match
+1186-1918,outside_scope,scope conflict
+1186-1918,incomplete,insufficient
+1186-1918,no_event,unexplained
+1186-1918,same_origin,insufficient
+1187-1919,covered,scope match
+1187-1919,outside_scope,scope conflict
+1187-1919,incomplete,insufficient
+1187-1919,no_event,unexplained
+1187-1919,same_origin,insufficient
+1188-1920,covered,scope match
+1188-1920,outside_scope,scope conflict
+1188-1920,incomplete,insufficient
+1188-1920,no_event,unexplained
+1188-1920,same_origin,insufficient
+1189-1921,covered,scope match
+1189-1921,outside_scope,scope conflict
+1189-1921,incomplete,insufficient
+1189-1921,no_event,unexplained
+1189-1921,same_origin,insufficient
+1190-1922,covered,scope match
+1190-1922,outside_scope,scope conflict
+1190-1922,incomplete,insufficient
+1190-1922,no_event,unexplained
+1190-1922,same_origin,insufficient
+1191-1923,covered,scope match
+1191-1923,outside_scope,scope conflict
+1191-1923,incomplete,insufficient
+1191-1923,no_event,unexplained
+1191-1923,same_origin,insufficient
+1192-1924,covered,scope match
+1192-1924,outside_scope,scope conflict
+1192-1924,incomplete,insufficient
+1192-1924,no_event,unexplained
+1192-1924,same_origin,insufficient
+1193-1925,covered,scope match
+1193-1925,outside_scope,scope conflict
+1193-1925,incomplete,insufficient
+1193-1925,no_event,unexplained
+1193-1925,same_origin,insufficient
+1194-1926,covered,scope match
+1194-1926,outside_scope,scope conflict
+1194-1926,incomplete,insufficient
+1194-1926,no_event,unexplained
+1194-1926,same_origin,insufficient
+1195-1927,covered,scope match
+1195-1927,outside_scope,scope conflict
+1195-1927,incomplete,insufficient
+1195-1927,no_event,unexplained
+1195-1927,same_origin,insufficient
+1196-1928,covered,scope match
+1196-1928,outside_scope,scope conflict
+1196-1928,incomplete,insufficient
+1196-1928,no_event,unexplained
+1196-1928,same_origin,insufficient
+1197-1929,covered,scope match
+1197-1929,outside_scope,scope conflict
+1197-1929,incomplete,insufficient
+1197-1929,no_event,unexplained
+1197-1929,same_origin,insufficient
+1198-1930,covered,scope match
+1198-1930,outside_scope,scope conflict
+1198-1930,incomplete,insufficient
+1198-1930,no_event,unexplained
+1198-1930,same_origin,insufficient
+212-1676,covered,scope match
+212-1676,outside_scope,scope conflict
+212-1676,incomplete,insufficient
+212-1676,no_event,unexplained
+212-1676,same_origin,insufficient
+213-1677,covered,scope match
+213-1677,outside_scope,scope conflict
+213-1677,incomplete,insufficient
+213-1677,no_event,unexplained
+213-1677,same_origin,insufficient
+214-1678,covered,scope match
+214-1678,outside_scope,scope conflict
+214-1678,incomplete,insufficient
+214-1678,no_event,unexplained
+214-1678,same_origin,insufficient
+215-1679,covered,scope match
+215-1679,outside_scope,scope conflict
+215-1679,incomplete,insufficient
+215-1679,no_event,unexplained
+215-1679,same_origin,insufficient
+216-1680,covered,scope match
+216-1680,outside_scope,scope conflict
+216-1680,incomplete,insufficient
+216-1680,no_event,unexplained
+216-1680,same_origin,insufficient
+217-1681,covered,scope match
+217-1681,outside_scope,scope conflict
+217-1681,incomplete,insufficient
+217-1681,no_event,unexplained
+217-1681,same_origin,insufficient
+218-1682,covered,scope match
+218-1682,outside_scope,scope conflict
+218-1682,incomplete,insufficient
+218-1682,no_event,unexplained
+218-1682,same_origin,insufficient
+219-1683,covered,scope match
+219-1683,outside_scope,scope conflict
+219-1683,incomplete,insufficient
+219-1683,no_event,unexplained
+219-1683,same_origin,insufficient
+220-1684,covered,scope match
+220-1684,outside_scope,scope conflict
+220-1684,incomplete,insufficient
+220-1684,no_event,unexplained
+220-1684,same_origin,insufficient
+221-1685,covered,scope match
+221-1685,outside_scope,scope conflict
+221-1685,incomplete,insufficient
+221-1685,no_event,unexplained
+221-1685,same_origin,insufficient
+222-1686,covered,scope match
+222-1686,outside_scope,scope conflict
+222-1686,incomplete,insufficient
+222-1686,no_event,unexplained
+222-1686,same_origin,insufficient
+223-1687,covered,scope match
+223-1687,outside_scope,scope conflict
+223-1687,incomplete,insufficient
+223-1687,no_event,unexplained
+223-1687,same_origin,insufficient
+224-1688,covered,scope match
+224-1688,outside_scope,scope conflict
+224-1688,incomplete,insufficient
+224-1688,no_event,unexplained
+224-1688,same_origin,insufficient
+225-1689,covered,scope match
+225-1689,outside_scope,scope conflict
+225-1689,incomplete,insufficient
+225-1689,no_event,unexplained
+225-1689,same_origin,insufficient
+226-1690,covered,scope match
+226-1690,outside_scope,scope conflict
+226-1690,incomplete,insufficient
+226-1690,no_event,unexplained
+226-1690,same_origin,insufficient
+227-1691,covered,scope match
+227-1691,outside_scope,scope conflict
+227-1691,incomplete,insufficient
+227-1691,no_event,unexplained
+227-1691,same_origin,insufficient
+228-1692,covered,scope match
+228-1692,outside_scope,scope conflict
+228-1692,incomplete,insufficient
+228-1692,no_event,unexplained
+228-1692,same_origin,insufficient
+229-1693,covered,scope match
+229-1693,outside_scope,scope conflict
+229-1693,incomplete,insufficient
+229-1693,no_event,unexplained
+229-1693,same_origin,insufficient
+230-1694,covered,scope match
+230-1694,outside_scope,scope conflict
+230-1694,incomplete,insufficient
+230-1694,no_event,unexplained
+230-1694,same_origin,insufficient
+231-1695,covered,scope match
+231-1695,outside_scope,scope conflict
+231-1695,incomplete,insufficient
+231-1695,no_event,unexplained
+231-1695,same_origin,insufficient
+232-1696,covered,scope match
+232-1696,outside_scope,scope conflict
+232-1696,incomplete,insufficient
+232-1696,no_event,unexplained
+232-1696,same_origin,insufficient
+233-1697,covered,scope match
+233-1697,outside_scope,scope conflict
+233-1697,incomplete,insufficient
+233-1697,no_event,unexplained
+233-1697,same_origin,insufficient
+234-1698,covered,scope match
+234-1698,outside_scope,scope conflict
+234-1698,incomplete,insufficient
+234-1698,no_event,unexplained
+234-1698,same_origin,insufficient
+235-1699,covered,scope match
+235-1699,outside_scope,scope conflict
+235-1699,incomplete,insufficient
+235-1699,no_event,unexplained
+235-1699,same_origin,insufficient
+236-1700,covered,scope match
+236-1700,outside_scope,scope conflict
+236-1700,incomplete,insufficient
+236-1700,no_event,unexplained
+236-1700,same_origin,insufficient
+237-1701,covered,scope match
+237-1701,outside_scope,scope conflict
+237-1701,incomplete,insufficient
+237-1701,no_event,unexplained
+237-1701,same_origin,insufficient
+238-1702,covered,scope match
+238-1702,outside_scope,scope conflict
+238-1702,incomplete,insufficient
+238-1702,no_event,unexplained
+238-1702,same_origin,insufficient
+239-1703,covered,scope match
+239-1703,outside_scope,scope conflict
+239-1703,incomplete,insufficient
+239-1703,no_event,unexplained
+239-1703,same_origin,insufficient
+240-1704,covered,scope match
+240-1704,outside_scope,scope conflict
+240-1704,incomplete,insufficient
+240-1704,no_event,unexplained
+240-1704,same_origin,insufficient
+241-1705,covered,scope match
+241-1705,outside_scope,scope conflict
+241-1705,incomplete,insufficient
+241-1705,no_event,unexplained
+241-1705,same_origin,insufficient
+242-1706,covered,scope match
+242-1706,outside_scope,scope conflict
+242-1706,incomplete,insufficient
+242-1706,no_event,unexplained
+242-1706,same_origin,insufficient
+243-1707,covered,scope match
+243-1707,outside_scope,scope conflict
+243-1707,incomplete,insufficient
+243-1707,no_event,unexplained
+243-1707,same_origin,insufficient
+244-1708,covered,scope match
+244-1708,outside_scope,scope conflict
+244-1708,incomplete,insufficient
+244-1708,no_event,unexplained
+244-1708,same_origin,insufficient
+245-1709,covered,scope match
+245-1709,outside_scope,scope conflict
+245-1709,incomplete,insufficient
+245-1709,no_event,unexplained
+245-1709,same_origin,insufficient
+246-1710,covered,scope match
+246-1710,outside_scope,scope conflict
+246-1710,incomplete,insufficient
+246-1710,no_event,unexplained
+246-1710,same_origin,insufficient
+247-1711,covered,scope match
+247-1711,outside_scope,scope conflict
+247-1711,incomplete,insufficient
+247-1711,no_event,unexplained
+247-1711,same_origin,insufficient
+248-1712,covered,scope match
+248-1712,outside_scope,scope conflict
+248-1712,incomplete,insufficient
+248-1712,no_event,unexplained
+248-1712,same_origin,insufficient
+249-1713,covered,scope match
+249-1713,outside_scope,scope conflict
+249-1713,incomplete,insufficient
+249-1713,no_event,unexplained
+249-1713,same_origin,insufficient
+250-1714,covered,scope match
+250-1714,outside_scope,scope conflict
+250-1714,incomplete,insufficient
+250-1714,no_event,unexplained
+250-1714,same_origin,insufficient
+251-1715,covered,scope match
+251-1715,outside_scope,scope conflict
+251-1715,incomplete,insufficient
+251-1715,no_event,unexplained
+251-1715,same_origin,insufficient
+253-1717,covered,scope match
+253-1717,outside_scope,scope conflict
+253-1717,incomplete,insufficient
+253-1717,no_event,unexplained
+253-1717,same_origin,insufficient
+254-1718,covered,scope match
+254-1718,outside_scope,scope conflict
+254-1718,incomplete,insufficient
+254-1718,no_event,unexplained
+254-1718,same_origin,insufficient
+255-1719,covered,scope match
+255-1719,outside_scope,scope conflict
+255-1719,incomplete,insufficient
+255-1719,no_event,unexplained
+255-1719,same_origin,insufficient
+256-1720,covered,scope match
+256-1720,outside_scope,scope conflict
+256-1720,incomplete,insufficient
+256-1720,no_event,unexplained
+256-1720,same_origin,insufficient
+257-1721,covered,scope match
+257-1721,outside_scope,scope conflict
+257-1721,incomplete,insufficient
+257-1721,no_event,unexplained
+257-1721,same_origin,insufficient
+258-1722,covered,scope match
+258-1722,outside_scope,scope conflict
+258-1722,incomplete,insufficient
+258-1722,no_event,unexplained
+258-1722,same_origin,insufficient
+259-1723,covered,scope match
+259-1723,outside_scope,scope conflict
+259-1723,incomplete,insufficient
+259-1723,no_event,unexplained
+259-1723,same_origin,insufficient
+260-1724,covered,scope match
+260-1724,outside_scope,scope conflict
+260-1724,incomplete,insufficient
+260-1724,no_event,unexplained
+260-1724,same_origin,insufficient
+261-1725,covered,scope match
+261-1725,outside_scope,scope conflict
+261-1725,incomplete,insufficient
+261-1725,no_event,unexplained
+261-1725,same_origin,insufficient
+262-1726,covered,scope match
+262-1726,outside_scope,scope conflict
+262-1726,incomplete,insufficient
+262-1726,no_event,unexplained
+262-1726,same_origin,insufficient
+263-1727,covered,scope match
+263-1727,outside_scope,scope conflict
+263-1727,incomplete,insufficient
+263-1727,no_event,unexplained
+263-1727,same_origin,insufficient
+264-1728,covered,scope match
+264-1728,outside_scope,scope conflict
+264-1728,incomplete,insufficient
+264-1728,no_event,unexplained
+264-1728,same_origin,insufficient
+265-1729,covered,scope match
+265-1729,outside_scope,scope conflict
+265-1729,incomplete,insufficient
+265-1729,no_event,unexplained
+265-1729,same_origin,insufficient
+266-1730,covered,scope match
+266-1730,outside_scope,scope conflict
+266-1730,incomplete,insufficient
+266-1730,no_event,unexplained
+266-1730,same_origin,insufficient
+267-1731,covered,scope match
+267-1731,outside_scope,scope conflict
+267-1731,incomplete,insufficient
+267-1731,no_event,unexplained
+267-1731,same_origin,insufficient
+268-1732,covered,scope match
+268-1732,outside_scope,scope conflict
+268-1732,incomplete,insufficient
+268-1732,no_event,unexplained
+268-1732,same_origin,insufficient
+269-1733,covered,scope match
+269-1733,outside_scope,scope conflict
+269-1733,incomplete,insufficient
+269-1733,no_event,unexplained
+269-1733,same_origin,insufficient
+270-1734,covered,scope match
+270-1734,outside_scope,scope conflict
+270-1734,incomplete,insufficient
+270-1734,no_event,unexplained
+270-1734,same_origin,insufficient
+271-1735,covered,scope match
+271-1735,outside_scope,scope conflict
+271-1735,incomplete,insufficient
+271-1735,no_event,unexplained
+271-1735,same_origin,insufficient
+272-1736,covered,scope match
+272-1736,outside_scope,scope conflict
+272-1736,incomplete,insufficient
+272-1736,no_event,unexplained
+272-1736,same_origin,insufficient
+273-1737,covered,scope match
+273-1737,outside_scope,scope conflict
+273-1737,incomplete,insufficient
+273-1737,no_event,unexplained
+273-1737,same_origin,insufficient
+274-1738,covered,scope match
+274-1738,outside_scope,scope conflict
+274-1738,incomplete,insufficient
+274-1738,no_event,unexplained
+274-1738,same_origin,insufficient
+275-1739,covered,scope match
+275-1739,outside_scope,scope conflict
+275-1739,incomplete,insufficient
+275-1739,no_event,unexplained
+275-1739,same_origin,insufficient
+276-1740,covered,scope match
+276-1740,outside_scope,scope conflict
+276-1740,incomplete,insufficient
+276-1740,no_event,unexplained
+276-1740,same_origin,insufficient
+277-1741,covered,scope match
+277-1741,outside_scope,scope conflict
+277-1741,incomplete,insufficient
+277-1741,no_event,unexplained
+277-1741,same_origin,insufficient
+278-1742,covered,scope match
+278-1742,outside_scope,scope conflict
+278-1742,incomplete,insufficient
+278-1742,no_event,unexplained
+278-1742,same_origin,insufficient
+279-1743,covered,scope match
+279-1743,outside_scope,scope conflict
+279-1743,incomplete,insufficient
+279-1743,no_event,unexplained
+279-1743,same_origin,insufficient
+280-1744,covered,scope match
+280-1744,outside_scope,scope conflict
+280-1744,incomplete,insufficient
+280-1744,no_event,unexplained
+280-1744,same_origin,insufficient
+281-1745,covered,scope match
+281-1745,outside_scope,scope conflict
+281-1745,incomplete,insufficient
+281-1745,no_event,unexplained
+281-1745,same_origin,insufficient
+282-1746,covered,scope match
+282-1746,outside_scope,scope conflict
+282-1746,incomplete,insufficient
+282-1746,no_event,unexplained
+282-1746,same_origin,insufficient
+283-1747,covered,scope match
+283-1747,outside_scope,scope conflict
+283-1747,incomplete,insufficient
+283-1747,no_event,unexplained
+283-1747,same_origin,insufficient
+284-1748,covered,scope match
+284-1748,outside_scope,scope conflict
+284-1748,incomplete,insufficient
+284-1748,no_event,unexplained
+284-1748,same_origin,insufficient
+285-1749,covered,scope match
+285-1749,outside_scope,scope conflict
+285-1749,incomplete,insufficient
+285-1749,no_event,unexplained
+285-1749,same_origin,insufficient
+286-1750,covered,scope match
+286-1750,outside_scope,scope conflict
+286-1750,incomplete,insufficient
+286-1750,no_event,unexplained
+286-1750,same_origin,insufficient
+287-1751,covered,scope match
+287-1751,outside_scope,scope conflict
+287-1751,incomplete,insufficient
+287-1751,no_event,unexplained
+287-1751,same_origin,insufficient
+288-1752,covered,scope match
+288-1752,outside_scope,scope conflict
+288-1752,incomplete,insufficient
+288-1752,no_event,unexplained
+288-1752,same_origin,insufficient
+289-1753,covered,scope match
+289-1753,outside_scope,scope conflict
+289-1753,incomplete,insufficient
+289-1753,no_event,unexplained
+289-1753,same_origin,insufficient
+290-1754,covered,scope match
+290-1754,outside_scope,scope conflict
+290-1754,incomplete,insufficient
+290-1754,no_event,unexplained
+290-1754,same_origin,insufficient
+291-1755,covered,scope match
+291-1755,outside_scope,scope conflict
+291-1755,incomplete,insufficient
+291-1755,no_event,unexplained
+291-1755,same_origin,insufficient
+292-1756,covered,scope match
+292-1756,outside_scope,scope conflict
+292-1756,incomplete,insufficient
+292-1756,no_event,unexplained
+292-1756,same_origin,insufficient
+294-1758,covered,scope match
+294-1758,outside_scope,scope conflict
+294-1758,incomplete,insufficient
+294-1758,no_event,unexplained
+294-1758,same_origin,insufficient
+295-1759,covered,scope match
+295-1759,outside_scope,scope conflict
+295-1759,incomplete,insufficient
+295-1759,no_event,unexplained
+295-1759,same_origin,insufficient
+296-1760,covered,scope match
+296-1760,outside_scope,scope conflict
+296-1760,incomplete,insufficient
+296-1760,no_event,unexplained
+296-1760,same_origin,insufficient
+297-1761,covered,scope match
+297-1761,outside_scope,scope conflict
+297-1761,incomplete,insufficient
+297-1761,no_event,unexplained
+297-1761,same_origin,insufficient
+298-1762,covered,scope match
+298-1762,outside_scope,scope conflict
+298-1762,incomplete,insufficient
+298-1762,no_event,unexplained
+298-1762,same_origin,insufficient
+299-1763,covered,scope match
+299-1763,outside_scope,scope conflict
+299-1763,incomplete,insufficient
+299-1763,no_event,unexplained
+299-1763,same_origin,insufficient
+300-1764,covered,scope match
+300-1764,outside_scope,scope conflict
+300-1764,incomplete,insufficient
+300-1764,no_event,unexplained
+300-1764,same_origin,insufficient
+301-1765,covered,scope match
+301-1765,outside_scope,scope conflict
+301-1765,incomplete,insufficient
+301-1765,no_event,unexplained
+301-1765,same_origin,insufficient
+302-1766,covered,scope match
+302-1766,outside_scope,scope conflict
+302-1766,incomplete,insufficient
+302-1766,no_event,unexplained
+302-1766,same_origin,insufficient
+303-1767,covered,scope match
+303-1767,outside_scope,scope conflict
+303-1767,incomplete,insufficient
+303-1767,no_event,unexplained
+303-1767,same_origin,insufficient
+304-1768,covered,scope match
+304-1768,outside_scope,scope conflict
+304-1768,incomplete,insufficient
+304-1768,no_event,unexplained
+304-1768,same_origin,insufficient
+305-1769,covered,scope match
+305-1769,outside_scope,scope conflict
+305-1769,incomplete,insufficient
+305-1769,no_event,unexplained
+305-1769,same_origin,insufficient
+306-1770,covered,scope match
+306-1770,outside_scope,scope conflict
+306-1770,incomplete,insufficient
+306-1770,no_event,unexplained
+306-1770,same_origin,insufficient
+307-1771,covered,scope match
+307-1771,outside_scope,scope conflict
+307-1771,incomplete,insufficient
+307-1771,no_event,unexplained
+307-1771,same_origin,insufficient
+308-1772,covered,scope match
+308-1772,outside_scope,scope conflict
+308-1772,incomplete,insufficient
+308-1772,no_event,unexplained
+308-1772,same_origin,insufficient
+309-1773,covered,scope match
+309-1773,outside_scope,scope conflict
+309-1773,incomplete,insufficient
+309-1773,no_event,unexplained
+309-1773,same_origin,insufficient
+310-1774,covered,scope match
+310-1774,outside_scope,scope conflict
+310-1774,incomplete,insufficient
+310-1774,no_event,unexplained
+310-1774,same_origin,insufficient
+311-1775,covered,scope match
+311-1775,outside_scope,scope conflict
+311-1775,incomplete,insufficient
+311-1775,no_event,unexplained
+311-1775,same_origin,insufficient
+312-1776,covered,scope match
+312-1776,outside_scope,scope conflict
+312-1776,incomplete,insufficient
+312-1776,no_event,unexplained
+312-1776,same_origin,insufficient
+313-1777,covered,scope match
+313-1777,outside_scope,scope conflict
+313-1777,incomplete,insufficient
+313-1777,no_event,unexplained
+313-1777,same_origin,insufficient
+314-1778,covered,scope match
+314-1778,outside_scope,scope conflict
+314-1778,incomplete,insufficient
+314-1778,no_event,unexplained
+314-1778,same_origin,insufficient
+315-1779,covered,scope match
+315-1779,outside_scope,scope conflict
+315-1779,incomplete,insufficient
+315-1779,no_event,unexplained
+315-1779,same_origin,insufficient
+316-1780,covered,scope match
+316-1780,outside_scope,scope conflict
+316-1780,incomplete,insufficient
+316-1780,no_event,unexplained
+316-1780,same_origin,insufficient
+317-1781,covered,scope match
+317-1781,outside_scope,scope conflict
+317-1781,incomplete,insufficient
+317-1781,no_event,unexplained
+317-1781,same_origin,insufficient
+318-1782,covered,scope match
+318-1782,outside_scope,scope conflict
+318-1782,incomplete,insufficient
+318-1782,no_event,unexplained
+318-1782,same_origin,insufficient
+319-1783,covered,scope match
+319-1783,outside_scope,scope conflict
+319-1783,incomplete,insufficient
+319-1783,no_event,unexplained
+319-1783,same_origin,insufficient
+320-1784,covered,scope match
+320-1784,outside_scope,scope conflict
+320-1784,incomplete,insufficient
+320-1784,no_event,unexplained
+320-1784,same_origin,insufficient
+321-1785,covered,scope match
+321-1785,outside_scope,scope conflict
+321-1785,incomplete,insufficient
+321-1785,no_event,unexplained
+321-1785,same_origin,insufficient
+322-1786,covered,scope match
+322-1786,outside_scope,scope conflict
+322-1786,incomplete,insufficient
+322-1786,no_event,unexplained
+322-1786,same_origin,insufficient
+323-1787,covered,scope match
+323-1787,outside_scope,scope conflict
+323-1787,incomplete,insufficient
+323-1787,no_event,unexplained
+323-1787,same_origin,insufficient
+324-1788,covered,scope match
+324-1788,outside_scope,scope conflict
+324-1788,incomplete,insufficient
+324-1788,no_event,unexplained
+324-1788,same_origin,insufficient
+325-1789,covered,scope match
+325-1789,outside_scope,scope conflict
+325-1789,incomplete,insufficient
+325-1789,no_event,unexplained
+325-1789,same_origin,insufficient
+326-1790,covered,scope match
+326-1790,outside_scope,scope conflict
+326-1790,incomplete,insufficient
+326-1790,no_event,unexplained
+326-1790,same_origin,insufficient
+327-1791,covered,scope match
+327-1791,outside_scope,scope conflict
+327-1791,incomplete,insufficient
+327-1791,no_event,unexplained
+327-1791,same_origin,insufficient
+328-1792,covered,scope match
+328-1792,outside_scope,scope conflict
+328-1792,incomplete,insufficient
+328-1792,no_event,unexplained
+328-1792,same_origin,insufficient
+329-1793,covered,scope match
+329-1793,outside_scope,scope conflict
+329-1793,incomplete,insufficient
+329-1793,no_event,unexplained
+329-1793,same_origin,insufficient
+330-1794,covered,scope match
+330-1794,outside_scope,scope conflict
+330-1794,incomplete,insufficient
+330-1794,no_event,unexplained
+330-1794,same_origin,insufficient
+331-1795,covered,scope match
+331-1795,outside_scope,scope conflict
+331-1795,incomplete,insufficient
+331-1795,no_event,unexplained
+331-1795,same_origin,insufficient
+332-1796,covered,scope match
+332-1796,outside_scope,scope conflict
+332-1796,incomplete,insufficient
+332-1796,no_event,unexplained
+332-1796,same_origin,insufficient
+333-1797,covered,scope match
+333-1797,outside_scope,scope conflict
+333-1797,incomplete,insufficient
+333-1797,no_event,unexplained
+333-1797,same_origin,insufficient
+944-1676,covered,scope match
+944-1676,outside_scope,scope conflict
+944-1676,incomplete,insufficient
+944-1676,no_event,unexplained
+944-1676,same_origin,insufficient
+945-1677,covered,scope match
+945-1677,outside_scope,scope conflict
+945-1677,incomplete,insufficient
+945-1677,no_event,unexplained
+945-1677,same_origin,insufficient
+946-1678,covered,scope match
+946-1678,outside_scope,scope conflict
+946-1678,incomplete,insufficient
+946-1678,no_event,unexplained
+946-1678,same_origin,insufficient
+947-1679,covered,scope match
+947-1679,outside_scope,scope conflict
+947-1679,incomplete,insufficient
+947-1679,no_event,unexplained
+947-1679,same_origin,insufficient
+948-1680,covered,scope match
+948-1680,outside_scope,scope conflict
+948-1680,incomplete,insufficient
+948-1680,no_event,unexplained
+948-1680,same_origin,insufficient
+949-1681,covered,scope match
+949-1681,outside_scope,scope conflict
+949-1681,incomplete,insufficient
+949-1681,no_event,unexplained
+949-1681,same_origin,insufficient
+950-1682,covered,scope match
+950-1682,outside_scope,scope conflict
+950-1682,incomplete,insufficient
+950-1682,no_event,unexplained
+950-1682,same_origin,insufficient
+951-1683,covered,scope match
+951-1683,outside_scope,scope conflict
+951-1683,incomplete,insufficient
+951-1683,no_event,unexplained
+951-1683,same_origin,insufficient
+952-1684,covered,scope match
+952-1684,outside_scope,scope conflict
+952-1684,incomplete,insufficient
+952-1684,no_event,unexplained
+952-1684,same_origin,insufficient
+953-1685,covered,scope match
+953-1685,outside_scope,scope conflict
+953-1685,incomplete,insufficient
+953-1685,no_event,unexplained
+953-1685,same_origin,insufficient
+954-1686,covered,scope match
+954-1686,outside_scope,scope conflict
+954-1686,incomplete,insufficient
+954-1686,no_event,unexplained
+954-1686,same_origin,insufficient
+955-1687,covered,scope match
+955-1687,outside_scope,scope conflict
+955-1687,incomplete,insufficient
+955-1687,no_event,unexplained
+955-1687,same_origin,insufficient
+956-1688,covered,scope match
+956-1688,outside_scope,scope conflict
+956-1688,incomplete,insufficient
+956-1688,no_event,unexplained
+956-1688,same_origin,insufficient
+957-1689,covered,scope match
+957-1689,outside_scope,scope conflict
+957-1689,incomplete,insufficient
+957-1689,no_event,unexplained
+957-1689,same_origin,insufficient
+958-1690,covered,scope match
+958-1690,outside_scope,scope conflict
+958-1690,incomplete,insufficient
+958-1690,no_event,unexplained
+958-1690,same_origin,insufficient
+959-1691,covered,scope match
+959-1691,outside_scope,scope conflict
+959-1691,incomplete,insufficient
+959-1691,no_event,unexplained
+959-1691,same_origin,insufficient
+960-1692,covered,scope match
+960-1692,outside_scope,scope conflict
+960-1692,incomplete,insufficient
+960-1692,no_event,unexplained
+960-1692,same_origin,insufficient
+961-1693,covered,scope match
+961-1693,outside_scope,scope conflict
+961-1693,incomplete,insufficient
+961-1693,no_event,unexplained
+961-1693,same_origin,insufficient
+962-1694,covered,scope match
+962-1694,outside_scope,scope conflict
+962-1694,incomplete,insufficient
+962-1694,no_event,unexplained
+962-1694,same_origin,insufficient
+963-1695,covered,scope match
+963-1695,outside_scope,scope conflict
+963-1695,incomplete,insufficient
+963-1695,no_event,unexplained
+963-1695,same_origin,insufficient
+964-1696,covered,scope match
+964-1696,outside_scope,scope conflict
+964-1696,incomplete,insufficient
+964-1696,no_event,unexplained
+964-1696,same_origin,insufficient
+965-1697,covered,scope match
+965-1697,outside_scope,scope conflict
+965-1697,incomplete,insufficient
+965-1697,no_event,unexplained
+965-1697,same_origin,insufficient
+966-1698,covered,scope match
+966-1698,outside_scope,scope conflict
+966-1698,incomplete,insufficient
+966-1698,no_event,unexplained
+966-1698,same_origin,insufficient
+967-1699,covered,scope match
+967-1699,outside_scope,scope conflict
+967-1699,incomplete,insufficient
+967-1699,no_event,unexplained
+967-1699,same_origin,insufficient
+968-1700,covered,scope match
+968-1700,outside_scope,scope conflict
+968-1700,incomplete,insufficient
+968-1700,no_event,unexplained
+968-1700,same_origin,insufficient
+969-1701,covered,scope match
+969-1701,outside_scope,scope conflict
+969-1701,incomplete,insufficient
+969-1701,no_event,unexplained
+969-1701,same_origin,insufficient
+970-1702,covered,scope match
+970-1702,outside_scope,scope conflict
+970-1702,incomplete,insufficient
+970-1702,no_event,unexplained
+970-1702,same_origin,insufficient
+971-1703,covered,scope match
+971-1703,outside_scope,scope conflict
+971-1703,incomplete,insufficient
+971-1703,no_event,unexplained
+971-1703,same_origin,insufficient
+972-1704,covered,scope match
+972-1704,outside_scope,scope conflict
+972-1704,incomplete,insufficient
+972-1704,no_event,unexplained
+972-1704,same_origin,insufficient
+973-1705,covered,scope match
+973-1705,outside_scope,scope conflict
+973-1705,incomplete,insufficient
+973-1705,no_event,unexplained
+973-1705,same_origin,insufficient
+974-1706,covered,scope match
+974-1706,outside_scope,scope conflict
+974-1706,incomplete,insufficient
+974-1706,no_event,unexplained
+974-1706,same_origin,insufficient
+975-1707,covered,scope match
+975-1707,outside_scope,scope conflict
+975-1707,incomplete,insufficient
+975-1707,no_event,unexplained
+975-1707,same_origin,insufficient
+976-1708,covered,scope match
+976-1708,outside_scope,scope conflict
+976-1708,incomplete,insufficient
+976-1708,no_event,unexplained
+976-1708,same_origin,insufficient
+977-1709,covered,scope match
+977-1709,outside_scope,scope conflict
+977-1709,incomplete,insufficient
+977-1709,no_event,unexplained
+977-1709,same_origin,insufficient
+978-1710,covered,scope match
+978-1710,outside_scope,scope conflict
+978-1710,incomplete,insufficient
+978-1710,no_event,unexplained
+978-1710,same_origin,insufficient
+979-1711,covered,scope match
+979-1711,outside_scope,scope conflict
+979-1711,incomplete,insufficient
+979-1711,no_event,unexplained
+979-1711,same_origin,insufficient
+980-1712,covered,scope match
+980-1712,outside_scope,scope conflict
+980-1712,incomplete,insufficient
+980-1712,no_event,unexplained
+980-1712,same_origin,insufficient
+981-1713,covered,scope match
+981-1713,outside_scope,scope conflict
+981-1713,incomplete,insufficient
+981-1713,no_event,unexplained
+981-1713,same_origin,insufficient
+982-1714,covered,scope match
+982-1714,outside_scope,scope conflict
+982-1714,incomplete,insufficient
+982-1714,no_event,unexplained
+982-1714,same_origin,insufficient
+983-1715,covered,scope match
+983-1715,outside_scope,scope conflict
+983-1715,incomplete,insufficient
+983-1715,no_event,unexplained
+983-1715,same_origin,insufficient
+985-1717,covered,scope match
+985-1717,outside_scope,scope conflict
+985-1717,incomplete,insufficient
+985-1717,no_event,unexplained
+985-1717,same_origin,insufficient
+986-1718,covered,scope match
+986-1718,outside_scope,scope conflict
+986-1718,incomplete,insufficient
+986-1718,no_event,unexplained
+986-1718,same_origin,insufficient
+987-1719,covered,scope match
+987-1719,outside_scope,scope conflict
+987-1719,incomplete,insufficient
+987-1719,no_event,unexplained
+987-1719,same_origin,insufficient
+988-1720,covered,scope match
+988-1720,outside_scope,scope conflict
+988-1720,incomplete,insufficient
+988-1720,no_event,unexplained
+988-1720,same_origin,insufficient
+989-1721,covered,scope match
+989-1721,outside_scope,scope conflict
+989-1721,incomplete,insufficient
+989-1721,no_event,unexplained
+989-1721,same_origin,insufficient
+990-1722,covered,scope match
+990-1722,outside_scope,scope conflict
+990-1722,incomplete,insufficient
+990-1722,no_event,unexplained
+990-1722,same_origin,insufficient
+991-1723,covered,scope match
+991-1723,outside_scope,scope conflict
+991-1723,incomplete,insufficient
+991-1723,no_event,unexplained
+991-1723,same_origin,insufficient
+992-1724,covered,scope match
+992-1724,outside_scope,scope conflict
+992-1724,incomplete,insufficient
+992-1724,no_event,unexplained
+992-1724,same_origin,insufficient
+993-1725,covered,scope match
+993-1725,outside_scope,scope conflict
+993-1725,incomplete,insufficient
+993-1725,no_event,unexplained
+993-1725,same_origin,insufficient
+994-1726,covered,scope match
+994-1726,outside_scope,scope conflict
+994-1726,incomplete,insufficient
+994-1726,no_event,unexplained
+994-1726,same_origin,insufficient
+995-1727,covered,scope match
+995-1727,outside_scope,scope conflict
+995-1727,incomplete,insufficient
+995-1727,no_event,unexplained
+995-1727,same_origin,insufficient
+996-1728,covered,scope match
+996-1728,outside_scope,scope conflict
+996-1728,incomplete,insufficient
+996-1728,no_event,unexplained
+996-1728,same_origin,insufficient
+997-1729,covered,scope match
+997-1729,outside_scope,scope conflict
+997-1729,incomplete,insufficient
+997-1729,no_event,unexplained
+997-1729,same_origin,insufficient
+998-1730,covered,scope match
+998-1730,outside_scope,scope conflict
+998-1730,incomplete,insufficient
+998-1730,no_event,unexplained
+998-1730,same_origin,insufficient
+999-1731,covered,scope match
+999-1731,outside_scope,scope conflict
+999-1731,incomplete,insufficient
+999-1731,no_event,unexplained
+999-1731,same_origin,insufficient
+1000-1732,covered,scope match
+1000-1732,outside_scope,scope conflict
+1000-1732,incomplete,insufficient
+1000-1732,no_event,unexplained
+1000-1732,same_origin,insufficient
+1001-1733,covered,scope match
+1001-1733,outside_scope,scope conflict
+1001-1733,incomplete,insufficient
+1001-1733,no_event,unexplained
+1001-1733,same_origin,insufficient
+1002-1734,covered,scope match
+1002-1734,outside_scope,scope conflict
+1002-1734,incomplete,insufficient
+1002-1734,no_event,unexplained
+1002-1734,same_origin,insufficient
+1003-1735,covered,scope match
+1003-1735,outside_scope,scope conflict
+1003-1735,incomplete,insufficient
+1003-1735,no_event,unexplained
+1003-1735,same_origin,insufficient
+1004-1736,covered,scope match
+1004-1736,outside_scope,scope conflict
+1004-1736,incomplete,insufficient
+1004-1736,no_event,unexplained
+1004-1736,same_origin,insufficient
+1005-1737,covered,scope match
+1005-1737,outside_scope,scope conflict
+1005-1737,incomplete,insufficient
+1005-1737,no_event,unexplained
+1005-1737,same_origin,insufficient
+1006-1738,covered,scope match
+1006-1738,outside_scope,scope conflict
+1006-1738,incomplete,insufficient
+1006-1738,no_event,unexplained
+1006-1738,same_origin,insufficient
+1007-1739,covered,scope match
+1007-1739,outside_scope,scope conflict
+1007-1739,incomplete,insufficient
+1007-1739,no_event,unexplained
+1007-1739,same_origin,insufficient
+1008-1740,covered,scope match
+1008-1740,outside_scope,scope conflict
+1008-1740,incomplete,insufficient
+1008-1740,no_event,unexplained
+1008-1740,same_origin,insufficient
+1009-1741,covered,scope match
+1009-1741,outside_scope,scope conflict
+1009-1741,incomplete,insufficient
+1009-1741,no_event,unexplained
+1009-1741,same_origin,insufficient
+1010-1742,covered,scope match
+1010-1742,outside_scope,scope conflict
+1010-1742,incomplete,insufficient
+1010-1742,no_event,unexplained
+1010-1742,same_origin,insufficient
+1011-1743,covered,scope match
+1011-1743,outside_scope,scope conflict
+1011-1743,incomplete,insufficient
+1011-1743,no_event,unexplained
+1011-1743,same_origin,insufficient
+1012-1744,covered,scope match
+1012-1744,outside_scope,scope conflict
+1012-1744,incomplete,insufficient
+1012-1744,no_event,unexplained
+1012-1744,same_origin,insufficient
+1013-1745,covered,scope match
+1013-1745,outside_scope,scope conflict
+1013-1745,incomplete,insufficient
+1013-1745,no_event,unexplained
+1013-1745,same_origin,insufficient
+1014-1746,covered,scope match
+1014-1746,outside_scope,scope conflict
+1014-1746,incomplete,insufficient
+1014-1746,no_event,unexplained
+1014-1746,same_origin,insufficient
+1015-1747,covered,scope match
+1015-1747,outside_scope,scope conflict
+1015-1747,incomplete,insufficient
+1015-1747,no_event,unexplained
+1015-1747,same_origin,insufficient
+1016-1748,covered,scope match
+1016-1748,outside_scope,scope conflict
+1016-1748,incomplete,insufficient
+1016-1748,no_event,unexplained
+1016-1748,same_origin,insufficient
+1017-1749,covered,scope match
+1017-1749,outside_scope,scope conflict
+1017-1749,incomplete,insufficient
+1017-1749,no_event,unexplained
+1017-1749,same_origin,insufficient
+1018-1750,covered,scope match
+1018-1750,outside_scope,scope conflict
+1018-1750,incomplete,insufficient
+1018-1750,no_event,unexplained
+1018-1750,same_origin,insufficient
+1019-1751,covered,scope match
+1019-1751,outside_scope,scope conflict
+1019-1751,incomplete,insufficient
+1019-1751,no_event,unexplained
+1019-1751,same_origin,insufficient
+1020-1752,covered,scope match
+1020-1752,outside_scope,scope conflict
+1020-1752,incomplete,insufficient
+1020-1752,no_event,unexplained
+1020-1752,same_origin,insufficient
+1021-1753,covered,scope match
+1021-1753,outside_scope,scope conflict
+1021-1753,incomplete,insufficient
+1021-1753,no_event,unexplained
+1021-1753,same_origin,insufficient
+1022-1754,covered,scope match
+1022-1754,outside_scope,scope conflict
+1022-1754,incomplete,insufficient
+1022-1754,no_event,unexplained
+1022-1754,same_origin,insufficient
+1023-1755,covered,scope match
+1023-1755,outside_scope,scope conflict
+1023-1755,incomplete,insufficient
+1023-1755,no_event,unexplained
+1023-1755,same_origin,insufficient
+1024-1756,covered,scope match
+1024-1756,outside_scope,scope conflict
+1024-1756,incomplete,insufficient
+1024-1756,no_event,unexplained
+1024-1756,same_origin,insufficient
+1026-1758,covered,scope match
+1026-1758,outside_scope,scope conflict
+1026-1758,incomplete,insufficient
+1026-1758,no_event,unexplained
+1026-1758,same_origin,insufficient
+1027-1759,covered,scope match
+1027-1759,outside_scope,scope conflict
+1027-1759,incomplete,insufficient
+1027-1759,no_event,unexplained
+1027-1759,same_origin,insufficient
+1028-1760,covered,scope match
+1028-1760,outside_scope,scope conflict
+1028-1760,incomplete,insufficient
+1028-1760,no_event,unexplained
+1028-1760,same_origin,insufficient
+1029-1761,covered,scope match
+1029-1761,outside_scope,scope conflict
+1029-1761,incomplete,insufficient
+1029-1761,no_event,unexplained
+1029-1761,same_origin,insufficient
+1030-1762,covered,scope match
+1030-1762,outside_scope,scope conflict
+1030-1762,incomplete,insufficient
+1030-1762,no_event,unexplained
+1030-1762,same_origin,insufficient
+1031-1763,covered,scope match
+1031-1763,outside_scope,scope conflict
+1031-1763,incomplete,insufficient
+1031-1763,no_event,unexplained
+1031-1763,same_origin,insufficient
+1032-1764,covered,scope match
+1032-1764,outside_scope,scope conflict
+1032-1764,incomplete,insufficient
+1032-1764,no_event,unexplained
+1032-1764,same_origin,insufficient
+1033-1765,covered,scope match
+1033-1765,outside_scope,scope conflict
+1033-1765,incomplete,insufficient
+1033-1765,no_event,unexplained
+1033-1765,same_origin,insufficient
+1034-1766,covered,scope match
+1034-1766,outside_scope,scope conflict
+1034-1766,incomplete,insufficient
+1034-1766,no_event,unexplained
+1034-1766,same_origin,insufficient
+1035-1767,covered,scope match
+1035-1767,outside_scope,scope conflict
+1035-1767,incomplete,insufficient
+1035-1767,no_event,unexplained
+1035-1767,same_origin,insufficient
+1036-1768,covered,scope match
+1036-1768,outside_scope,scope conflict
+1036-1768,incomplete,insufficient
+1036-1768,no_event,unexplained
+1036-1768,same_origin,insufficient
+1037-1769,covered,scope match
+1037-1769,outside_scope,scope conflict
+1037-1769,incomplete,insufficient
+1037-1769,no_event,unexplained
+1037-1769,same_origin,insufficient
+1038-1770,covered,scope match
+1038-1770,outside_scope,scope conflict
+1038-1770,incomplete,insufficient
+1038-1770,no_event,unexplained
+1038-1770,same_origin,insufficient
+1039-1771,covered,scope match
+1039-1771,outside_scope,scope conflict
+1039-1771,incomplete,insufficient
+1039-1771,no_event,unexplained
+1039-1771,same_origin,insufficient
+1040-1772,covered,scope match
+1040-1772,outside_scope,scope conflict
+1040-1772,incomplete,insufficient
+1040-1772,no_event,unexplained
+1040-1772,same_origin,insufficient
+1041-1773,covered,scope match
+1041-1773,outside_scope,scope conflict
+1041-1773,incomplete,insufficient
+1041-1773,no_event,unexplained
+1041-1773,same_origin,insufficient
+1042-1774,covered,scope match
+1042-1774,outside_scope,scope conflict
+1042-1774,incomplete,insufficient
+1042-1774,no_event,unexplained
+1042-1774,same_origin,insufficient
+1043-1775,covered,scope match
+1043-1775,outside_scope,scope conflict
+1043-1775,incomplete,insufficient
+1043-1775,no_event,unexplained
+1043-1775,same_origin,insufficient
+1044-1776,covered,scope match
+1044-1776,outside_scope,scope conflict
+1044-1776,incomplete,insufficient
+1044-1776,no_event,unexplained
+1044-1776,same_origin,insufficient
+1045-1777,covered,scope match
+1045-1777,outside_scope,scope conflict
+1045-1777,incomplete,insufficient
+1045-1777,no_event,unexplained
+1045-1777,same_origin,insufficient
+1046-1778,covered,scope match
+1046-1778,outside_scope,scope conflict
+1046-1778,incomplete,insufficient
+1046-1778,no_event,unexplained
+1046-1778,same_origin,insufficient
+1047-1779,covered,scope match
+1047-1779,outside_scope,scope conflict
+1047-1779,incomplete,insufficient
+1047-1779,no_event,unexplained
+1047-1779,same_origin,insufficient
+1048-1780,covered,scope match
+1048-1780,outside_scope,scope conflict
+1048-1780,incomplete,insufficient
+1048-1780,no_event,unexplained
+1048-1780,same_origin,insufficient
+1049-1781,covered,scope match
+1049-1781,outside_scope,scope conflict
+1049-1781,incomplete,insufficient
+1049-1781,no_event,unexplained
+1049-1781,same_origin,insufficient
+1050-1782,covered,scope match
+1050-1782,outside_scope,scope conflict
+1050-1782,incomplete,insufficient
+1050-1782,no_event,unexplained
+1050-1782,same_origin,insufficient
+1051-1783,covered,scope match
+1051-1783,outside_scope,scope conflict
+1051-1783,incomplete,insufficient
+1051-1783,no_event,unexplained
+1051-1783,same_origin,insufficient
+1052-1784,covered,scope match
+1052-1784,outside_scope,scope conflict
+1052-1784,incomplete,insufficient
+1052-1784,no_event,unexplained
+1052-1784,same_origin,insufficient
+1053-1785,covered,scope match
+1053-1785,outside_scope,scope conflict
+1053-1785,incomplete,insufficient
+1053-1785,no_event,unexplained
+1053-1785,same_origin,insufficient
+1054-1786,covered,scope match
+1054-1786,outside_scope,scope conflict
+1054-1786,incomplete,insufficient
+1054-1786,no_event,unexplained
+1054-1786,same_origin,insufficient
+1055-1787,covered,scope match
+1055-1787,outside_scope,scope conflict
+1055-1787,incomplete,insufficient
+1055-1787,no_event,unexplained
+1055-1787,same_origin,insufficient
+1056-1788,covered,scope match
+1056-1788,outside_scope,scope conflict
+1056-1788,incomplete,insufficient
+1056-1788,no_event,unexplained
+1056-1788,same_origin,insufficient
+1057-1789,covered,scope match
+1057-1789,outside_scope,scope conflict
+1057-1789,incomplete,insufficient
+1057-1789,no_event,unexplained
+1057-1789,same_origin,insufficient
+1058-1790,covered,scope match
+1058-1790,outside_scope,scope conflict
+1058-1790,incomplete,insufficient
+1058-1790,no_event,unexplained
+1058-1790,same_origin,insufficient
+1059-1791,covered,scope match
+1059-1791,outside_scope,scope conflict
+1059-1791,incomplete,insufficient
+1059-1791,no_event,unexplained
+1059-1791,same_origin,insufficient
+1060-1792,covered,scope match
+1060-1792,outside_scope,scope conflict
+1060-1792,incomplete,insufficient
+1060-1792,no_event,unexplained
+1060-1792,same_origin,insufficient
+1061-1793,covered,scope match
+1061-1793,outside_scope,scope conflict
+1061-1793,incomplete,insufficient
+1061-1793,no_event,unexplained
+1061-1793,same_origin,insufficient
+1062-1794,covered,scope match
+1062-1794,outside_scope,scope conflict
+1062-1794,incomplete,insufficient
+1062-1794,no_event,unexplained
+1062-1794,same_origin,insufficient
+1063-1795,covered,scope match
+1063-1795,outside_scope,scope conflict
+1063-1795,incomplete,insufficient
+1063-1795,no_event,unexplained
+1063-1795,same_origin,insufficient
+1064-1796,covered,scope match
+1064-1796,outside_scope,scope conflict
+1064-1796,incomplete,insufficient
+1064-1796,no_event,unexplained
+1064-1796,same_origin,insufficient
+1065-1797,covered,scope match
+1065-1797,outside_scope,scope conflict
+1065-1797,incomplete,insufficient
+1065-1797,no_event,unexplained
+1065-1797,same_origin,insufficient
