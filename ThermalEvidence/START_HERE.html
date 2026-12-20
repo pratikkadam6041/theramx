@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThermalEvidence | Which recorder can you trust?</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102f41;--muted:#486270;--teal:#006d61;--rust:#aa3c18;--line:#cedce0}
+body{margin:0;color:var(--ink);background:#f4f7f7;font:16px/1.45 system-ui,sans-serif}
+main,header{max-width:1120px;margin:auto;padding:0 30px}
+nav{background:var(--ink);color:white}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:15px;gap:12px}
+header strong{font-size:21px;letter-spacing:-.04em}header span{color:#bbdedc;font-size:14px}
+h1{font-size:clamp(29px,4vw,43px);letter-spacing:-.045em;line-height:1.12;margin:24px 0 8px}
+h2{font-size:22px;letter-spacing:-.025em;margin:0 0 10px}p{margin:6px 0 15px}small,footer,.sub{color:var(--muted);font-size:14px}
+section,.controls,details{background:white;border:1px solid var(--line);border-radius:10px;padding:20px}
+.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;margin:19px 0 16px;padding:15px 19px}
+label{flex:1 1 185px;font-size:14px;font-weight:650}select,button{font:inherit;cursor:pointer;min-height:40px;border-radius:6px}
+select{display:block;width:100%;border:1px solid #92aab3;background:white;padding:5px 9px;color:var(--ink);font-size:16px;font-weight:500;margin-top:5px}
+button{color:var(--teal);border:1px solid var(--line);padding:4px 10px;font-weight:650;background:#f7faf9}
+button[aria-pressed=true]{background:var(--ink);color:white}
+button:hover{border-color:var(--teal)}:focus-visible{outline:3px solid #c38a17;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1.14fr;gap:16px}
+.summary{display:flex;align-items:center;gap:16px;background:#e4f5ef;padding:13px 18px;border-radius:8px;border-left:5px solid var(--teal);margin-bottom:16px}
+.summary.warn{background:#fff0e6;border-color:var(--rust)}
+.big{font-size:32px;white-space:nowrap;font-weight:750;letter-spacing:-.04em}
+.summary b{display:block}.summary span{font-size:15px}
+.warn{color:var(--rust)}.ok{color:var(--teal)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #dfebec;text-align:left;padding:10px 7px}th{font-size:13px;color:var(--muted);font-weight:650}td:last-child{text-align:right;font-weight:700}th:last-child{text-align:right}
+.active{background:#eef5f6}td em{font-style:normal;color:#006d61;font-weight:700}
+.choice{display:flex;gap:6px;flex-wrap:wrap}
+.choice button{font-size:14px;min-height:36px}
+.caption{font-weight:650;margin:10px 0 0}details{margin-top:15px}summary{cursor:pointer;font-weight:700}details p{max-width:900px;margin:13px 0 0}
+.result{margin-top:16px;font-size:15px}a{color:var(--teal)}footer{margin:18px 0 32px}
+@media(max-width:810px){.grid{grid-template-columns:1fr}main,header{padding-inline:14px}header span{text-align:right;font-size:12px}section,.controls,details{padding:14px}.controls{gap:9px}td,th{padding:9px 4px}.summary{align-items:flex-start;flex-direction:column;gap:3px}.choice button{font-size:13px}}
+</style>
+<nav><header><strong>ThermalEvidence</strong><span>Modbus Rider &nbsp; / &nbsp; AIT Pune</span></header></nav>
+<main>
+<h1>Which recorder can you trust?</h1>
+<p>Five instruments feed four recorders. One may report plausible but incorrect values. Can we still tell full from reduced cooling?</p>
+<div class="controls">
+<label>Faulty recorder<select id="mode"><option value="unknown">Unknown</option><option value="known">Identified independently</option></select></label>
+<label>Common shift per explanation<select id="shift"><option value="free">Unrestricted</option><option value="4">±4 °C</option><option value="3">±3 °C</option></select></label>
+<label>Individual temperature error<select id="eps"><option>0.10</option><option>0.11</option><option>0.15</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<div id="summary" class="summary" aria-live="polite"></div>
+<div class="grid">
+<section>
+<h2>Where does TS4 go?</h2>
+<p class="sub">TS1–TS4 measure temperature. FS2 measures flow. Try moving TS4 to a compatible spare input.</p>
+<div id="choices" class="choice" role="group" aria-label="Destination of TS4"></div>
+<table><thead><tr><th>Recorder</th><th>Inputs</th><th>Change</th></tr></thead><tbody id="layout"></tbody></table>
+<p id="verdict" class="caption" aria-live="polite"></p>
+</section>
+<section>
+<h2>Three moves, one effort unit each</h2>
+<p class="sub">All moves start from TS1 and TS4 together on R1. The model holds the other four inputs fixed.</p>
+<table><thead><tr><th>Move TS4 to</th><th>Shares with</th><th>Audit result</th></tr></thead><tbody id="moves"></tbody></table>
+<p class="result" id="message"></p>
+<div class="sub">Pass means the reference states stay distinct in all four folds. Ambiguous means both states could explain at least one common observation.</div>
+</section>
+</div>
+<details open><summary>Why does identifying the recorder matter?</summary>
+<p>If the failed source is known, both explanations set aside that same source. If it is unknown, a full-cooling explanation could discount R1 and a reduced-cooling explanation could discount R4. With the original layout, only TS2 and TS3 must then agree.</p>
+<p>On measured cycles 1795 and 1063, TS2 minus TS3 was 2.734717 °C in both cases. A common shift of 8.60 °C aligns their absolute levels. Once TS4 joins TS2, discounting that shared source and flow leaves TS1 and TS3 instead. Their differences disagree by 0.638 °C. This example uses unrestricted shifts. The audit checks every opposite-class pair in each reference library.</p>
+</details>
+<details><summary>Which assumptions can change the answer?</summary>
+<p>The common shift is an allowance for all temperatures to rise or fall together in each explanation. The individual error is a separate allowance per temperature. Flow always has an error bound of ±0.10 L/min. These are illustrative bounds. Site measurements would have to justify them.</p>
+<p>Only ten layouts with one shared pair appear here. The broader commissioning study covers all 52 partitions of the five inputs. This page reads precomputed audit results. It does not access equipment, identify a malicious actor or authorise changes.</p>
+</details>
+<footer>Offline study of 1,449 stable cycles on one hydraulic rig. Recording groups and faults are hypothetical.
+<a href="https://doi.org/10.24432/C5CW21">UCI dataset</a> · <a href="https://github.com/pratikkadam6041/theramx/tree/main/ThermalEvidence/Review">Calculations and data</a></footer>
+</main>
+<script>
+const data = {"known":{"free":{"0.10":[],"0.11":[],"0.15":["TS4+FS2"]},"4":{"0.10":[],"0.11":[],"0.15":["TS4+FS2"]},"3":{"0.10":[],"0.11":[],"0.15":[]}},"unknown":{"free":{"0.10":["TS1+FS2","TS1+TS4","TS2+FS2","TS2+TS3","TS3+FS2","TS4+FS2"],"0.11":["TS1+FS2","TS1+TS4","TS2+FS2","TS2+TS3","TS3+FS2","TS3+TS4","TS4+FS2"],"0.15":["TS1+FS2","TS1+TS2","TS1+TS3","TS1+TS4","TS2+FS2","TS2+TS3","TS2+TS4","TS3+FS2","TS3+TS4","TS4+FS2"]},"4":{"0.10":["TS1+FS2","TS1+TS4","TS2+FS2","TS2+TS3","TS3+FS2","TS4+FS2"],"0.11":["TS1+FS2","TS1+TS4","TS2+FS2","TS2+TS3","TS3+FS2","TS3+TS4","TS4+FS2"],"0.15":["TS1+FS2","TS1+TS2","TS1+TS3","TS1+TS4","TS2+FS2","TS2+TS3","TS2+TS4","TS3+FS2","TS3+TS4","TS4+FS2"]},"3":{"0.10":[],"0.11":[],"0.15":[]}}};
+const el=id=>document.getElementById(id);
+const tags=['TS1','TS2','TS3','FS2'], buttons=[];
+let dest=0;
+function draw(){
+ const m=el('mode').value, b=el('shift').value, e=el('eps').value;
+ const fails=data[m][b][e];
+ const bad=i=>fails.includes(i===3?'TS4+FS2':tags[i]+'+TS4');
+ const outcome=i=>bad(i)?'Ambiguous':'Pass';
+ const theme=i=>bad(i)?'warn':'ok';
+ const count=fails.length;
+ el('summary').className='summary '+(count?'warn':'ok');
+ el('summary').innerHTML='<div class="big">'+count+' of 10</div><div><b>Shared pairs allow ambiguity</b><span>'+(m==='known'?'The same recorder is excluded in both explanations.':'The two explanations may exclude different recorders.')+'</span></div>';
+ buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===dest?'true':'false'));
+ el('layout').innerHTML=tags.map((t,i)=>'<tr class="'+(i===dest?'active':'')+'"><td>R'+(i+1)+'</td><td>'+t+(dest===i?' <em>+ TS4</em>':'')+'</td><td>'+(dest===0?'—':i===0?'− TS4':dest===i?'+ TS4':'—')+'</td></tr>').join('');
+ el('verdict').className='caption '+theme(dest);
+ el('verdict').textContent='TS4 on R'+(dest+1)+' · '+outcome(dest);
+ el('moves').innerHTML=[1,2,3].map(i=>'<tr class="'+(i===dest?'active':'')+'"><td>R'+(i+1)+'</td><td>'+tags[i]+'</td><td class="'+theme(i)+'">'+outcome(i)+'</td></tr>').join('');
+ const good=[1,2,3].filter(i=>!bad(i)).map(i=>'R'+(i+1));
+ el('message').textContent=!bad(0)?'The original layout already passes. No move is required under these assumptions.':!good.length?'None of these three moves passes. Check the measurement assumptions before considering a change.':good.length===1?'Only '+good[0]+' passes among these three moves.':'Passing destinations are '+good.join(' and ')+'. Compare the result at ±0.11 °C individual error.';
+}
+['R1 · Start','R2','R3','R4'].forEach((name,i)=>{
+ const btn=document.createElement('button');btn.textContent=name;
+ btn.onclick=()=>{dest=i;draw()};el('choices').appendChild(btn);buttons.push(btn);
+});
+for(const id of ['mode','shift','eps'])el(id).onchange=draw;
+for(const o of el('eps').options){o.value=o.text;o.text='±'+o.value+' °C'}
+el('reset').onclick=()=>{for(const id of ['mode','shift','eps'])el(id).selectedIndex=0;dest=0;draw()};
+draw();
+</script>
+</html>

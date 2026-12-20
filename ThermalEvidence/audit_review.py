@@ -1,5 +1,5 @@
 """Review of the audit claims. Offline synthetic fault assumptions only."""
-from itertools import combinations
+from itertools import combinations, combinations_with_replacement
 from certificate import ROOT, TAGS, TOL, FLOW, save, match
 import numpy as np
 
@@ -23,14 +23,21 @@ def recheck():
         # Count one failed data source, where the source can own several records.
         idx=set(range(5))
         singles=[{i} for i in idx]
-        def audit(groups,q):
+        def audit(groups,q,known=False):
+            # Removing additional evidence cannot restore separation. It suffices
+            # to test the maximum allowed number of removals in each explanation.
             out=[set().union(*a) for a in combinations(groups,q)]
-            return not any(overlaps(sorted(idx-a-b)) for a,b in combinations(out,2))
+            choices = zip(out,out) if known else combinations_with_replacement(out,2)
+            return not any(overlaps(sorted(idx-a-b)) for a,b in choices)
+        def record(name,groups,q):
+            # Retain "separated" for existing consumers (unknown source).
+            panels.append(dict(fold=g,group=name,q=q,separated=audit(groups,q),
+                               separated_if_source_known=audit(groups,q,known=True)))
         for q in [1,2]:
-            panels.append(dict(fold=g,group='none',q=q,separated=audit(singles,q)))
+            record('none',singles,q)
         for i,j in combinations(range(5),2):
             groups=[{i,j}]+[{k} for k in sorted(idx-{i,j})]
-            panels.append(dict(fold=g,group=TAGS[i]+'+'+TAGS[j],q=1,separated=audit(groups,1)))
+            record(TAGS[i]+'+'+TAGS[j],groups,1)
         for i in np.flatnonzero(stable&(data[:,4]==g)):
             noise=rng.uniform(-.06,.06,5)
             v=np.r_[x[i]+rng.uniform(-10,10),flow[i]]+noise

@@ -1,72 +1,67 @@
 # ThermalEvidence
-## OT Sensor Resilience Audit and Commissioning Planner
+**Sensor resilience audit for industrial cooling systems**
 
-An independent Army Institute of Technology, Pune, student project for the Thermax InnoMax OT Security theme.
+Modbus Rider · Army Institute of Technology, Pune · Thermax InnoMax 2.0 · OT Security
 
-**Can the same five sensors give engineers a more reliable diagnosis if they change how the readings are collected?**
+Five instruments feed four recorders. One recorder may still be sending plausible but incorrect values. **Can an engineer tell full cooling from reduced cooling without knowing which recorder to ignore?**
 
-In our hydraulic cooler study, six of ten hypothetical arrangements with one shared recorder could confuse full and reduced cooling. With compatible spare inputs, the planner found a single reassignment for each of those six. At a wider error tolerance, none of the 52 possible groupings separated the reference conditions. Both outcomes matter when deciding whether a layout change is worth testing.
+On one hydraulic rig, **0 of 10** simulated layouts allowed both explanations when the unreliable recorder was identified independently. With its identity unknown, **6 of 10** allowed both. Each of those six had a one-input change that restored separation in the model. [Check all four folds](ThermalEvidence/Review/Review_Results.txt).
 
-## See the two demos
+**[Download the offline kit](https://github.com/pratikkadam6041/theramx/raw/refs/heads/main/ThermalEvidence_Planning.zip)** · [Check the slides against the evidence](ThermalEvidence/Review/README.md) · [Reproduce the study](ThermalEvidence/Review/README.md#reproduce)
 
-**[Download the complete demonstration and code](https://github.com/pratikkadam6041/theramx/raw/refs/heads/main/ThermalEvidence_Planning.zip)** and extract the ZIP first. Both HTML pages open offline in a browser. GitHub's file preview shows the source. No Python installation is needed to use the demos.
+## Try the decision
 
-1. Open `ThermalEvidence/Planning/comparison.html`. Select TS1 and TS4 with spare inputs. Change the temperature tolerance from ±0.10 °C to ±0.15 °C to see the limit of the proposed fix.
-2. Open `ThermalEvidence/replay.html`. Compare A, B and C in pair 1. Each displays 5.954 °C. Then compare D and E at 7.945 °C. Reveal the recorded equipment condition after each comparison.
+TS1 and TS4 share recorder R1. Where would you place TS4 if the three available inputs each took the same effort to use?
 
-![A hypothetical recording arrangement before and after one reassignment](Figures/04_One_Move_Repair.png)
+| Destination | Already records | At ±0.10 °C | At ±0.11 °C |
+|---|---|---|---|
+| R2 | TS2, temperature | Pass | **Pass** |
+| R3 | TS3, temperature | Pass | Ambiguous |
+| R4 | FS2, flow | Ambiguous | Ambiguous |
+
+**Only R2 passes at ±0.11 °C.** At ±0.10 °C, two moves tie. The planner minimises effort. This separate comparison shows how much individual temperature error each arrangement can tolerate. [See all 36 candidate moves](ThermalEvidence/Review/Move_Comparison.csv).
+
+A pass means no full and reduced reference conditions could produce the same record under the assumptions. The default test allows one unknown unreliable recorder, an unrestricted common temperature shift, ±0.10 °C individual temperature error and ±0.10 L/min flow error. Spare inputs are assumed compatible.
+
+## Run the demonstration in a minute
+
+Extract the [ZIP](https://github.com/pratikkadam6041/theramx/raw/refs/heads/main/ThermalEvidence_Planning.zip) and open **ThermalEvidence/START_HERE.html** in a browser. It works offline without Python. GitHub’s HTML preview displays source code.
+
+1. Change **Faulty recorder** to **Identified independently**. The ambiguous count falls from six to zero.
+2. Reset. Set **Individual temperature error** to **±0.11 °C**. Compare R2 and R3.
+3. Reset. Set **Common shift** to **±3 °C**. All ten layouts now pass, even with the source unknown. A realistic site bound could remove the need for any change.
+
+[![Preview of the offline recorder comparison](Figures/08_Recorder_Explorer.png)](https://github.com/pratikkadam6041/theramx/raw/refs/heads/main/ThermalEvidence_Planning.zip)
+
+Two other pages are included. Open `ThermalEvidence/Planning/comparison.html` for capacity and effort policies, or `ThermalEvidence/replay.html` for the separate five-case display demonstration. The replay assumes independent channels and does not apply the planner’s layout.
 
 ## Why the TS1 and TS4 pairing can fail
 
-Two stable examples in the [cycle data](ThermalEvidence/cycles.csv) show a concrete ambiguity in the library that excludes 90 bar. All figures in this table are in °C and rounded to six decimals.
+These two [measured cycles](ThermalEvidence/Review/Matched_Cycles.csv) have the same valve setting, pump code and accumulator pressure. Their absolute temperatures differ by about 8.60 °C at TS2 and TS3.
 
-| Cycle | Cooler setting | TS2 | TS3 | TS2 minus TS3 |
-|---|---:|---:|---:|---:|
-| 1769 | 100% | 41.784933 | 39.045550 | 2.739383 |
-| 1228 | 20% | 49.124800 | 46.385417 | 2.739383 |
+| Cycle | Cooler setting | TS2 − TS3 | TS1 − TS3 |
+|---|---:|---:|---:|
+| 1795 | 100% full | 2.734717 °C | −2.857367 °C |
+| 1063 | 20% reduced | 2.734717 °C | −2.219400 °C |
 
-Suppose one explanation discounts the shared TS1 and TS4 recorder. The other discounts the flow recorder. Both explanations must fit TS2 and TS3. The difference between those temperatures agrees exactly to the precision shown. A common shift of about 7.339867 °C aligns them. The remaining readings can each come from the explanation that retains them. One vector can therefore fit opposite cooling states under this model.
+Imagine a record with the temperatures of cycle 1063 and flow of cycle 1795. One explanation discounts the shared recorder. The other discounts flow. Both must accept TS2 and TS3. An unrestricted common shift lets both fit.
 
-The cycles differ in pump and accumulator settings. The audit uses neither as a trusted input. A verified operating mode or a tighter limit on the common shift could change the result. This example is a mathematical ambiguity, not a recorded incident.
+When TS4 joins TS2 instead, the corresponding comparison retains TS1 and TS3. Their differences disagree by 0.638 °C, beyond the 0.40 °C overlap limit. The audit tests all opposing reference pairs and permitted source exclusions. [Follow the calculation](ThermalEvidence/Review/README.md#why-one-move-can-change-the-answer).
 
+## What to verify
 
-## Inspect the evidence
+| Question | Evidence |
+|---|---|
+| Does identifying the failed source change the result? | [Known and unknown by fold](ThermalEvidence/audit_groups.csv) · [Shift sensitivity](ThermalEvidence/Review/Shift_Sensitivity.csv) |
+| How many layouts work? | [All 52 groupings](ThermalEvidence/Planning/all_layouts.csv) · [16 instrument subsets](ThermalEvidence/reference_margins.csv) |
+| How were the minimum costs checked? | [30 plans](ThermalEvidence/Planning/plans.csv) · [Exhaustive test](ThermalEvidence/Planning/test_plans.py) |
+| Did the strict rule outperform the simpler rule? | [Equal review workload](ThermalEvidence/Review/Equal_Workload.csv) · [Cooling classification](ThermalEvidence/five_channel_summary.csv) |
+| Where is the implementation? | [Source audit](ThermalEvidence/audit_review.py) · [Planner](ThermalEvidence/Planning/plan.py) · [Additional checks](ThermalEvidence/Review/review.py) |
 
-| Question | Method | Results |
-|---|---|---|
-| Which readings can share a source? | [Commissioning audit](ThermalEvidence/AUDIT.md) | [Ten pairings across four folds](ThermalEvidence/audit_groups.csv) |
-| What is the lowest-effort option? | [Planning method](ThermalEvidence/Planning/README.md) | [All 52 groupings](ThermalEvidence/Planning/all_layouts.csv) and [30 plans](ThermalEvidence/Planning/plans.csv) |
-| How does a physical loss differ from a measurement error? | [Technical report](ThermalEvidence/REPORT.md) | [Cooling classification](ThermalEvidence/five_channel_summary.csv) and [sensor identification](ThermalEvidence/localization_comparison.csv) |
-| Does time order matter? | [Validation design](ThermalEvidence/Planning/README.md#time-checks) | [Time checks](ThermalEvidence/Planning/time_checks.csv) |
-| How do I reproduce the experiment? | [Source code](ThermalEvidence/) | [Planner tests](ThermalEvidence/Planning/test_plans.py) and [model checks](ThermalEvidence/verify.py) |
+## What remains unproven
 
-![One-pair commissioning results](Figures/03_Shared_Recorder_Audit.png)
+We used 1,449 stable cycles from 2,205 measured cycles. Cooling settings occurred in separate time blocks. Layouts, errors and work records were simulated. The strict replay made two wrong channel calls. A simpler retrospective comparison made zero at the same 411 deferrals. The contribution is the commissioning decision. No attack detection, field savings or installation safety has been established.
 
-## What the evidence supports
+Next, test a second rig with independently verified recording paths, site-specific error bounds and unseen runs covering both cooling states. [Study limits](ThermalEvidence/REPORT.md) · [Time checks](ThermalEvidence/Planning/README.md#time-checks) · [Original audit archive](ThermalEvidence_Audit.zip).
 
-The rig contributed 2,205 measured cycles. Tests with single-channel offsets reused 1,449 stable cycles five ways. The strict review named the wrong channel twice and withheld 411 identifications. A closest-match rule made 68 wrong calls and withheld none. The simpler rule identified more channels correctly. [View all figures](Figures/).
-
-The tolerance assumptions are ±0.10 °C and ±0.10 L/min unless noted. All recorder layouts, permission records and injected errors are hypothetical. Effort units are illustrative. The planner uses hypothetical groups while the replay assumes separate sources. These are offline experiments on one rig. No live plant connections, verified cyber incidents, plant authorisation or certification are involved.
-
-## Reproduce the results
-
-Use Python 3.12 with NumPy 2.4.3. The derived inputs are included. From the repository root run the following commands.
-
-```sh
-cd ThermalEvidence
-python evaluate.py
-python certificate.py
-python audit_review.py
-python verify.py
-python demo.py
-cd Planning
-python plan.py
-python test_plans.py
-python viewer.py
-```
-
-The [original audit ZIP](ThermalEvidence_Audit.zip) remains available for comparison. Use the complete download above for the planner.
-
-## Data attribution
-
-Cycle means adapted from Helwig, Pignanelli and Schütze, [Condition Monitoring of Hydraulic Systems](https://doi.org/10.24432/C5CW21), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project computes cycle means and introduces synthetic errors in replay copies. The experiment is independent of Thermax and uses no proprietary plant measurements.
+Cycle means adapted from Helwig, Pignanelli and Schütze, [Condition Monitoring of Hydraulic Systems](https://doi.org/10.24432/C5CW21), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project introduces synthetic changes in replay copies and uses no proprietary Thermax plant data.

@@ -1,0 +1,14 @@
+ThermalEvidence | UCI hydraulic rig | simulated recorder groups
+One unreliable recorder. Flow bound +/-0.10 L/min. Base case: +/-0.10 C, free common shift.
+Held out 90 bar. Ambiguous pairs out of ten (known, unknown): 0 6
+Held out 100 bar. Ambiguous pairs out of ten (known, unknown): 0 6
+Held out 115 bar. Ambiguous pairs out of ten (known, unknown): 0 6
+Held out 130 bar. Ambiguous pairs out of ten (known, unknown): 0 6
+Passing layouts at 0.10, 0.11 and 0.15 C: [7, 5, 0]
+16/36 split moves pass. Each of six starts has a one-move solution.
+Cycle 1795: TS2-TS3 2.734717 C, TS1-TS3 -2.857367 C
+Cycle 1063: TS2-TS3 2.734717 C, TS1-TS3 -2.219400 C
+Closest trimmed correct / wrong / deferred: 7177 68 0
+Strict correct / wrong / deferred: 6832 2 411
+Closest with retrospective deferrals correct / wrong / deferred: 6834 0 411
+The gap ranking uses the whole replay batch. No prospective threshold was tested.

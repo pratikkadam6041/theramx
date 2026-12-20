@@ -1,0 +1,4 @@
+method,correct,wrong,deferred
+Closest trimmed,7177,68,0
+Strict,6832,2,411
+Closest with retrospective deferrals,6834,0,411
